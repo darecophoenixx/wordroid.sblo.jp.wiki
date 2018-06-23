@@ -7,8 +7,9 @@ Ordinary, when solving this problem by machine learning, inputs and outputs are 
 |:-:|:-:|:-:|
 |images||digit|
 
-In Human learning, images and digits are both inputs. We assume that human learning consists of memories, abstractions and associations. By using humanistic machine learning we can expect the following things.
+In Human learning, images and digits are both inputs. We assume that human learning consists of memories, abstractions and associations here. By using humanistic machine learning we can expect the following things.
 
+* improve cognitive ability
 * avoid over fitting
 * avoid spending too much time setting hyperparameters
 
