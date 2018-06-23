@@ -1,1 +1,15 @@
-under constructing
+# Abstract
+Assuming that cognitizing what digit it is when you look at image of digit. This is classification problem or pattern recognition.
+
+Ordinary, when solving this problem by machine learning, inputs and outputs are set as follows:  
+
+|input|->|output|
+|:-:|:-:|:-:|
+|images||digit|
+
+In Human learning, images and digits are both inputs. We assume that human learning consists of memories, abstractions and associations. By using humanistic machine learning we can expect the following things.
+
+* avoid over fitting
+* avoid spending too much time setting hyperparameters
+
+
