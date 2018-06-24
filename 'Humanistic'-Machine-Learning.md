@@ -14,14 +14,19 @@ In Human learning, images and digits are both inputs. We assume that human learn
 * avoid spending too much time to tune hyperparameters
 
 # Our concept
-We recognize digits without learning digits directly.
+We recognize digits without learning directly.
 
-|input|->|output (training data)|train||
+|<u>input</u>|->|<u>output (training data)</u>|<u>train</u>||
 |:-:|:-:|:-:|:-:|:--|
 |image|->|digit|__no__||
 |digit|->|image|yes|we obtain abstract digit image|
 |image|->|(abstract) image|yes|association|
 |digit|->|digit|yes||
+
+# Example
+* using scikit-learn hand-written digits
+* neural network
+* implemented by keras
 
 
 
