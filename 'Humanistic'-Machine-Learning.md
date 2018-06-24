@@ -11,12 +11,12 @@ In Human learning, images and digits are both inputs. We assume that human learn
 
 * improve cognitive ability
 * avoid over fitting
-* avoid spending too much time setting hyperparameters
-
-Without learning digits directly, we cognitize digit.
+* avoid spending too much time to tune hyperparameters
 
 # Our concept
-|input|->|output|learn||
+We recognize digits without learning digits directly.
+
+|input|->|output|train||
 |:-:|:-:|:-:|:-:|:--|
 |image|->|digit|__no__||
 |digit|->|image|yes|we obtain abstract digit image|
