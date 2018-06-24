@@ -3,7 +3,7 @@ Assuming that cognitizing what digit it is when you look at image of digit. This
 
 Ordinary, when solving this problem by machine learning, inputs and outputs are set as follows:  
 
-|input|->|output|
+|input|->|output (training data)|
 |:-:|:-:|:-:|
 |image|->|digit|
 
@@ -16,10 +16,14 @@ In Human learning, images and digits are both inputs. We assume that human learn
 # Our concept
 We recognize digits without learning digits directly.
 
-|input|->|output|train||
+|input|->|output (training data)|train||
 |:-:|:-:|:-:|:-:|:--|
 |image|->|digit|__no__||
 |digit|->|image|yes|we obtain abstract digit image|
 |image|->|(abstract) image|yes|association|
 |digit|->|digit|yes||
+
+
+
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_001_02.png" width="">
 
