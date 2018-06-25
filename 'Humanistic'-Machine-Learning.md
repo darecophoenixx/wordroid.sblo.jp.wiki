@@ -8,6 +8,7 @@ Ordinary, when solving this problem by machine learning, inputs and outputs are 
 |input|->|output (supervised data)|
 |:-:|:-:|:-:|
 |image|->|digit|
+
 (digit means categorical data)
 
 In Human learning, images and digits are both inputs. We assume that human learning consists of memories, abstractions and associations here. By using humanistic machine learning we can expect the following things.
@@ -25,6 +26,7 @@ We classify digits without directly learning .
 |digit|->|image|yes|we obtain abstract image of digit|
 |image|->|(abstract) image|yes|association|
 |digit|->|digit|yes||
+
 (digit means categorical data)
 
 # Example
