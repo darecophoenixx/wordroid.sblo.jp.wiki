@@ -5,9 +5,10 @@ Assuming that cognitizing what digit it is when you look at image of digit. This
 
 Ordinary, when solving this problem by machine learning, inputs and outputs are set as follows:  
 
-|input|->|output (training data)|
+|input|->|output (supervised data)|
 |:-:|:-:|:-:|
 |image|->|digit|
+(digit means categorical data)
 
 In Human learning, images and digits are both inputs. We assume that human learning consists of memories, abstractions and associations here. By using humanistic machine learning we can expect the following things.
 
@@ -15,22 +16,34 @@ In Human learning, images and digits are both inputs. We assume that human learn
 * avoid over fitting
 * avoid spending too much time to tune hyperparameters
 
-# Our concept
-We recognize digits without learning directly.
+## Our concept
+We classify digits without directly learning .
 
-|<u>input</u>|->|<u>output (training data)</u>|<u>train</u>||
+|<u>input</u>|->|<u>output (supervised data)</u>|<u>train</u>||
 |:-:|:-:|:-:|:-:|:--|
 |image|->|digit|__no__||
-|digit|->|image|yes|we obtain abstract digit image|
+|digit|->|image|yes|we obtain abstract image of digit|
 |image|->|(abstract) image|yes|association|
 |digit|->|digit|yes||
+(digit means categorical data)
 
 # Example
 * using scikit-learn hand-written digits
 * neural network
 * implemented by keras
 
+## abstractions 
+
+original images  
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_001_03.png">
+
+abstract images  
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_001_02.png">
+
+## associations
 
 
-<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_001_02.png" width="">
+
+## predict
+
 
