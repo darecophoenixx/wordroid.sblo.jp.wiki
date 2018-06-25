@@ -1,3 +1,5 @@
+under construction
+
 # Abstract
 Assuming that cognitizing what digit it is when you look at image of digit. This is classification problem or pattern recognition.
 
