@@ -42,11 +42,18 @@ abstract images
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_001_02.png">
 
 ## associations
-upper : oroginal images  
+upper : original images  
 lower : associated images  
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_002_01.png">
 
+upper : original images  
+lower : associated images  
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_002_02.png">
 
 ## predict
+When a new image is given and the digit is recognized, the following path is taken.
+* associate an abstracted image from a given new image
+* predict what digit the associated abstract image is
 
+In this example, a good estimation result is obtained.  
 
