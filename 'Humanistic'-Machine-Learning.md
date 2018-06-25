@@ -35,6 +35,21 @@ We classify digits without directly learning digits like human being.
 * implemented by keras
 
 ## abstractions 
+```
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_cls (InputLayer)       (None, 10)                0         
+_________________________________________________________________
+model_cls_img (Model)        (None, 64)                26305     
+_________________________________________________________________
+pass_cls_img (Activation)    (None, 64)                0         
+=================================================================
+Total params: 26,305
+Trainable params: 26,305
+Non-trainable params: 0
+_________________________________________________________________
+```
 original images  
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_001_03.png">
 
@@ -42,6 +57,31 @@ abstract images
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_001_02.png">
 
 ## associations
+no convolutional layers
+```
+____________________________________________________________________________________________________
+Layer (type)                     Output Shape          Param #     Connected to                     
+====================================================================================================
+input_cls (InputLayer)           (None, 10)            0                                            
+____________________________________________________________________________________________________
+input_img (InputLayer)           (None, 64)            0                                            
+____________________________________________________________________________________________________
+model_cls_img (Model)            (None, 64)            26305       input_cls[0][0]                  
+____________________________________________________________________________________________________
+model_img_img (Model)            (None, 64)            25665       input_img[0][0]                  
+____________________________________________________________________________________________________
+pass_cls_img (Activation)        (None, 64)            0           model_cls_img[1][0]              
+____________________________________________________________________________________________________
+pass_img_imgA (Activation)       (None, 64)            0           model_img_img[2][0]              
+____________________________________________________________________________________________________
+pass_fit_imgA (Lambda)           (None, 64)            0           pass_img_imgA[0][0]              
+                                                                   pass_cls_img[0][0]               
+====================================================================================================
+Total params: 26,305
+Trainable params: 26,305
+Non-trainable params: 0
+____________________________________________________________________________________________________
+```
 upper : original images  
 lower : associated images  
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_002_01.png">
@@ -51,7 +91,7 @@ lower : associated images
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_002_02.png">
 
 ## predict
-When a new image is given and the digit is recognized, the following path is taken.
+When a new image is given, the following path is taken.
 * associate an abstracted image from a given new image
 * predict what digit the associated abstract image is
 
