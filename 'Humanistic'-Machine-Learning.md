@@ -34,7 +34,13 @@ We classify digits without directly learning digits like human being.
 * neural network
 * implemented by keras
 
-## abstractions 
+## abstractions
+|<u>input</u>|->|<u>output (supervised data)</u>|<u>train</u>||
+|:-:|:-:|:-:|:-:|:--|
+|digit|->|image|yes|we obtain abstract image of digit|
+
+hml_001  
+no convolutional layers  
 ```
 _________________________________________________________________
 Layer (type)                 Output Shape              Param #   
@@ -53,11 +59,17 @@ _________________________________________________________________
 original images  
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_001_03.png">
 
-abstract images  
+obtained abstract images  
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_001_02.png">
 
 ## associations
-no convolutional layers
+|<u>input</u>|->|<u>output (supervised data)</u>|<u>train</u>||
+|:-:|:-:|:-:|:-:|:--|
+|digit|->|image|yes|we obtain abstract image of digit|
+|image|->|(abstract) image|yes|association|
+
+hml_002  
+no convolutional layers  
 ```
 ____________________________________________________________________________________________________
 Layer (type)                     Output Shape          Param #     Connected to                     
@@ -95,5 +107,36 @@ When a new image is given, the following path is taken.
 * associate an abstracted image from a given new image
 * predict what digit the associated abstract image is
 
+hml_003  
+(no convolutional layers)  
+```
+print(confusion_matrix(y_test, np.argmax(pred_cls_test, axis=1)))
+print(classification_report(y_test, np.argmax(pred_cls_test, axis=1)))
+
+[[60  0  0  0  0  0  0  0  0  0]
+ [ 0 70  0  0  0  0  0  0  3  0]
+ [ 0  0 69  0  0  0  0  0  2  0]
+ [ 0  0  0 69  0  0  0  0  1  0]
+ [ 0  0  0  0 63  0  0  0  0  0]
+ [ 0  0  0  0  0 87  0  0  1  1]
+ [ 0  0  0  0  0  0 74  0  2  0]
+ [ 0  0  0  0  0  0  0 64  1  0]
+ [ 0  0  0  0  0  0  0  0 78  0]
+ [ 0  0  0  0  0  0  0  0  1 73]]
+             precision    recall  f1-score   support
+
+          0       1.00      1.00      1.00        60
+          1       1.00      0.96      0.98        73
+          2       1.00      0.97      0.99        71
+          3       1.00      0.99      0.99        70
+          4       1.00      1.00      1.00        63
+          5       1.00      0.98      0.99        89
+          6       1.00      0.97      0.99        76
+          7       1.00      0.98      0.99        65
+          8       0.88      1.00      0.93        78
+          9       0.99      0.99      0.99        74
+
+avg / total       0.99      0.98      0.98       719
+```
 In this example, a good estimation result is obtained.  
 
