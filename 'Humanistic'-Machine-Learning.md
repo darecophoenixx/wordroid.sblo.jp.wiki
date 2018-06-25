@@ -17,8 +17,8 @@ In Human learning, images and digits are both inputs. We assume that human learn
 * avoid over fitting
 * avoid spending too much time to tune hyperparameters
 
-## Our concept
-We classify digits without directly learning .
+# Our Goal
+We classify digits without directly learning digits like human being.
 
 |<u>input</u>|->|<u>output (supervised data)</u>|<u>train</u>||
 |:-:|:-:|:-:|:-:|:--|
@@ -35,7 +35,6 @@ We classify digits without directly learning .
 * implemented by keras
 
 ## abstractions 
-
 original images  
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_001_03.png">
 
@@ -43,7 +42,9 @@ abstract images
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_001_02.png">
 
 ## associations
-
+upper : oroginal images  
+lower : associated images  
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_002_01.png">
 
 
 ## predict
