@@ -1,7 +1,7 @@
 under construction
 
 # Abstract
-Assuming that cognitizing what digit it is when you look at image of digit. This is classification problem or pattern recognition.
+When we recognize what digit it is when we look at image of digit. This is classification problem or pattern recognition.
 
 Ordinary, when solving this problem by machine learning, inputs and outputs are set as follows:  
 
@@ -11,14 +11,14 @@ Ordinary, when solving this problem by machine learning, inputs and outputs are 
 
 (digit means categorical data)
 
-In Human learning, images and digits are both inputs. We assume that human learning consists of memories, abstractions and associations here. By using humanistic machine learning we can expect the following things.
+In Human learning, images and digits are both inputs. We assume that human learning consists of memories, abstractions and associations. By using humanistic machine learning we can expect the following things.
 
 * improve cognitive ability
 * avoid over fitting
 * avoid spending too much time to tune hyperparameters
 
 # Our Goal
-We classify digits without directly learning digits like human being.
+We classify digits without directly learning like human being.
 
 |<u>input</u>|->|<u>output (supervised data)</u>|<u>train</u>||
 |:-:|:-:|:-:|:-:|:--|
@@ -35,11 +35,13 @@ We classify digits without directly learning digits like human being.
 * implemented by keras
 
 ## abstractions
+Gives digits as categorical data and gets abstracted images.
+
 |<u>input</u>|->|<u>output (supervised data)</u>|<u>train</u>||
 |:-:|:-:|:-:|:-:|:--|
 |digit|->|image|yes|we obtain abstract image of digit|
 
-hml_001 (no convolutional layers)  
+[hml_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_001.ipynb) (no convolutional layers)  
 ```
 _________________________________________________________________
 Layer (type)                 Output Shape              Param #   
@@ -62,12 +64,14 @@ obtained abstract images
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_001_02.png">
 
 ## associations
+Gives an image of digit and associates an abstracted image.
+
 |<u>input</u>|->|<u>output (supervised data)</u>|<u>train</u>||
 |:-:|:-:|:-:|:-:|:--|
 |digit|->|image|yes|we obtain abstract image of digit|
 |image|->|(abstract) image|yes|association|
 
-hml_002 (no convolutional layers)  
+[hml_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_002.ipynb) (no convolutional layers)  
 ```
 ____________________________________________________________________________________________________
 Layer (type)                     Output Shape          Param #     Connected to                     
@@ -105,10 +109,10 @@ When a new image is given, the following path is taken.
 * associate an abstracted image from a given new image
 * predict what digit the associated abstract image is
 
-hml_003 (no convolutional layers)  
+[hml_003](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_003.ipynb) (no convolutional layers)  
 
 
-trainning data  
+result of trainning data  
 ```
 print(confusion_matrix(y_train, np.argmax(pred_cls_train, axis=1)))
 print(classification_report(y_train, np.argmax(pred_cls_train, axis=1)))
@@ -139,7 +143,7 @@ print(classification_report(y_train, np.argmax(pred_cls_train, axis=1)))
 avg / total       1.00      1.00      1.00      1078
 ```
 
-test data  
+result of test data  
 ```
 print(confusion_matrix(y_test, np.argmax(pred_cls_test, axis=1)))
 print(classification_report(y_test, np.argmax(pred_cls_test, axis=1)))
