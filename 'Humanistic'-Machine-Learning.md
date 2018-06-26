@@ -1,7 +1,7 @@
 under construction
 
 # Abstract
-When we recognize what digit it is when we look at image of digit. This is classification problem or pattern recognition.
+When we recognize what digit it is when we look at image of digit, this is classification problem or pattern recognition.
 
 Ordinary, when solving this problem by machine learning, inputs and outputs are set as follows:  
 
@@ -41,7 +41,7 @@ Gives digits as categorical data and gets abstracted images.
 |:-:|:-:|:-:|:-:|:--|
 |digit|->|image|yes|we obtain abstract image of digit|
 
-[hml_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_001.ipynb) (no convolutional layers)  
+jupyter notebook : [hml_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_001.ipynb) (no convolutional layers)  
 ```
 _________________________________________________________________
 Layer (type)                 Output Shape              Param #   
@@ -71,7 +71,7 @@ Gives an image of digit and associates an abstracted image.
 |digit|->|image|yes|we obtain abstract image of digit|
 |image|->|(abstract) image|yes|association|
 
-[hml_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_002.ipynb) (no convolutional layers)  
+jupyter notebook : [hml_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_002.ipynb) (no convolutional layers)  
 ```
 ____________________________________________________________________________________________________
 Layer (type)                     Output Shape          Param #     Connected to                     
@@ -109,7 +109,7 @@ When a new image is given, the following path is taken.
 * associate an abstracted image from a given new image
 * predict what digit the associated abstract image is
 
-[hml_003](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_003.ipynb) (no convolutional layers)  
+jupyter notebook : [hml_003](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_003.ipynb) (no convolutional layers)  
 
 
 result of trainning data  
