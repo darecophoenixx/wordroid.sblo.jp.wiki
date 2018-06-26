@@ -39,8 +39,7 @@ We classify digits without directly learning digits like human being.
 |:-:|:-:|:-:|:-:|:--|
 |digit|->|image|yes|we obtain abstract image of digit|
 
-hml_001  
-no convolutional layers  
+hml_001 (no convolutional layers)  
 ```
 _________________________________________________________________
 Layer (type)                 Output Shape              Param #   
@@ -68,8 +67,7 @@ obtained abstract images
 |digit|->|image|yes|we obtain abstract image of digit|
 |image|->|(abstract) image|yes|association|
 
-hml_002  
-no convolutional layers  
+hml_002 (no convolutional layers)  
 ```
 ____________________________________________________________________________________________________
 Layer (type)                     Output Shape          Param #     Connected to                     
@@ -107,8 +105,41 @@ When a new image is given, the following path is taken.
 * associate an abstracted image from a given new image
 * predict what digit the associated abstract image is
 
-hml_003  
-(no convolutional layers)  
+hml_003 (no convolutional layers)  
+
+
+trainning data  
+```
+print(confusion_matrix(y_train, np.argmax(pred_cls_train, axis=1)))
+print(classification_report(y_train, np.argmax(pred_cls_train, axis=1)))
+
+[[118   0   0   0   0   0   0   0   0   0]
+ [  0 109   0   0   0   0   0   0   0   0]
+ [  0   0 106   0   0   0   0   0   0   0]
+ [  0   0   0 113   0   0   0   0   0   0]
+ [  0   0   0   0 118   0   0   0   0   0]
+ [  0   0   0   0   0  93   0   0   0   0]
+ [  0   0   0   0   0   0 105   0   0   0]
+ [  0   0   0   0   0   0   0 114   0   0]
+ [  0   0   0   0   0   0   0   0  96   0]
+ [  0   0   0   0   0   0   0   0   0 106]]
+             precision    recall  f1-score   support
+
+          0       1.00      1.00      1.00       118
+          1       1.00      1.00      1.00       109
+          2       1.00      1.00      1.00       106
+          3       1.00      1.00      1.00       113
+          4       1.00      1.00      1.00       118
+          5       1.00      1.00      1.00        93
+          6       1.00      1.00      1.00       105
+          7       1.00      1.00      1.00       114
+          8       1.00      1.00      1.00        96
+          9       1.00      1.00      1.00       106
+
+avg / total       1.00      1.00      1.00      1078
+```
+
+test data  
 ```
 print(confusion_matrix(y_test, np.argmax(pred_cls_test, axis=1)))
 print(classification_report(y_test, np.argmax(pred_cls_test, axis=1)))
