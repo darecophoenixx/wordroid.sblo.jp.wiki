@@ -1,4 +1,3 @@
-under construction
 
 # Abstract
 When we recognize what digit it is when we look at image of digit, this is classification problem or pattern recognition.
