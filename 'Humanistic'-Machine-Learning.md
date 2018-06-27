@@ -1,6 +1,6 @@
 
 # Abstract
-When we recognize what digit it is when we look at image of digit, this is classification problem or pattern recognition.
+When we look at an image and what digit it is. This is classification problem or pattern recognition.
 
 Ordinary, when solving this problem by machine learning, inputs and outputs are set as follows:  
 
