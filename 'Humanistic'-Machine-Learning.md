@@ -111,7 +111,7 @@ When a new image is given, the following path is taken.
 jupyter notebook : [hml_003](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_003.ipynb) (no convolutional layers)  
 
 
-result of trainning data  
+result of training data  
 ```
 print(confusion_matrix(y_train, np.argmax(pred_cls_train, axis=1)))
 print(classification_report(y_train, np.argmax(pred_cls_train, axis=1)))
@@ -173,4 +173,11 @@ print(classification_report(y_test, np.argmax(pred_cls_test, axis=1)))
 avg / total       0.99      0.98      0.98       719
 ```
 In this example, a good estimation result is obtained.  
+
+|model|code|train data|test data|
+|:-:|:-:|:-:|:-:|
+|our model|[hml_003](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_003.ipynb)|1.00|0.98172|
+|multinomial logt|[hml_101]|1.00|0.98172|
+
+
 
