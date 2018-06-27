@@ -177,7 +177,7 @@ In this example, a good estimation result is obtained.
 |model|code|train data|test data|
 |:-|:-|-:|-:|
 |our model|[hml_003](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_003.ipynb)|1.00|0.98172|
-|multinomial logt|[hml_101]|1.00|0.97356|
+|multinomial logt|[hml_101](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_101.ipynb)|1.00|0.97356|
 
 
 
