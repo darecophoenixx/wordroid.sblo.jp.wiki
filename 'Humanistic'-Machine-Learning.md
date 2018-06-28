@@ -180,7 +180,7 @@ In this example, a good estimation result is obtained.
 |:-|:-|-:|-:|-:|
 |our model|[hml_003](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_003.ipynb)|1.00|0.98172|14 / 719|
 |better result|[hml_004](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_004.ipynb)|1.00|0.98567|11 / 719|
-|much better result|[hml_005](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_005.ipynb)|x|x|x / 719|
+|much better result|[hml_005](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_005.ipynb)|1.00|0.98834|9 / 719|
 |multinomial logt|[hml_101](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_101.ipynb)|1.00|0.97356|20 / 719|
 
 
