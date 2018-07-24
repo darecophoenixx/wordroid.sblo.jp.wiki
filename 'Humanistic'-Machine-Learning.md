@@ -1,4 +1,3 @@
-
 # Abstract
 When we look at an image and what digit it is. This is classification problem or pattern recognition.
 
@@ -33,7 +32,9 @@ We classify digits without directly learning like human being.
 * neural network
 * implemented by keras
 
-## abstractions
+## memory and abstractions
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00035.png">
+
 Gives digits as categorical data and gets abstracted images.
 
 |<u>input</u>|->|<u>output (supervised data)</u>|<u>train</u>||
@@ -64,6 +65,8 @@ obtained abstract images
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_001_02.png">
 
 ## associations
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00036.png">
+
 Gives an image of digit and associates an abstracted image.
 
 |<u>input</u>|->|<u>output (supervised data)</u>|<u>train</u>||
@@ -106,6 +109,8 @@ lower : associated images
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/hml_002_02.png">
 
 ## predict
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00037.png">
+
 When a new image is given, the following path is taken.
 * associate an abstracted image from a given new image
 * predict what digit the associated abstract image is
@@ -182,6 +187,3 @@ In this example, a good estimation result is obtained.
 |better result|[hml_004](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_004.ipynb)|1.00|0.98567|11 / 719|
 |much better result|[hml_005](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_005.ipynb)|1.00|0.98834|9 / 719|
 |multinomial logt|[hml_101](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/HumanisticMachineLearning/hml_101.ipynb)|1.00|0.97356|20 / 719|
-
-
-
