@@ -33,7 +33,7 @@ We classify digits without directly learning like human being.
 * implemented by keras
 
 ## memory and abstractions
-<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00035.png">
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00038.png">
 
 Gives digits as categorical data and gets abstracted images.
 
