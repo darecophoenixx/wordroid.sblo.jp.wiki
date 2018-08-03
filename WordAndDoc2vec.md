@@ -56,6 +56,8 @@ wgt_row = wd2v.wgt_row
 ```
 ![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00045.png)
 
+see [demo_sample_data_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/lib/feature_eng/demo/demo_sample_data_002.ipynb)
+
 ## similarity
 get WordAndDocSimilarity instance
 ```python
