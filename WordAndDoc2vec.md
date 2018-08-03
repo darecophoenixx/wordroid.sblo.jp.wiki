@@ -44,17 +44,17 @@ wd2v.train(epochs=50, verbose=0)
 ```
 
 ## get feature vectors
-col side
+column side
 ```python
 wgt_col = wd2v.wgt_col
 ```
-画像
+![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00044.png)
 
 row side
 ```python
 wgt_row = wd2v.wgt_row
 ```
-画像
+![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00045.png)
 
 ## similarity
 get WordAndDocSimilarity instance
@@ -109,7 +109,7 @@ get words that are highly correlated with this document ('d1')
 ```
 
 get documents that are highly correlated with this document ('d1').
-```
+```python
 >>> sim.get_sim_byrow(query, num_best=10)
 [('d1', 1.0),
  ('d9302', 0.7734317779541016),
