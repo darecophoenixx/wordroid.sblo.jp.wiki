@@ -9,3 +9,7 @@ We challenge to simultaneously obtain feature vectors of the row side and the co
 This method is based on the idea of word2vec.
 
 # Overview
+
+# Usage
+ネガティブサンプリング側のDocSeqの仕様、word_dic、doc_dic  
+データをすべて使用する方の
