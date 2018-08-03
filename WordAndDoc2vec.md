@@ -1,14 +1,16 @@
 now under constructing
 
-# Our Goal
+# Overview
 We often want to simultaneously obtain the feature vector of the user and purchased item. A similar example is the feature vector of the document and words contained in that document. In such a case, using dimensionality reduction is one solution.  
 [Various dimensionality reduction](https://www.kaggle.com/wordroid/various-dimensionality-reduction)
 
-We challenge to simultaneously obtain feature vectors of the row side and the column side (like documents and words).
+WordAndDoc2vec simultaneously obtain feature vectors of the row side and the column side (like documents and words).
 
-This method is based on the idea of word2vec.
+This methodology is based on the idea of word2vec.
 
-# Overview
+source -> https://github.com/darecophoenixx/wordroid.sblo.jp/tree/master/lib/feature_eng
+
+[demo](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/WordAndDoc2vec-demos)
 
 # Require
 * gensim
@@ -21,6 +23,8 @@ You need to create the following objects in advance.
 * doc_seq (instance of DocSeq)
 * word_dic (instance of gensim.corpora.dictionary.Dictionary)
 * doc_dic (instance of gensim.corpora.dictionary.Dictionary)
+
+see [WordAndDoc2vec preparation](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/WordAndDoc2vec-preparation)
 
 ## train
 create an instance of WordAndDoc2vec as follows
@@ -39,12 +43,14 @@ train
 wd2v.train(epochs=50, verbose=0)
 ```
 
-## get vectors
+## get feature vectors
+col side
 ```python
 wgt_col = wd2v.wgt_col
 ```
 画像
 
+row side
 ```python
 wgt_row = wd2v.wgt_row
 ```
