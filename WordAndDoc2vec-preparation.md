@@ -3,6 +3,8 @@ You need to create the following objects in advance.
 * word_dic (instance of gensim.corpora.dictionary.Dictionary)
 * doc_dic (instance of gensim.corpora.dictionary.Dictionary)
 
+[preparation sample program using Reuters newswire topics](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/lib/feature_eng/demo/preparation_001.ipynb)
+
 ## doc_seq
 doc_seq is just a sequence that returns a list of word.
 ```python
