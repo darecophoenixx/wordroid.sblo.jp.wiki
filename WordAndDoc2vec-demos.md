@@ -1,4 +1,3 @@
-demo
 
 ## [demo_sample_data_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/lib/feature_eng/demo/demo_sample_data_001.ipynb)
 sample data like user and purchesed item (sparse matrix)  
