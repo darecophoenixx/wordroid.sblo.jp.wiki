@@ -8,8 +8,6 @@ WordAndDoc2vec simultaneously obtain feature vectors of the row side and the col
 
 This methodology is based on the idea of word2vec.
 
-source -> https://github.com/darecophoenixx/wordroid.sblo.jp/tree/master/lib/feature_eng
-
 [demo](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/WordAndDoc2vec-demos)
 
 # Require
