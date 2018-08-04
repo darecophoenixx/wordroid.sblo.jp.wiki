@@ -263,7 +263,7 @@ Word_dic is just an instance of gensim.corpora.dictionary.Dictionary.
 Be sure to encode index 0 as a placeholder.
 
 ## doc_dic
-Dic_dic is just an instance of gensim.corpora.dictionary.Dictionary.
+Doc_dic is just an instance of gensim.corpora.dictionary.Dictionary.
 
 ```python
 doc_dic = gensim.corpora.Dictionary(prune_at=None)
