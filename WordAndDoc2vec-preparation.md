@@ -80,7 +80,7 @@ Suppose that you have the following pandas DataFrame data, you can define classe
     <tr>
       <th>r1</th>
       <td>0</td>
-      <td>0</td>
+      <td>1</td>
       <td>0</td>
       <td>0</td>
       <td>0</td>
@@ -95,7 +95,7 @@ Suppose that you have the following pandas DataFrame data, you can define classe
       <td>0</td>
       <td>0</td>
       <td>0</td>
-      <td>0</td>
+      <td>1</td>
       <td>0</td>
       <td>0</td>
       <td>0</td>
@@ -109,7 +109,7 @@ Suppose that you have the following pandas DataFrame data, you can define classe
       <td>0</td>
       <td>0</td>
       <td>0</td>
-      <td>0</td>
+      <td>1</td>
       <td>0</td>
       <td>0</td>
       <td>0</td>
@@ -122,7 +122,7 @@ Suppose that you have the following pandas DataFrame data, you can define classe
       <td>0</td>
       <td>0</td>
       <td>0</td>
-      <td>0</td>
+      <td>1</td>
       <td>0</td>
     </tr>
     <tr>
@@ -139,7 +139,7 @@ Suppose that you have the following pandas DataFrame data, you can define classe
       <td>0</td>
       <td>...</td>
       <td>0</td>
-      <td>0</td>
+      <td>1</td>
       <td>0</td>
       <td>0</td>
       <td>0</td>
@@ -151,15 +151,15 @@ Suppose that you have the following pandas DataFrame data, you can define classe
     </tr>
     <tr>
       <th>r4</th>
+      <td>1</td>
       <td>0</td>
       <td>0</td>
       <td>0</td>
+      <td>1</td>
       <td>0</td>
       <td>0</td>
       <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
+      <td>1</td>
       <td>0</td>
       <td>...</td>
       <td>0</td>
@@ -171,7 +171,7 @@ Suppose that you have the following pandas DataFrame data, you can define classe
       <td>0</td>
       <td>0</td>
       <td>0</td>
-      <td>0</td>
+      <td>1</td>
     </tr>
     <tr>
       <th>r5</th>
@@ -180,7 +180,7 @@ Suppose that you have the following pandas DataFrame data, you can define classe
       <td>0</td>
       <td>0</td>
       <td>0</td>
-      <td>0</td>
+      <td>1</td>
       <td>0</td>
       <td>0</td>
       <td>0</td>
@@ -189,9 +189,9 @@ Suppose that you have the following pandas DataFrame data, you can define classe
       <td>0</td>
       <td>0</td>
       <td>0</td>
+      <td>1</td>
       <td>0</td>
-      <td>0</td>
-      <td>0</td>
+      <td>1</td>
       <td>0</td>
       <td>0</td>
       <td>0</td>
