@@ -59,6 +59,8 @@ wgt_row = wd2v.wgt_row
 see [demo_sample_data_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/lib/feature_eng/demo/demo_sample_data_002.ipynb)
 
 ## similarity
+see [demo_Reuters_newswire_topics_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/lib/feature_eng/demo/demo_Reuters_newswire_topics_001.ipynb)
+
 get WordAndDocSimilarity instance
 ```python
 sim = wd2v.sim
