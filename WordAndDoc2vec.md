@@ -1,3 +1,5 @@
+source -> https://github.com/darecophoenixx/wordroid.sblo.jp/tree/master/lib/feature_eng
+
 # Overview
 We often want to simultaneously obtain the feature vector of the user and purchased item. A similar example is the feature vector of the document and words contained in that document. In such a case, using dimensionality reduction is one solution.  
 Kaggle kernel -> [Various dimensionality reduction](https://www.kaggle.com/wordroid/various-dimensionality-reduction)
