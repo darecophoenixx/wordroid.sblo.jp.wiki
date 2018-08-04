@@ -18,7 +18,7 @@ source -> https://github.com/darecophoenixx/wordroid.sblo.jp/tree/master/lib/fea
 
 ## preparation
 You need to create the following objects in advance.
-* doc_seq (instance of DocSeq)
+* doc_seq (sequence)
 * word_dic (instance of gensim.corpora.dictionary.Dictionary)
 * doc_dic (instance of gensim.corpora.dictionary.Dictionary)
 
