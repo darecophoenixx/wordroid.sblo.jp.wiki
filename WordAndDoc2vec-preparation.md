@@ -216,7 +216,7 @@ class DocSeq(Sequence):
         '''
         index=0 must be a place holder.
         '''
-        self.word_dic = gensim.corpora.Dictionary([['PL_DUMMY']], prune_at=None)
+        self.word_dic = gensim.corpora.Dictionary([['PH_DUMMY']], prune_at=None)
         
         self.word_dic.add_documents([list(self.cols)], prune_at=None)
     
