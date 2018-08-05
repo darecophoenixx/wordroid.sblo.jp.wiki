@@ -6,7 +6,7 @@ Kaggle kernel -> [Various dimensionality reduction](https://www.kaggle.com/wordr
 
 WordAndDoc2vec simultaneously obtain feature vectors of the row side and the column side (like documents and words).
 
-This methodology is based on the idea of word2vec.
+This methodology is based on the idea of word2vec. It is truly a wonderful idea.
 
 [demo](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/WordAndDoc2vec-demos)
 
