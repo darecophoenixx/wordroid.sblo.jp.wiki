@@ -59,6 +59,6 @@ lower : associated images
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00047.png">
 
 Ⅰ→Ⅲ : obtain abstract image  
-Ⅰ→Ⅳ : input obtained abstract image and get digit
+Ⅲ→Ⅰ→Ⅳ : input obtained abstract image and get digit
 
 
