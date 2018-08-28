@@ -18,7 +18,7 @@ This methodology is based on the idea of word2vec. It is truly a wonderful idea.
 
 ## preparation
 You need to create the following objects in advance.
-* doc_seq (sequence)
+* doc_seq (sequence : sentences like gensim)
 * word_dic (instance of gensim.corpora.dictionary.Dictionary)
 * doc_dic (instance of gensim.corpora.dictionary.Dictionary)
 
