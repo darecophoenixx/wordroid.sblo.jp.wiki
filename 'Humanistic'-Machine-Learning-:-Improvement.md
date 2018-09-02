@@ -11,6 +11,8 @@ At learning, we will be considering a few candidates.
 
 Therefore, we also enter information that there are several candidates. Even in learning of neural networks, it is known that such perturbation increases the efficiency of learning.
 
+The additional path is as follows. (This path is also not an image -> category path.)
+
 ![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00056.png)
 
 ## change docoder
