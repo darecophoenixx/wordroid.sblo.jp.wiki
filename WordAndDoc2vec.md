@@ -4,7 +4,7 @@ source -> https://github.com/darecophoenixx/wordroid.sblo.jp/tree/master/lib/fea
 We often want to simultaneously obtain the feature vector of the user and purchased item. A similar example is the feature vector of the document and words contained in that document. In such a case, using dimensionality reduction is one solution.  
 Kaggle kernel -> [Various dimensionality reduction](https://www.kaggle.com/wordroid/various-dimensionality-reduction)
 
-WordAndDoc2vec simultaneously obtain feature vectors of the row side and the column side (like documents and words).
+WordAndDoc2vec simultaneously calculates feature vectors of the row side and the column side (like marketing data such as users and purchased items or data such as documents and words).  
 
 This methodology is based on the idea of word2vec. It is truly a wonderful idea.
 
