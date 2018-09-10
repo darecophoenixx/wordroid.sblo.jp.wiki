@@ -15,3 +15,5 @@ dimensions of feature vector is 2
 
 ## [demo_Reuters_newswire_topics_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/lib/feature_eng/demo/demo_Reuters_newswire_topics_001.ipynb)
 use dataset Reuters newswire topics
+
+# matrix factorization
