@@ -1,3 +1,7 @@
+```
+pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
+```
+
 # GaussianKernel layer
 [GaussianKernel layer](https://github.com/darecophoenixx/wordroid.sblo.jp/tree/master/lib/keras_ex/gkernel)
 
