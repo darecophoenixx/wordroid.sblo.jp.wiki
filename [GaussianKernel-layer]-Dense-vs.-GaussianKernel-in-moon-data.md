@@ -1,5 +1,4 @@
-Dense vs. GaussianKernel in moon data
-----
+
 
 Let's see the difference in expressiveness between dense layer and GaussianKernel layer.
 
