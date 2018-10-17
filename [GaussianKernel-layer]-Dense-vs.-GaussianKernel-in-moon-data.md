@@ -1,7 +1,6 @@
+Let's see the difference in expressiveness between dense layer and GaussianKernel layer.  
 
-
-Let's see the difference in expressiveness between dense layer and GaussianKernel layer.
-
+[example in SVM](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/lib/keras_ex/gkernel/demo/demo01_svm_01.ipynb)
 
 # Moon data
 Moon data are two interleaving half circles like the following.  
