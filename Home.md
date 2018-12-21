@@ -21,3 +21,5 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 [WordAndDoc2vec demos](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/WordAndDoc2vec-demos)
 
 ![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00044.png)
+
+# Japanese KANJI ensemble
