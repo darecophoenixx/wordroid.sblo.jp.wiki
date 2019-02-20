@@ -130,7 +130,7 @@ state :: random state
 |[10006](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10006)|0.98|0.95242|
 |[ensemble008](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-ensemble008) (6 learners above)|0.99902|0.99200|
 
-The score of this kernel is the result of ensemble of 90 learners.
+The score of [this kernel](https://www.kaggle.com/wordroid/digit-recognizer-rbf-2-features-ensemble-0-99657) is the result of ensemble of 90 learners.
 
 |state|training data<br/>(f1 macro avg)|test data<br/>kaggle LB score|
 |:--|--:|--:|
