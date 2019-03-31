@@ -33,6 +33,6 @@ use dataset Reuters newswire topics
 * low col length (col length 2000)
 
 ## kaggle kernel
-* [WordAndDoc2vec lowcol 200]()
+* [WordAndDoc2vec lowcol 200](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-200)
 
 # matrix factorization
