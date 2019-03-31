@@ -18,7 +18,7 @@ use dataset Reuters newswire topics
 
 ## kaggle kernel
 * [usage of WordAndDoc2vec](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec)
-  * aa
+  * num features = 2
 * [usage of WordAndDoc2vec ()]()
   * num features = 3
   * PCA
