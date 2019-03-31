@@ -31,4 +31,7 @@ use dataset Reuters newswire topics
 ## [demo_sample_data_004_lowcol2000](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_004_lowcol2000.ipynb)
 * low col length (col length 2000)
 
+## kaggle kernel
+* [WordAndDoc2vec lowcol 200]()
+
 # matrix factorization
