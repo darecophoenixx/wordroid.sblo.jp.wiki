@@ -16,6 +16,14 @@ dimensions of feature vector is 2
 ## [demo_Reuters_newswire_topics_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/lib/feature_eng/demo/demo_Reuters_newswire_topics_001.ipynb)
 use dataset Reuters newswire topics
 
+## kaggle kernel
+* [usage of WordAndDoc2vec](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec)
+** aa
+* [usage of WordAndDoc2vec ()]()
+** num features = 3
+** PCA
+** t-SNE
+
 # no negative sampling
 ## [demo_sample_data_003_lowcol200](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol200.ipynb)
 * low col length (col length 200)
