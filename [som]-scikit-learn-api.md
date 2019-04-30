@@ -23,7 +23,7 @@ som.sksom(kshape,
 * ['r' and 'gamma'](#r-and-gamma)
 * form='sphere'
 * early_stopping
-* prepare initial landmarks
+* [prepare initial landmarks](#prepare-initial-landmarks)
 
 # quick start with iris
 Kaggle kernel: [[som] scikit-learn api](https://www.kaggle.com/wordroid/som-scikit-learn-api)  
