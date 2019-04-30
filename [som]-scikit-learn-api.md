@@ -32,6 +32,8 @@ sobj.fit(X_sc)
 ```
 ![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00128.png)
 
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00127.png" width="200">
+
 # train
 
 # predict
