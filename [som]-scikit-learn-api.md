@@ -249,4 +249,16 @@ https://www.kaggle.com/wordroid/som-and-scikit-learn-api#Moon-Data
 |<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00153.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00153.png)|
 |<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00154.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00154.png)|
 
+## train from linear init
+https://www.kaggle.com/wordroid/som-and-scikit-learn-api#train-from-linear-init
+
+|img|src|
+|:- |:-:|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00155.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00155.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00156.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00156.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00157.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00157.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00158.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00158.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00159.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00159.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00160.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00160.png)|
+
 
