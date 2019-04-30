@@ -22,7 +22,7 @@ som.sksom(kshape,
 * [predict_proba](#predict_proba)
 * ['r' and 'gamma'](#r-and-gamma)
 * form='sphere'
-* early_stopping
+* [early_stopping](#early_stopping)
 * [prepare initial landmarks](#prepare-initial-landmarks)
 
 # quick start with iris
