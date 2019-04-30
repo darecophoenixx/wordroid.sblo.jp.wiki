@@ -9,7 +9,6 @@ and attributes labels\_ too.
 som.sksom(kshape,
           form=None,
           init_K=None,
-          rand_stat=0,
           r=None, gamma=None,
           alpha=1.0,
           it=5, early_stopping=(5, 1e-07),
