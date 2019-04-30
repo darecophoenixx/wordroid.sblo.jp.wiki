@@ -261,4 +261,16 @@ https://www.kaggle.com/wordroid/som-and-scikit-learn-api#train-from-linear-init
 |<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00159.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00159.png)|
 |<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00160.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00160.png)|
 
+## sphere
+https://www.kaggle.com/wordroid/som-and-scikit-learn-api#sphere
+
+|img|src|
+|:- |:-:|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00161.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00161.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00162.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00162.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00163.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00163.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00164.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00164.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00165.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00165.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00166.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00166.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00167.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00167.png)|
 
