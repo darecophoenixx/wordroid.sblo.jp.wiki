@@ -16,7 +16,7 @@ som.sksom(kshape,
 ```
 
 # Contents
-* quick start with iris
+* [quick start with iris](#quick-start-with-iris)
 * train
 * predict
 * predict_proba
