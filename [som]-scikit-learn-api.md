@@ -204,18 +204,16 @@ som.sksom(kshape,
 ![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00129.png)
 
 # som gallery
-
 ## prepare initial landmarks (random)
 https://www.kaggle.com/wordroid/som-and-scikit-learn-api#prepare-initial-landmarks-(random)  
-<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00129.png" width="350">  
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00129.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00129.png)  
+
 
 ## prepare initial landmarks (linear)
 https://www.kaggle.com/wordroid/som-and-scikit-learn-api#prepare-initial-landmarks-(linear)  
-<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00130.png" width="350">  
-
-<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00134.png" width="350">  
-
-<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00135.png" width="350">  
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00130.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00130.png)  
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00134.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00134.png)  
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00135.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00135.png)  
 
 
 
