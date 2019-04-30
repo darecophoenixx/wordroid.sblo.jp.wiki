@@ -15,6 +15,7 @@ som.sksom(kshape,
           verbose=0, dtype=<class 'numpy.float64'>)
 ```
 
+# Contents
 * quick start with iris
 * train
 * predict
