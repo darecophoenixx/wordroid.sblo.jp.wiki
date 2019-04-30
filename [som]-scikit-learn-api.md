@@ -274,3 +274,14 @@ https://www.kaggle.com/wordroid/som-and-scikit-learn-api#sphere
 |<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00166.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00166.png)|
 |<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00167.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00167.png)|
 
+## Digit 8x8
+https://www.kaggle.com/wordroid/som-and-scikit-learn-api#Digit-8x8
+
+|img|src|
+|:- |:-:|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00168.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00168.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00169.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00169.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00170.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00170.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00171.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00171.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00172.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00172.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00173.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00173.png)|
