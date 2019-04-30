@@ -171,7 +171,7 @@ By default, som is mapped to cells arranged in a two-dimensional plane. Therefor
 |0|**A0**(0,0)|(0,1)->1|(0,2)->2|(0,3)->3|(0,4)->4|...|
 |1|(1,0)->1|(1,1)->sqrt(2)|(1,2)->sqrt(5)|(1,3)|(1,4)|...|
 |2|(2,0)->2|(2,1)->sqrt(5)|(2,2)->sqrt(8)|(2,3)|(2,4)|...|
-|3|(3,0)->3|(3,1)->sqrt(10)|(3,2)|(3,3)|(3,4)->sqrt(9+16)|...|
+|3|(3,0)->3|(3,1)->sqrt(10)|(3,2)|(3,3)|(3,4)->5|...|
 
 When form is set to 'sphere', each cell is arranged to sphere surface.  
 Please see [kaggle kernel](https://www.kaggle.com/wordroid/som-and-scikit-learn-api?scriptVersionId=13552170#sphere).  
