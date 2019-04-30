@@ -82,6 +82,9 @@ sobj = som.sksom((20, 30), init_K=sobj_init.K.copy(), r=(1.5, 1.0))
 
 # prepare initial landmarks
 ## linear landmarks
-[prepare initial landmarks (linear)](https://www.kaggle.com/wordroid/som-and-scikit-learn-api#prepare-initial-landmarks-(linear))
+[prepare initial landmarks (linear)](https://www.kaggle.com/wordroid/som-and-scikit-learn-api#prepare-initial-landmarks-(linear))  
+![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00130.png)
+
 ## random landmarks
-[prepare initial landmarks (random)](https://www.kaggle.com/wordroid/som-and-scikit-learn-api#prepare-initial-landmarks-(random))
+[prepare initial landmarks (random)](https://www.kaggle.com/wordroid/som-and-scikit-learn-api#prepare-initial-landmarks-(random))  
+![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00129.png)
