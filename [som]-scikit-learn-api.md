@@ -20,7 +20,7 @@ som.sksom(kshape,
 * train
 * predict
 * predict_proba
-* 'r' and 'gamma'
+* ['r' and 'gamma'](#r-and-gamma)
 * form='sphere'
 * early_stopping
 * prepare initial landmarks
