@@ -166,15 +166,14 @@ sobj = som.sksom((20, 30), init_K=sobj_init.K.copy(), r=(1.5, 1.0))
 # form='sphere'
 By default, som is mapped to cells arranged in a two-dimensional plane. Therefore, the distance of each cell from A0 is as follows.
 
-|-|A|B|C|D|E|F|...|
-|:- |:- |:- |:- |:- |:- |:- |:- |
-|0|**A0**(0,0)|(0,1)->1|(0,2)->2|(0,3)->3|(0,4)|(0,5)|...|
-|1|(1,0)->1|(1,1)->sqrt(2)|(1,2)->sqrt(5)|(1,3)|(1,4)|(1,5)|...|
-|2|(2,0)->2|(2,1)->sqrt(5)|(2,2)->sqrt(8)|(2,3)|(2,4)|(2,5)|...|
-|3|(3,0)->3|(3,1)->sqrt(10)|(3,2)|(3,3)|(3,4)|(3,5)->sqrt(9+25)|...|
+|-|A|B|C|D|E|...|
+|:- |:- |:- |:- |:- |:- |:- |
+|0|**A0**(0,0)|(0,1)->1|(0,2)->2|(0,3)->3|(0,4)->4|...|
+|1|(1,0)->1|(1,1)->sqrt(2)|(1,2)->sqrt(5)|(1,3)|(1,4)|...|
+|2|(2,0)->2|(2,1)->sqrt(5)|(2,2)->sqrt(8)|(2,3)|(2,4)|...|
+|3|(3,0)->3|(3,1)->sqrt(10)|(3,2)|(3,3)|(3,4)->sqrt(9+16)|...|
 
-
-
+When form is set to 'sphere', each cell is arranged to sphere surface.
 
 # early_stopping
 This stops learning when 'mean distance to closest landmark' does not decrease.  
