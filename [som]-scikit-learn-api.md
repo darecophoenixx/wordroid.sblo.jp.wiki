@@ -35,6 +35,8 @@ sobj.fit(X_sc)
 
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00127.png" width="250">
 
+Kaggle kernel: [[som] scikit-learn api](https://www.kaggle.com/wordroid/som-scikit-learn-api)
+
 # train
 
 # predict
