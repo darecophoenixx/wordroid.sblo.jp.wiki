@@ -212,11 +212,11 @@ https://www.kaggle.com/wordroid/som-and-scikit-learn-api#prepare-initial-landmar
 ## prepare initial landmarks (linear)
 https://www.kaggle.com/wordroid/som-and-scikit-learn-api#prepare-initial-landmarks-(linear)  
 
-<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00130.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00130.png)  
-
-<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00134.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00134.png)  
-
-<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00135.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00135.png)  
+|img|src|
+|:- |:-:|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00130.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00130.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00134.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00134.png)|
+|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00135.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00135.png)|
 
 ## iris sksom
 https://www.kaggle.com/wordroid/som-and-scikit-learn-api#sksom  
