@@ -165,6 +165,10 @@ sobj = som.sksom((20, 30), init_K=sobj_init.K.copy(), r=(1.5, 1.0))
 
 # form='sphere'
 
+||x0|x1|x2|x3|x4|x5|x6|x7|x8|x9|...|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+
+
 # early_stopping
 This stops learning when 'mean distance to closest landmark' does not decrease.  
 By default, learning is interrupted when the decrease width being less than tol (=1.0e-7) counts 5 times.
