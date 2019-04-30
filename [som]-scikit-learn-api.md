@@ -163,6 +163,22 @@ If r is set to a sequence, r decreases from r[0] to r[1] during training.
 sobj = som.sksom((20, 30), init_K=sobj_init.K.copy(), r=(1.5, 1.0))
 ```
 
+# form='sphere'
+
+# early_stopping
+This stops learning when 'mean distance to closest landmark' does not decrease.  
+By default, learning is interrupted when the decrease width being less than tol (=1.0e-7) counts 5 times.
+```python
+som.sksom(kshape,
+          form=None,
+          init_K=None,
+          rand_stat=0,
+          r=None, gamma=None,
+          alpha=1.0,
+          it=5, early_stopping=(5, 1e-07),
+          verbose=0, dtype=<class 'numpy.float64'>)
+```
+
 # prepare initial landmarks
 ## linear landmarks
 [prepare initial landmarks (linear)](https://www.kaggle.com/wordroid/som-and-scikit-learn-api#prepare-initial-landmarks-(linear))  
