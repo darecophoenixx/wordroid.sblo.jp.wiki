@@ -205,6 +205,9 @@ som.sksom(kshape,
 
 # som gallery
 
+## prepare initial landmarks
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00130.png" width="350">  
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00129.png" width="350">  
 
 
 
