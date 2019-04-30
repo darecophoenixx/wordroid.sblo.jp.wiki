@@ -44,7 +44,7 @@ train som map
 sobj.fit(X_sc)
 ```
 
-If you want to change the parameter and execute it, please do as follows.
+If you want to change the parameter and fit it, please do as follows.
 ```python
 sobj.verbose = 2
 sobj.r = (1.0, 0.5)
