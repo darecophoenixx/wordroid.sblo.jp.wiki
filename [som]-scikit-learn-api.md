@@ -39,6 +39,20 @@ sobj.fit(X_sc)
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00127.png" width="250">
 
 # train
+train som map
+```python
+sobj.fit(X_sc)
+```
+
+If you want to change the parameter and execute it, please do as follows.
+```python
+sobj.verbose = 2
+sobj.r = (1.0, 0.5)
+sobj.it = 1500
+sobj.early_stopping = (5, 1.0e-5)
+
+sobj.fit(X_sc)
+```
 
 # predict
 
