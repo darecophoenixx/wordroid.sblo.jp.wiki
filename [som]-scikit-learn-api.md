@@ -27,7 +27,7 @@ som.sksom(kshape,
 
 # quick start with iris
 Kaggle kernel: [[som] scikit-learn api](https://www.kaggle.com/wordroid/som-scikit-learn-api)  
-github: [demo_iris_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/som/demo_iris_002.ipynb)
+github: [demo_iris_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/som/demo_iris_002.ipynb) or [nbviewer](https://nbviewer.jupyter.org/github/darecophoenixx/wordroid.sblo.jp/blob/master/demo/som/demo_iris_002.ipynb)
 
 ```python
 sobj_init = som.SimpleSOM((20, 30), initialization_func='linear')
