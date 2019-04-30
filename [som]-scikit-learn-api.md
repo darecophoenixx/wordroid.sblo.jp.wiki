@@ -26,7 +26,7 @@ som.sksom(kshape,
 * [prepare initial landmarks](#prepare-initial-landmarks)
 
 # quick start with iris
-Kaggle kernel: [[som] scikit-learn api](https://www.kaggle.com/wordroid/som-scikit-learn-api)  
+Kaggle kernel: [som and scikit-learn api](https://www.kaggle.com/wordroid/som-and-scikit-learn-api)  
 github: [demo_iris_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/som/demo_iris_002.ipynb) or [nbviewer](https://nbviewer.jupyter.org/github/darecophoenixx/wordroid.sblo.jp/blob/master/demo/som/demo_iris_002.ipynb)
 
 ```python
