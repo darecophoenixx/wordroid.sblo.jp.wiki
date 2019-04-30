@@ -18,7 +18,7 @@ som.sksom(kshape,
 # Contents
 * [quick start with iris](#quick-start-with-iris)
 * [train](#train)
-* predict
+* [predict](#predict)
 * predict_proba
 * ['r' and 'gamma'](#r-and-gamma)
 * form='sphere'
@@ -57,7 +57,7 @@ sobj.fit(X_sc)
 # predict
 'labels_' is a number assigned to each landmark (cell).
 ```python
-sobj.labels_
+>>> sobj.labels_
 
 array([  0,   1,   2,   3,   4,   5,   6,   7,   8,   9,  10,  11,  12,
         13,  14,  15,  16,  17,  18,  19,  20,  21,  22,  23,  24,  25,
@@ -72,6 +72,14 @@ array([  0,   1,   2,   3,   4,   5,   6,   7,   8,   9,  10,  11,  12,
        ...
 ```
 
+'predict(X)' returns the nearest labels of input.
+```python
+>>> sobj.landmarks_[:30]
+
+
+>>> sobj.predict(sobj.landmarks_[:30])
+
+'''
 
 # predict_proba
 
