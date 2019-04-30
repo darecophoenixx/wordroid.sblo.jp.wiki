@@ -15,6 +15,15 @@ som.sksom(kshape,
           verbose=0, dtype=<class 'numpy.float64'>)
 ```
 
+## quick start with iris
+```python
+sobj_init = som.SimpleSOM((20, 30), initialization_func='linear')
+sobj = som.sksom((20, 30), init_K=sobj_init.K.copy(), r=1.5, it=1500, verbose=2)
+sobj.fit(X_sc)
+```
+
+
+* quick start
 * train
 * predict
 * predict_proba
@@ -24,6 +33,13 @@ som.sksom(kshape,
 * prepare initial landmarks
 
 
+
+# quick start with iris
+```python
+sobj_init = som.SimpleSOM((20, 30), initialization_func='linear')
+sobj = som.sksom((20, 30), init_K=sobj_init.K.copy(), r=1.5, it=1500, verbose=2)
+sobj.fit(X_sc)
+```
 
 # train
 
