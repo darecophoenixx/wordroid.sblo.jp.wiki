@@ -213,33 +213,33 @@ https://www.kaggle.com/wordroid/som-and-scikit-learn-api#prepare-initial-landmar
 https://www.kaggle.com/wordroid/som-and-scikit-learn-api#prepare-initial-landmarks-(linear)  
 
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00130.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00130.png)  
----
+
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00134.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00134.png)  
----
+
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00135.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00135.png)  
 
 ## iris sksom
 https://www.kaggle.com/wordroid/som-and-scikit-learn-api#sksom  
 
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00136.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00136.png)  
----
+
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00137.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00137.png)  
----
+
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00138.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00138.png)  
----
+
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00139.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00139.png)  
----
+
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00140.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00140.png)  
----
+
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00141.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00141.png)  
----
+
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00142.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00142.png)  
----
+
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00143.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00143.png)  
----
+
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00144.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00144.png)  
----
-<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00145.png" width="350">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00145.png)  
+
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00145.png" width="350" style="border: 1px #888888 solid;">[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00145.png)  
 
 
 
