@@ -24,6 +24,7 @@ som.sksom(kshape,
 * [form='sphere'](#formsphere)
 * [early_stopping](#early_stopping)
 * [prepare initial landmarks](#prepare-initial-landmarks)
+* [som gallery]()
 
 # quick start with iris
 Kaggle kernel: [som and scikit-learn api](https://www.kaggle.com/wordroid/som-and-scikit-learn-api)  
@@ -201,3 +202,9 @@ som.sksom(kshape,
 ## random landmarks
 [prepare initial landmarks (random)](https://www.kaggle.com/wordroid/som-and-scikit-learn-api#prepare-initial-landmarks-(random))  
 ![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00129.png)
+
+# som gallery
+
+
+
+
