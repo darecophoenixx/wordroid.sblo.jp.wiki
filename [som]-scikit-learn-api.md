@@ -19,7 +19,7 @@ som.sksom(kshape,
 * [quick start with iris](#quick-start-with-iris)
 * [train](#train)
 * [predict](#predict)
-* predict_proba
+* [predict_proba](#predict_proba)
 * ['r' and 'gamma'](#r-and-gamma)
 * form='sphere'
 * early_stopping
