@@ -173,7 +173,11 @@ By default, som is mapped to cells arranged in a two-dimensional plane. Therefor
 |2|(2,0)->2|(2,1)->sqrt(5)|(2,2)->sqrt(8)|(2,3)|(2,4)|...|
 |3|(3,0)->3|(3,1)->sqrt(10)|(3,2)|(3,3)|(3,4)->sqrt(9+16)|...|
 
-When form is set to 'sphere', each cell is arranged to sphere surface.
+When form is set to 'sphere', each cell is arranged to sphere surface.  
+Please see [kaggle kernel](https://www.kaggle.com/wordroid/som-and-scikit-learn-api?scriptVersionId=13552170#sphere).  
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00131.png" width="250">  
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00132.png" width="250">  
+<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00133.png" width="250">
 
 # early_stopping
 This stops learning when 'mean distance to closest landmark' does not decrease.  
