@@ -21,6 +21,7 @@ sobj_init = som.SimpleSOM((20, 30), initialization_func='linear')
 sobj = som.sksom((20, 30), init_K=sobj_init.K.copy(), r=1.5, it=1500, verbose=2)
 sobj.fit(X_sc)
 ```
+![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00128.png)
 
 
 * quick start
