@@ -44,6 +44,28 @@ sobj.fit(X_sc)
 
 # predict_proba
 
+# 'r' and 'gamma'
+You don't have to take care about gamma. 'r' is a radius of the training area in som-algorithm.
+```python
+gamma = 1.0 / (2.0 * r**2)
+```
+
+If r is set to None, decreases from min(kshape) to one during training.  
+(e.g.) kshape = (20, 30): r decreases from 20 to 1
+```python
+sobj = som.sksom((20, 30), init_K=sobj_init.K.copy(), r=None)
+```
+
+If r is set to a atomic number, r does not change during training.
+```python
+sobj = som.sksom((20, 30), init_K=sobj_init.K.copy(), r=1.5)
+```
+
+If r is set to a sequence, r decreases from r[0] to r[1] during training.  
+```python
+sobj = som.sksom((20, 30), init_K=sobj_init.K.copy(), r=(1.5, 1.0))
+```
+
 # prepare initial landmarks
 ## linear landmarks
 ## random landmarks
