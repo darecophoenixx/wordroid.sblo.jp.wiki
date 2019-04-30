@@ -71,7 +71,7 @@ array([  0,   1,   2,   3,   4,   5,   6,   7,   8,   9,  10,  11,  12,
        ...
 ```
 
-'predict(X)' returns the nearest labels of input.
+'predict(X)' returns the nearest labels of input X.
 ```python
 >>> sobj.landmarks_[:10]
 array([[-1.77355618, -0.20247989, -1.41455076, -1.36173539],
