@@ -31,7 +31,7 @@ Kaggle kernel: [som and scikit-learn api](https://www.kaggle.com/wordroid/som-an
 github: [demo_iris_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/som/demo_iris_002.ipynb) or [nbviewer](https://nbviewer.jupyter.org/github/darecophoenixx/wordroid.sblo.jp/blob/master/demo/som/demo_iris_002.ipynb)
 
 ```python
-sobj_init = som.SimpleSOM((20, 30), initialization_func='linear')
+sobj_init = som.SimpleSOM((20, 30), initialization_func='linear') # prepare initial landmarks
 sobj = som.sksom((20, 30), init_K=sobj_init.K.copy(), r=1.5, it=1500, verbose=2)
 sobj.fit(X_sc)
 ```
@@ -110,7 +110,7 @@ array([393,  94, 211,  90, 391, 512, 270, 303,   0, 153, 515, 301,  62,
 'predict_proba()' returns probability array of shape = [n_query, n_landmarks].
 
 ```python
->>> sobj.predict_proba(sobj.landmarks_[:15])[:,:5]
+>>> sobj.predict_proba(sobj.landmarks_[:10])[:,:5]
 array([[1.        , 0.99921379, 0.98628817, 0.90871321, 0.6815818 ],
        [0.99921379, 1.        , 0.99178157, 0.91701096, 0.68526367],
        [0.98628817, 0.99178157, 1.        , 0.94782986, 0.7160675 ],
@@ -121,11 +121,6 @@ array([[1.        , 0.99921379, 0.98628817, 0.90871321, 0.6815818 ],
        [0.22508666, 0.22952648, 0.25748486, 0.38557361, 0.54499996],
        [0.15806833, 0.16178331, 0.18443561, 0.28675535, 0.41946043],
        [0.11838124, 0.12136567, 0.13994971, 0.22847696, 0.35775143],
-       [0.08413196, 0.08658928, 0.10158735, 0.17363917, 0.28557127],
-       [0.06893881, 0.07133428, 0.08488281, 0.14350397, 0.22334369],
-       [0.05978372, 0.06197791, 0.07375697, 0.11889983, 0.16813433],
-       [0.05586494, 0.05788048, 0.06843966, 0.10584237, 0.13981162],
-       [0.06301244, 0.06553577, 0.07804621, 0.11824167, 0.14800245]])
 ```
 
 ```python
