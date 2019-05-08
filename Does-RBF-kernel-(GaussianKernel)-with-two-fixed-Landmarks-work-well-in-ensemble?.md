@@ -14,8 +14,8 @@ In this article we used keras. We used the [GaussianKernel layer](https://github
 |[10005](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10005?scriptVersionId=9883254)|0.85571|
 |[10006](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10006?scriptVersionId=9883275)|0.87328|
 |||
-|[ensemble007](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-2-ensemble007) (6 learners above)|**<span style="color:blue">0.99228</span>**|
-|[ensemble018](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-ensemble018) (90 learners)|**<span style="color:blue">0.99514</span>**|
+|[ensemble007](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-2-ensemble007?scriptVersionId=10174057) (6 learners above)|**<span style="color:blue">0.99228</span>**|
+|[ensemble018](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-ensemble018?scriptVersionId=10175184) (90 learners)|**<span style="color:blue">0.99514</span>**|
 
 
 # Overview
@@ -101,8 +101,8 @@ The results of ensemble by soft voting of these results are as follows.
 
 |state|training data<br/>(f1 macro avg)|test data<br/>kaggle LB score|
 |:--|--:|--:|
-|[ensemble007](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-2-ensemble007) (6 learners above)|0.99795|0.99228|
-|[ensemble018](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-ensemble018) (90 learners)|0.99905|0.99514|
+|[ensemble007](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-2-ensemble007?scriptVersionId=10174057) (6 learners above)|0.99795|0.99228|
+|[ensemble018](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-ensemble018?scriptVersionId=10175184) (90 learners)|0.99905|0.99514|
 
 # Another network
 We changed the classifier in the network as follows.
