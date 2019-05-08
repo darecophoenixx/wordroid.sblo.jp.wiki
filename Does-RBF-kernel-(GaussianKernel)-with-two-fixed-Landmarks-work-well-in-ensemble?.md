@@ -130,10 +130,10 @@ state :: random state
 |[10004](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10004?scriptVersionId=10096208)|0.99|0.97014|
 |[10005](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10005?scriptVersionId=10096225)|0.99|0.96742|
 |[10006](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10006?scriptVersionId=10096236)|0.98|0.95242|
-|[ensemble008](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-ensemble008) (6 learners above)|0.99902|0.99200|
+|[ensemble008](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-ensemble008?scriptVersionId=10174604) (6 learners above)|0.99902|0.99200|
 
-The score of [this kernel](https://www.kaggle.com/wordroid/digit-recognizer-rbf-2-features-ensemble-0-99657) is the result of ensemble of 90 learners.
+The score of [this kernel](https://www.kaggle.com/wordroid/digit-recognizer-rbf-2-features-ensemble-0-99657?scriptVersionId=10467819) is the result of ensemble of 90 learners.
 
 |state|training data<br/>(f1 macro avg)|test data<br/>kaggle LB score|
 |:--|--:|--:|
-|this kernel|0.99801|0.99657|
+|[this kernel](https://www.kaggle.com/wordroid/digit-recognizer-rbf-2-features-ensemble-0-99657?scriptVersionId=10467819)|0.99801|0.99657|
