@@ -136,4 +136,4 @@ The score of [this kernel](https://www.kaggle.com/wordroid/digit-recognizer-rbf-
 
 |state|training data<br/>(f1 macro avg)|test data<br/>kaggle LB score|
 |:--|--:|--:|
-|[this kernel](https://www.kaggle.com/wordroid/digit-recognizer-rbf-2-features-ensemble-0-99657?scriptVersionId=10467819)|0.99801|0.99657|
+|[Digit Recognizer RBF 2 features ensemble 0.99657](https://www.kaggle.com/wordroid/digit-recognizer-rbf-2-features-ensemble-0-99657?scriptVersionId=10467819)|0.99801|0.99657|
