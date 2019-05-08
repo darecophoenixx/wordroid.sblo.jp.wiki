@@ -33,7 +33,7 @@ Let's see the output of LAYER-1 and the landmark of LAYER-2. You can see that th
 
 |state|image|
 |:-|:-:|
-|[10001](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10001?scriptVersionId=11316674)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00111.png)|
+|[10001](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10001?scriptVersionId=11316674)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00110.png)|
 
 
 
