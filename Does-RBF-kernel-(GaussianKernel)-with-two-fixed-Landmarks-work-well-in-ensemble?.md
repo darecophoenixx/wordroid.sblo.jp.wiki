@@ -8,11 +8,11 @@ In this article we used keras. We used the [GaussianKernel layer](https://github
 |...|kaggle LB score|
 |:--|--:|
 |[10001](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10001?scriptVersionId=9882404)|0.77528|
-|[10002](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10002)|0.86085|
-|[10003](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10003)|0.83028|
-|[10004](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10004)|0.82985|
-|[10005](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10005)|0.85571|
-|[10006](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10006)|0.87328|
+|[10002](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10002?scriptVersionId=9882471)|0.86085|
+|[10003](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10003?scriptVersionId=9882522)|0.83028|
+|[10004](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10004?scriptVersionId=9883212)|0.82985|
+|[10005](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10005?scriptVersionId=9883254)|0.85571|
+|[10006](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10006?scriptVersionId=9883275)|0.87328|
 |||
 |[ensemble007](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-2-ensemble007) (6 learners above)|**<span style="color:blue">0.99228</span>**|
 |[ensemble018](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-ensemble018) (90 learners)|**<span style="color:blue">0.99514</span>**|
@@ -79,9 +79,9 @@ Let's see the output of the RBF kernel in several learner using different landma
 
 |state|image|state|image|
 |:-|:-:|:-|:-:|
-|[10001](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10001?scriptVersionId=9882404)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00105_s10001.png)|[10002](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10002)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00105_s10002.png)|
-|[10003](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10003)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00105_s10003.png)|[10004](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10004)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00105_s10004.png)|
-|[10005](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10005)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00105_s10005.png)|[10006](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10006)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00105_s10006.png)|
+|[10001](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10001?scriptVersionId=9882404)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00105_s10001.png)|[10002](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10002?scriptVersionId=9882471)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00105_s10002.png)|
+|[10003](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10003?scriptVersionId=9882522)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00105_s10003.png)|[10004](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10004?scriptVersionId=9883212)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00105_s10004.png)|
+|[10005](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10005?scriptVersionId=9883254)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00105_s10005.png)|[10006](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10006?scriptVersionId=9883275)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00105_s10006.png)|
 
 state :: random state
 
@@ -91,11 +91,11 @@ The following is f1_score in the training data of each learner and Kaggle LB sco
 |state|training data<br/>(f1 macro avg)|test data<br/>kaggle LB score|
 |:--|--:|--:|
 |[10001](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10001?scriptVersionId=9882404)|0.72|0.77528|
-|[10002](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10002)|0.89|0.86085|
-|[10003](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10003)|0.81|0.83028|
-|[10004](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10004)|0.84|0.82985|
-|[10005](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10005)|0.87|0.85571|
-|[10006](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10006)|0.89|0.87328|
+|[10002](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10002?scriptVersionId=9882471)|0.89|0.86085|
+|[10003](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10003?scriptVersionId=9882522)|0.81|0.83028|
+|[10004](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10004?scriptVersionId=9883212)|0.84|0.82985|
+|[10005](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10005?scriptVersionId=9883254)|0.87|0.85571|
+|[10006](https://www.kaggle.com/wordroid/digit28-only-2-features-gkernel-bn-5-s10006?scriptVersionId=9883275)|0.89|0.87328|
 
 The results of ensemble by soft voting of these results are as follows.  
 
