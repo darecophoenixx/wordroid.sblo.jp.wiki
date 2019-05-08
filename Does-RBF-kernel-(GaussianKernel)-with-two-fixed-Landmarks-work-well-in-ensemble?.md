@@ -20,7 +20,7 @@ In this article we used keras. We used the [GaussianKernel layer](https://github
 
 # Overview
 * Network in Handwritten Digit Recognizer
-* Independence of multiple learner
+* Independence between learners
 * Result of the ensemble
 * Another network
 
