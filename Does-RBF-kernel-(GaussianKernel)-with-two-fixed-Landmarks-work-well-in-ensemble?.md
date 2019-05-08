@@ -74,7 +74,7 @@ We construct quasi SVM using RBF kernel (Gaussian kernel) and Dense layer (see [
 |1| GaussianKernel(RBF) | 128 | 2 |using TWO fixed Landmarks|
 |2| Dense | 2 | 10 | |
 
-# Independence of multiple learner
+# Independence of each learner
 Let's see the output of the RBF kernel in several learner using different landmarks. The output of this layer is two-dimensional since using two landmarks.
 
 |state|image|state|image|
@@ -112,7 +112,7 @@ We changed the classifier in the network as follows.
 |1| GaussianKernel(RBF) | 128 | 2 |using TWO fixed Landmarks|
 |2| <span style="color:blue">GaussianKernel(RBF)</span> | 2 | 10 | |
 
-## Independence of multiple learner
+## Independence of each learner
 |state|image|state|image|
 |:-|:-:|:-|:-:|
 |[10001](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10001?scriptVersionId=10096185)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00106_s10001.png)|[10002](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10002?scriptVersionId=10096193)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00106_s10002.png)|
