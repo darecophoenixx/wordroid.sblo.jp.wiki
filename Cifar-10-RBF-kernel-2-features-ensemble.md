@@ -33,7 +33,7 @@ Let's see the output of LAYER-1 and the landmark of LAYER-2. You can see that th
 
 |state|image|
 |:-|:-:|
-|[10001](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10001)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00110.png)|
+|[10001](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10001?scriptVersionId=11316674)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00110.png)|
 
 
 
@@ -44,15 +44,15 @@ The results of ensemble of these individual results are very good.
 
 |state|train data<br/>f1_score|test data<br/>kaggle LB|
 |:--|--:|--:|
-|[10001](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10001)|0.96747|0.87210|
-|[10002](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10002)|0.96433|0.87170|
-|[10003](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10003)|0.95208|0.86900|
+|[10001](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10001?scriptVersionId=11316674)|0.96747|0.87210|
+|[10002](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10002?scriptVersionId=11331793)|0.96433|0.87170|
+|[10003](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10003?scriptVersionId=11331801)|0.95208|0.86900|
 ||||
-|[3 learners above](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-ensemble01)|0.99123|**<span style="color:blue">0.91760</span>**|
+|[3 learners above](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-ensemble01?scriptVersionId=11335985)|0.99123|**<span style="color:blue">0.91760</span>**|
 ||||
-|[10004](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10004)|0.95641|0.87220|
-|[10005](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10005)|0.95259|0.86310|
-|[10006](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10006)|0.95889|0.87910|
-|[6 learners above](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-ensemble01)|0.99444|**<span style="color:blue">0.92530</span>**|
-|[9 learners](https://www.kaggle.com/wordroid/cifar-10-rbf-2-features-ensemble-lb-0-9304)|0.99534|**<span style="color:blue">0.93040</span>**|
+|[10004](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10004?scriptVersionId=11331810)|0.95641|0.87220|
+|[10005](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10005?scriptVersionId=11331815)|0.95259|0.86310|
+|[10006](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10006?scriptVersionId=11331820)|0.95889|0.87910|
+|[6 learners above](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-ensemble01?scriptVersionId=11335985)|0.99444|**<span style="color:blue">0.92530</span>**|
+|[9 learners](https://www.kaggle.com/wordroid/cifar-10-rbf-2-features-ensemble-lb-0-9304?scriptVersionId=11395283)|0.99534|**<span style="color:blue">0.93040</span>**|
 
