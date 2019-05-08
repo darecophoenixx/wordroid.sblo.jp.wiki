@@ -117,7 +117,7 @@ We changed the classifier in the network as follows.
 |:-|:-:|:-|:-:|
 |[10001](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10001?scriptVersionId=10096185)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00106_s10001.png)|[10002](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10002?scriptVersionId=10096193)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00106_s10002.png)|
 |[10003](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10003?scriptVersionId=10096201)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00106_s10003.png)|[10004](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10004?scriptVersionId=10096208)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00106_s10004.png)|
-|[10005](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10005?scriptVersionId=10096225)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00106_s10005.png)|[10006](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10006)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00106_s10006.png)|
+|[10005](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10005?scriptVersionId=10096225)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00106_s10005.png)|[10006](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10006?scriptVersionId=10096236)|![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00106_s10006.png)|
 
 state :: random state
 
@@ -129,7 +129,7 @@ state :: random state
 |[10003](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10003?scriptVersionId=10096201)|1.00|0.97714|
 |[10004](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10004?scriptVersionId=10096208)|0.99|0.97014|
 |[10005](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10005?scriptVersionId=10096225)|0.99|0.96742|
-|[10006](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10006)|0.98|0.95242|
+|[10006](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-s10006?scriptVersionId=10096236)|0.98|0.95242|
 |[ensemble008](https://www.kaggle.com/wordroid/digit28-2-features-gkernel-bn-gkgk-ensemble008) (6 learners above)|0.99902|0.99200|
 
 The score of [this kernel](https://www.kaggle.com/wordroid/digit-recognizer-rbf-2-features-ensemble-0-99657) is the result of ensemble of 90 learners.
