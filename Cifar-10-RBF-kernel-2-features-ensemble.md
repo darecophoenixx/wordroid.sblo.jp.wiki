@@ -1,6 +1,6 @@
 In Cifar-10 we tried the ensemble method with Digit Recognizer. Please see also '[Does RBF kernel with two fixed Landmarks work well in ensemble?](https://www.kaggle.com/wordroid/digit-recognizer-rbf-2-features-ensemble-0-99657)'.
 
-(Submitting the output submit.csv of [this kernel](https://www.kaggle.com/wordroid/cifar-10-rbf-2-features-ensemble-lb-0-9304) with '[CIFAR-10 - Object Recognition in Images](https://www.kaggle.com/c/cifar-10)' gives 0.9304.)
+(Submitting the output submit.csv of [this kernel](https://www.kaggle.com/wordroid/cifar-10-rbf-2-features-ensemble-lb-0-9304?scriptVersionId=11395283) with '[CIFAR-10 - Object Recognition in Images](https://www.kaggle.com/c/cifar-10)' gives 0.9304.)
 
 ## Whole model
 The input of network is 32x32x3, since the image data of Cifar-10 is an ordinary RGB image.
