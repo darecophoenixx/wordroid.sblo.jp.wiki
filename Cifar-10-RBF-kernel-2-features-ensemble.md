@@ -53,6 +53,6 @@ The results of ensemble of these individual results are very good.
 |[10004](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10004?scriptVersionId=11331810)|0.95641|0.87220|
 |[10005](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10005?scriptVersionId=11331815)|0.95259|0.86310|
 |[10006](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-s10006?scriptVersionId=11331820)|0.95889|0.87910|
-|[6 learners above](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-ensemble01?scriptVersionId=11335985)|0.99444|**<span style="color:blue">0.92530</span>**|
+|[6 learners above](https://www.kaggle.com/wordroid/cifar10-gkernel-2-features-gkgk7-da-ensemble02?scriptVersionId=11336397)|0.99444|**<span style="color:blue">0.92530</span>**|
 |[9 learners](https://www.kaggle.com/wordroid/cifar-10-rbf-2-features-ensemble-lb-0-9304?scriptVersionId=11395283)|0.99534|**<span style="color:blue">0.93040</span>**|
 
