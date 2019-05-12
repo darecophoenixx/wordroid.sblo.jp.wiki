@@ -37,7 +37,9 @@ sobj.fit(X_sc)
 ```
 ![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00128.png)
 
-<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00127.png" width="250">
+<div>
+<a href="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00127.png" target="_blank"><img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00127.png" width="250"></a>
+</div>
 
 # train
 train som map
