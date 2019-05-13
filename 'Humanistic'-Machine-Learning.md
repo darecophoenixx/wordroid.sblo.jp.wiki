@@ -1,5 +1,5 @@
 # Abstract
-When we look at an image and what digit it is. This is classification problem or pattern recognition.
+Identifying digits correctly from a dataset of handwritten images. This is classification problem or pattern recognition.
 
 Ordinary, when solving this problem by machine learning, inputs and outputs are set as follows:  
 
