@@ -3,7 +3,7 @@ Identifying digits correctly from a dataset of handwritten images. This is class
 
 Ordinary, when solving this problem by machine learning, inputs and outputs are set as follows:  
 
-|input|->|output (supervised data)|
+|input||output (supervised data)|
 |:-:|:-:|:-:|
 |image|->|digit|
 
