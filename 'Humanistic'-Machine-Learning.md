@@ -179,7 +179,9 @@ print(classification_report(y_test, np.argmax(pred_cls_test, axis=1)))
 
 avg / total       0.99      0.98      0.98       719
 ```
-In this example, a good estimation result is obtained.  
+In this example, a good estimation result is obtained.   
+
+***This model does not use digit values as supervised-data for learning.***  
 
 |model|code|f1-score<br>train data|f1-score<br>test data|number of incorrect<br>(test data)|
 |:-|:-|-:|-:|-:|
