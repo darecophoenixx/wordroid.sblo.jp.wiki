@@ -7,7 +7,8 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 [Dense vs. GaussianKernel in moon data](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/%5BGaussianKernel-layer%5D-Dense-vs.-GaussianKernel-in-moon-data)  
 
 ![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/demo01_01.png)  
-[Landmarks Animation (3 sec)](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/LM.gif) / [Landmarks Animation (10 sec)](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/LM001.gif)  
+
+[Landmarks Animation](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/%5BGaussianKernel-layer%5D-Landmarks-Animation)  
 
 # 'Humanistic' Machine Learning
 ['Humanistic' Machine Learning](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/'Humanistic'-Machine-Learning)  
