@@ -8,9 +8,9 @@
 <p><img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/LM.gif"></p>
 
 ### 10 sec
+<p><img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/LM001.gifz"></p>
+
 [Landmarks Animation (10 sec)](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/LM001.gif)  
 
 ## Landmarks Animation another example (5 sec)
 <p><img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/LM002_050.gif"></p>
-
-[Landmarks Animation another example (5 sec)](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/LM002_050.gif)
