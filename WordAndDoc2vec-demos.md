@@ -46,5 +46,6 @@ You can use this class when number of column is low.
 
 ## kaggle kernel
 * [WordAndDoc2vec lowcol 200](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-200)
+* [WordAndDoc2vec lowcol 200 (2 features)](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-200-2-features)
 
 # matrix factorization
