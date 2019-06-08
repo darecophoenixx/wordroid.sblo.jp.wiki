@@ -2,7 +2,7 @@ In the ensemble method, it is necessary that the correlation between multiple le
 
 In order to confront this issue, we challenged to obtain a highly independent learner by using RBF kernel with fixed landmarks in classifier just before output of the network.  
 
-In this article we used keras. We used the [GaussianKernel layer](https://github.com/darecophoenixx/wordroid.sblo.jp/tree/master/lib/keras_ex/gkernel) to implement the RBF kernel.  
+In this article we used keras. We used the [GaussianKernel layer (karas RBF layer)](https://github.com/darecophoenixx/wordroid.sblo.jp/tree/master/lib/keras_ex/gkernel) to implement the RBF kernel.  
 
 ## Result
 |...|kaggle LB score|
