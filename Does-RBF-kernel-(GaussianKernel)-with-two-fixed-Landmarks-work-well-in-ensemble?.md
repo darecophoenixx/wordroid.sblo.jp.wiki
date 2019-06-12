@@ -4,6 +4,9 @@ In order to confront this issue, we challenged to obtain a highly independent le
 
 In this article we used keras. We used the [GaussianKernel layer (karas RBF layer)](https://github.com/darecophoenixx/wordroid.sblo.jp/tree/master/lib/keras_ex/gkernel) to implement the RBF kernel.  
 
+see also [Cifar 10 RBF kernel 2 features ensemble](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/Cifar-10-RBF-kernel-2-features-ensemble)
+
+
 ## Result
 |...|kaggle LB score|
 |:--|--:|
