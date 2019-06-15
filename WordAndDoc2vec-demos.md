@@ -13,7 +13,7 @@ sample data like user and purchesed item (sparse matrix)
 dimensions of feature vector is 2  
 ![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00052.png)
 
-## [demo_Reuters_newswire_topics_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/lib/feature_eng/demo/demo_Reuters_newswire_topics_001.ipynb)
+## [demo_Reuters_newswire_topics_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_Reuters_newswire_topics_001.ipynb)
 use dataset Reuters newswire topics
 
 ## kaggle kernel
