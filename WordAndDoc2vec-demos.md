@@ -21,8 +21,6 @@ use dataset Reuters newswire topics
   * num features = 2
 * [usage of WordAndDoc2vec (num_features=3)](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec-num-features-3)
   * num features = 3
-  * PCA
-  * t-SNE
 
 # no negative sampling
 You can use this class when number of column is low.  
@@ -31,15 +29,11 @@ You can use this class when number of column is low.
 * low col length (col length 200)
 * num_features=3
 * WD2vec
-* PCA
-* t-SNE
 
 ## [demo_sample_data_003_lowcol200-num_features=2](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol200.ipynb)
 * low col length (col length 200)
 * num_features=2
 * WD2vec
-* PCA
-* t-SNE
 
 ## [demo_sample_data_004_lowcol2000](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol2000.ipynb)
 * low col length (col length 2000)
