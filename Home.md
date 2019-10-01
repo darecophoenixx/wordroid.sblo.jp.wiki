@@ -11,7 +11,8 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 
 [Landmarks Animation](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/%5BGaussianKernel-layer%5D-Landmarks-Animation)  
 
-# RBFClassifier RBFRegressor
+# RBFClassifier / RBFRegressor
+
 
 # 'Humanistic' Machine Learning
 ['Humanistic' Machine Learning](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/'Humanistic'-Machine-Learning)  
