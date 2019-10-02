@@ -12,6 +12,11 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 [Landmarks Animation](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/%5BGaussianKernel-layer%5D-Landmarks-Animation)  
 
 # RBFClassifier / RBFRegressor
+RBFClassifier / RBFRegressor is a scikit-learn API implemented in GaussianKernel layer.  
+RBFClassifier / RBFRegressor is :
+* High expressive power
+* High generalization performance
+* Fewer hyperparameters
 [RBFClassifier RBFRegressor](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/RBFClassifier-RBFRegressor)
 
 
