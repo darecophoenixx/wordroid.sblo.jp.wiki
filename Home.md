@@ -13,10 +13,12 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 
 # RBFClassifier / RBFRegressor
 RBFClassifier / RBFRegressor is a scikit-learn API implemented in GaussianKernel layer.  
+
 RBFClassifier / RBFRegressor is :
 * High expressive power
 * High generalization performance
 * Fewer hyperparameters
+
 [RBFClassifier RBFRegressor](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/RBFClassifier-RBFRegressor)
 
 
