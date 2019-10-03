@@ -88,7 +88,7 @@ clf.fit(xtrain, ytrain, epochs=200, verbose=0)
   - lr decreases with each stage of learning (learning rate annealing)
 - ``random_state`` : int or None, optional (default=None)
   - The seed of the pseudo random number generator
-- ``verbose`` : int, optional (default=0)
+- ``verbose`` : int, optional (default=1)
   - param for keras
 - ``epochs`` : int, optional (default=1)
   - param for keras
