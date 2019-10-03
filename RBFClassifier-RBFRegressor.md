@@ -71,7 +71,7 @@ clf.fit(xtrain, ytrain, epochs=200, verbose=0)
 - ``gamma`` : float or str, optional (default=None)
   - RBF kernel parameter
   - if using make_model_gkernel2 or make_model_gkernel3 for ``make_model_gkernel``, gamma is trained
-  - gamma='scale', use...
+  - gamma='scale', use ``1 / (nn * x.var())``
   - gamma=None, use...
 - ``reg_l1`` : float, optional (default=0.0)
   - regularization parameter of Dense
