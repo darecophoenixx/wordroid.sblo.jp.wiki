@@ -13,3 +13,22 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 <p><br><br><br></p>
 
 # Getting Started
+```python
+iris = datasets.load_iris()
+X = iris.data.astype(np.float32)
+Y = iris.target
+N = Y.size
+Y2 = keras.utils.to_categorical(Y, num_classes=3)
+
+index = np.arange(N)
+xtrain = X[index[index % 2 != 0],:]
+ytrain = Y2[index[index % 2 != 0]]
+xtest = X[index[index % 2 == 0],:]
+yans = Y2[index[index % 2 == 0]]
+
+clf = RBFClassifier(
+    num_lm=15,
+    lm_select_from_x=True
+)
+clf.fit(xtrain, ytrain, epochs=200, verbose=0)
+```
