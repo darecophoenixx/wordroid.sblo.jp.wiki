@@ -9,14 +9,14 @@ The features are :
 
 and very scalable compared to SVM, as it uses fewer landmarks ([Landmarks Animation](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/%5BGaussianKernel-layer%5D-Landmarks-Animation)).
 
-<p><br><br><br></p>
+<p><br><br></p>
 
 # Install
 ```
 pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 ```
 
-<p><br><br><br></p>
+<p><br><br></p>
 
 # Demo
 * [iris demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/dev_001-iris.ipynb)
@@ -25,7 +25,7 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 * [another moon demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/dev_004-moon2.ipynb)
 * [digit28 demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/dev_005-digits28.ipynb)
 
-<p><br><br><br></p>
+<p><br><br></p>
 
 # Getting Started
 ```python
