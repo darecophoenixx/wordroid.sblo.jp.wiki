@@ -1,5 +1,16 @@
 under constraction
 
+RBFClassifier / RBFRegressor is a scikit-learn API implemented with GaussianKernel layer.  
+
+The features are :
+* High expressive power
+* High generalization performance
+* Fewer hyper-parameters
+
+and very scalable compared to SVM, as it uses fewer landmarks ([Landmarks Animation](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/%5BGaussianKernel-layer%5D-Landmarks-Animation)).
+
+<p><br><br><br></p>
+
 # Install
 ```
 pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
