@@ -1,6 +1,6 @@
 under constraction
 
-RBFClassifier / RBFRegressor is a scikit-learn API implemented with GaussianKernel layer.  
+RBFClassifier / RBFRegressor is a scikit-learn API implemented with [GaussianKernel layer](https://github.com/darecophoenixx/wordroid.sblo.jp/tree/master/lib/keras_ex/gkernel).  
 
 The features are :
 * High expressive power
