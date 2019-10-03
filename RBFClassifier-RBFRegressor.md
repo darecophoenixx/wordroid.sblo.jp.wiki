@@ -74,7 +74,27 @@ clf.fit(xtrain, ytrain, epochs=200, verbose=0)
   - if using make_model_gkernel2 or make_model_gkernel3 for ``make_model_gkernel``, gamma is trained
   - gamma='scale', use...
   - gamma=None, use...
-
+- ``reg_l1`` : float, optional (default=0.0)
+  - regularization parameter of Dense
+- ``reg_l2`` : float, optional (default=0.0)
+  -regularization parameter of Dense
+- ``tol`` : float, optional (default=float(np.sqrt(np.finfo(np.float32).eps)/2))
+        Tolerance for stopping criterion.
+- ``activation`` : str, optional (default='softmax')
+  - activation for output
+- ``loss`` : str, optional (default='categorical_crossentropy')
+  - loss function
+- ``lr`` : float, optional (default=0.05)
+  - leraning rate
+- ``random_state`` : int or None, optional (default=None)
+  - The seed of the pseudo random number generator
+- ``verbose`` : int, default: 0
+  - param for keras
+- ``epochs`` : int, optional (default=1)
+  - param for keras
+- ``batch_size`` : int, optional (default=32)
+  - param for keras
+  - doubles every stage
 
 
 
