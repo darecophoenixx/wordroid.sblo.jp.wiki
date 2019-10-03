@@ -51,6 +51,6 @@ clf = RBFClassifier(
 clf.fit(xtrain, ytrain, epochs=200, verbose=0)
 ```
 
+<p><br><br></p>
 
-Hyperparameter
----------------
+# Hyperparameters
