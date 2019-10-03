@@ -26,6 +26,9 @@ ytrain = Y2[index[index % 2 != 0]]
 xtest = X[index[index % 2 == 0],:]
 yans = Y2[index[index % 2 == 0]]
 
+
+from keras_ex.gkernel.sklearn import RBFClassifier
+
 clf = RBFClassifier(
     num_lm=15,
     lm_select_from_x=True
