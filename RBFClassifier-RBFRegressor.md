@@ -81,8 +81,10 @@ clf.fit(xtrain, ytrain, epochs=200, verbose=0)
   - tolerance for stopping criterion.
 - ``activation`` : str, optional (default='softmax')
   - activation for output
+  -  [keras activations](https://keras.io/activations/)
 - ``loss`` : str, optional (default='categorical_crossentropy')
   - loss function
+  - [keras losses](https://keras.io/losses/)
 - ``lr`` : float, optional (default=0.05)
   - learning rate
   - lr decreases with each stage of learning (learning rate annealing)
