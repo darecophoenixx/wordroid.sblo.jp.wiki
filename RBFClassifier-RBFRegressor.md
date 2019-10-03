@@ -11,7 +11,7 @@ and very scalable compared to SVM, as it uses fewer landmarks ([Landmarks Animat
 
 <p><br><br></p>
 
-# Install
+## Install
 ```
 pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 ```
