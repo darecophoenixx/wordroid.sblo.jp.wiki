@@ -66,7 +66,7 @@ clf.fit(xtrain, ytrain, epochs=200, verbose=0)
   - function to configure RBF kernel
   - make_model_gkernel2 : use fixed landmarks, gamma is learned
   - make_model_gkernel3 : train landmarks and gamma
-  - make_model_gkernel1 : use fixed landmarks and gamma
+  - make_model_gkernel1 : use fixed landmarks and gamma, just activation
 - ``make_model_out`` : function, optional (default=make_model_out)
   - dense layer just before output
 - ``gamma`` : float or str, optional (default=None)
