@@ -11,7 +11,7 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 
 [Landmarks Animation](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/%5BGaussianKernel-layer%5D-Landmarks-Animation)  
 
-<br><br><br>
+<p><br><br><br></p>
 
 # RBFClassifier / RBFRegressor
 RBFClassifier / RBFRegressor is a scikit-learn API implemented in GaussianKernel layer.  
@@ -25,7 +25,7 @@ and very scalable compared to SVM, as it uses fewer landmarks ([Landmarks Animat
 
 [RBFClassifier RBFRegressor](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/RBFClassifier-RBFRegressor)
 
-
+<p><br><br><br></p>
 
 # 'Humanistic' Machine Learning
 ['Humanistic' Machine Learning](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/'Humanistic'-Machine-Learning)  
@@ -33,11 +33,15 @@ and very scalable compared to SVM, as it uses fewer landmarks ([Landmarks Animat
 
 <img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00038.png">
 
+<p><br><br><br></p>
+
 # WordAndDoc2vec
 [WordAndDoc2vec](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/WordAndDoc2vec)  
 [WordAndDoc2vec preparation](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/WordAndDoc2vec-preparation)  
 [WordAndDoc2vec demos](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/WordAndDoc2vec-demos)
 
 ![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00044.png)
+
+<p><br><br><br></p>
 
 # Japanese KANJI ensemble
