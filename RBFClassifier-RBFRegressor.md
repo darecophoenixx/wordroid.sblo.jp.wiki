@@ -85,13 +85,15 @@ clf.fit(xtrain, ytrain, epochs=200, verbose=0)
 - ``loss`` : str, optional (default='categorical_crossentropy')
   - loss function
 - ``lr`` : float, optional (default=0.05)
-  - leraning rate
+  - learning rate
+  - lr decreases with each stage of learning (learning rate annealing)
 - ``random_state`` : int or None, optional (default=None)
   - The seed of the pseudo random number generator
-- ``verbose`` : int, default: 0
+- ``verbose`` : int, optional (default=0)
   - param for keras
 - ``epochs`` : int, optional (default=1)
   - param for keras
+  - epochs increases with each stage of learning
 - ``batch_size`` : int, optional (default=32)
   - param for keras
   - doubles every stage
