@@ -5,6 +5,9 @@ under constraction
 pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 ```
 
+<p><br><br><br></p>
+
+# Demo
 * [iris demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/dev_001-iris.ipynb)
 * [digit8 demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/dev_002-digits8.ipynb)
 * [moon demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/dev_003-moon.ipynb)
