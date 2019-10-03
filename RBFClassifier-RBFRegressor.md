@@ -54,3 +54,18 @@ clf.fit(xtrain, ytrain, epochs=200, verbose=0)
 <p><br><br></p>
 
 ## Hyperparameters
+- ``num_lm`` : int, optional (default=2)
+  - number of landmarks
+- ``lm`` : array shape(num_lm, num_features), optional (default=None)
+  - initial landmarks
+  - if set make_model_gkernel = make_model_gkernel2, ``lm`` is not learned
+  - if set make_model_gkernel = make_model_gkernel3, ``lm`` is learned
+- ``lm_select_from_x`` : bool, optional (default=False)
+  - if True, lm are selected from input x
+
+
+
+
+
+
+
