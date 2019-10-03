@@ -58,8 +58,7 @@ clf.fit(xtrain, ytrain, epochs=200, verbose=0)
   - number of landmarks
 - ``lm`` : array shape (num_lm, num_features), optional (default=None)
   - initial landmarks
-  - if set make_model_gkernel = make_model_gkernel2, ``lm`` is not learned
-  - if set make_model_gkernel = make_model_gkernel3, ``lm`` is learned
+  - if set make_model_gkernel = make_model_gkernel2, ``lm`` is not learned, so it is not learned by default
 - ``lm_select_from_x`` : bool, optional (default=False)
   - if True, lm are selected from input x
 - ``make_model_gkernel`` : function, optional (default=make_model_gkernel2)
