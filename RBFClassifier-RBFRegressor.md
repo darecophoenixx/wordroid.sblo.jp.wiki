@@ -9,3 +9,7 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 * [moon demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/dev_003-moon.ipynb)
 * [another moon demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/dev_004-moon2.ipynb)
 * [digit28 demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/dev_005-digits28.ipynb)
+
+<p></p>
+
+# Getting Started
