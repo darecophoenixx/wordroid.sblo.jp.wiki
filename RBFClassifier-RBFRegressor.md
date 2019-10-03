@@ -74,9 +74,9 @@ clf.fit(xtrain, ytrain, epochs=200, verbose=0)
   - gamma='scale', use ``1 / (nn * x.var())``
   - gamma=None, use...
 - ``reg_l1`` : float, optional (default=0.0)
-  - regularization parameter of Dense
+  - regularization parameter for Dense layer
 - ``reg_l2`` : float, optional (default=0.0)
-  - regularization parameter of Dense
+  - regularization parameter for Dense layer
 - ``tol`` : float, optional (default=float(np.sqrt(np.finfo(np.float32).eps)/2))
   - tolerance for stopping criterion.
 - ``activation`` : str, optional (default='softmax')
