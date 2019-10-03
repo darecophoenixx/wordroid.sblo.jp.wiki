@@ -18,7 +18,7 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 
 <p><br><br></p>
 
-# Demo
+## Demo
 * [iris demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/dev_001-iris.ipynb)
 * [digit8 demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/dev_002-digits8.ipynb)
 * [moon demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/dev_003-moon.ipynb)
@@ -27,7 +27,7 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 
 <p><br><br></p>
 
-# Getting Started
+## Getting Started
 ```python
 iris = datasets.load_iris()
 X = iris.data.astype(np.float32)
@@ -53,4 +53,4 @@ clf.fit(xtrain, ytrain, epochs=200, verbose=0)
 
 <p><br><br></p>
 
-# Hyperparameters
+## Hyperparameters
