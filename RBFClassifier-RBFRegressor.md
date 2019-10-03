@@ -77,9 +77,9 @@ clf.fit(xtrain, ytrain, epochs=200, verbose=0)
 - ``reg_l1`` : float, optional (default=0.0)
   - regularization parameter of Dense
 - ``reg_l2`` : float, optional (default=0.0)
-  -regularization parameter of Dense
+  - regularization parameter of Dense
 - ``tol`` : float, optional (default=float(np.sqrt(np.finfo(np.float32).eps)/2))
-        Tolerance for stopping criterion.
+  - tolerance for stopping criterion.
 - ``activation`` : str, optional (default='softmax')
   - activation for output
 - ``loss`` : str, optional (default='categorical_crossentropy')
