@@ -62,6 +62,18 @@ clf.fit(xtrain, ytrain, epochs=200, verbose=0)
   - if set make_model_gkernel = make_model_gkernel3, ``lm`` is learned
 - ``lm_select_from_x`` : bool, optional (default=False)
   - if True, lm are selected from input x
+- ``make_model_gkernel`` : function, optional (default=make_model_gkernel2)
+  - function to configure RBF kernel
+  - make_model_gkernel2 : use fixed landmarks, gamma is learned
+  - make_model_gkernel3 : train landmarks and gamma
+  - make_model_gkernel1 : use fixed landmarks and gamma
+- ``make_model_out`` : function, optional (default=make_model_out)
+  - dense layer just before output
+- ``gamma`` : float or str, optional (default=None)
+  - RBF kernel parameter
+  - if using make_model_gkernel2 or make_model_gkernel3 for ``make_model_gkernel``, gamma is trained
+  - gamma='scale', use...
+  - gamma=None, use...
 
 
 
