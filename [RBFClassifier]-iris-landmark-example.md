@@ -1,4 +1,4 @@
-
+[original code](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-landmark_example.ipynb)
 
 ```python
 %matplotlib inline
