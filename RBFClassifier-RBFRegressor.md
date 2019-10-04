@@ -61,6 +61,7 @@ clf.fit(xtrain, ytrain, epochs=200, verbose=0)
   - if set make_model_gkernel = make_model_gkernel2, ``lm`` is not learned, so it is not learned by default
 - ``lm_select_from_x`` : bool, optional (default=False)
   - if True, lm are selected from input x
+  - if ``lm`` is given, it is ignored
 - ``make_model_gkernel`` : function, optional (default=make_model_gkernel2)
   - function to configure RBF kernel
   - make_model_gkernel2 : use fixed landmarks, gamma is learned
