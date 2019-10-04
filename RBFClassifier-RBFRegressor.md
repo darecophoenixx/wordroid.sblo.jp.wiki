@@ -84,6 +84,7 @@ clf.fit(xtrain, ytrain, epochs=200, verbose=0)
   - gamma=None, use...
 - ``session_clear`` : bool, optional (default=True)
   - execute K.clear_session() or not
+  - [iris session clear example](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-session_clear_example/iris-session_clear_example.md)
 - ``reg_l1`` : float, optional (default=0.0)
   - regularization parameter for Dense layer
 - ``reg_l2`` : float, optional (default=0.0)
