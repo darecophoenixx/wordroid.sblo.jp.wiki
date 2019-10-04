@@ -124,5 +124,7 @@ clf.fit(xtrain, ytrain, epochs=200, verbose=0)
 *  [by default, landmarks are not trained](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-landmark_example/iris-landmark_example.md#by-default-landmarks-are-not-trained)
 *  [use 'make_model_gkernel3' to train lm](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-landmark_example/iris-landmark_example.md#use-make_model_gkernel3-to-train-lm)
 
+### session_clear
+execute K.clear_session() or not
 
 
