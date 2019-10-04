@@ -114,8 +114,15 @@ clf.fit(xtrain, ytrain, epochs=200, verbose=0)
   - param for keras
   - doubles every stage
 
+### landmarks
+[iris landmark example](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-landmark_example/iris-landmark_example.md)
 
-
+*  [no parameters](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-landmark_example/iris-landmark_example.md#no-parameters)
+*  [set landmarks manually](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-landmark_example/iris-landmark_example.md#set-landmarks-manually)
+*  [set landmarks manually (2)](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-landmark_example/iris-landmark_example.md#set-landmarks-manually-2)
+*  [set landmarks automatically on input x](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-landmark_example/iris-landmark_example.md#set-landmarks-automatically-on-input-x)
+*  [by default, landmarks are not trained](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-landmark_example/iris-landmark_example.md#by-default-landmarks-are-not-trained)
+*  [use 'make_model_gkernel3' to train lm](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-landmark_example/iris-landmark_example.md#use-make_model_gkernel3-to-train-lm)
 
 
 
