@@ -121,7 +121,7 @@ fig = sns.pairplot(df, markers=['o']*3+['s'], hue='cls', size=2.2, diag_kind='hi
 ```
 
 
-![png](output_7_0.png)
+![png](http://yunopon.sakura.ne.jp/sblo_files/wordroid/iris_landmark/output_7_0.png)
 
 
 ## set landmarks manually
