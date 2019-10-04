@@ -147,7 +147,7 @@ fig = sns.pairplot(df, markers=['o']*3+['s'], hue='cls', size=2.2, diag_kind='hi
 ```
 
 
-![png](output_10_0.png)
+![png](http://yunopon.sakura.ne.jp/sblo_files/wordroid/iris_landmark/output_10_0.png)
 
 
 
@@ -181,7 +181,7 @@ fig = sns.pairplot(df, markers=['o']*3+['s'], hue='cls', size=2.2, diag_kind='hi
 ```
 
 
-![png](output_15_0.png)
+![png](http://yunopon.sakura.ne.jp/sblo_files/wordroid/iris_landmark/output_15_0.png)
 
 
 
@@ -254,7 +254,7 @@ fig = sns.pairplot(df, markers=['o']*3+['s'], hue='cls', size=2.2, diag_kind='hi
 ```
 
 
-![png](output_22_0.png)
+![png](http://yunopon.sakura.ne.jp/sblo_files/wordroid/iris_landmark/output_22_0.png)
 
 
 ## by default, landmarks are not trained
@@ -313,7 +313,7 @@ fig = sns.pairplot(df, markers=['o']*3+['s'], hue='cls', size=2.2, diag_kind='hi
 ```
 
 
-![png](output_25_0.png)
+![png](http://yunopon.sakura.ne.jp/sblo_files/wordroid/iris_landmark/output_25_0.png)
 
 
 
@@ -353,7 +353,7 @@ ax[2].legend()
 
 
 
-![png](output_27_1.png)
+![png](http://yunopon.sakura.ne.jp/sblo_files/wordroid/iris_landmark/output_27_1.png)
 
 
 
@@ -403,7 +403,7 @@ fig = sns.pairplot(df, markers=['o']*3+['s','s'], hue='cls', size=2.2, diag_kind
 ```
 
 
-![png](output_29_0.png)
+![png](http://yunopon.sakura.ne.jp/sblo_files/wordroid/iris_landmark/output_29_0.png)
 
 
 ## use 'make_model_gkernel3' to train lm
@@ -446,7 +446,7 @@ ax[2].legend()
 
 
 
-![png](output_32_1.png)
+![png](http://yunopon.sakura.ne.jp/sblo_files/wordroid/iris_landmark/output_32_1.png)
 
 
 
@@ -496,7 +496,7 @@ fig = sns.pairplot(df, markers=['.']*3+['s','s'], hue='cls', size=2.2, diag_kind
 ```
 
 
-![png](output_34_0.png)
+![png](http://yunopon.sakura.ne.jp/sblo_files/wordroid/iris_landmark/output_34_0.png)
 
 
 
