@@ -53,9 +53,10 @@ from keras_ex.gkernel.sklearn import RBFClassifier
 
 clf = RBFClassifier(
     num_lm=15,
-    lm_select_from_x=True
+    lm_select_from_x=True,
+    epochs=200, verbose=0
 )
-clf.fit(xtrain, ytrain, epochs=200, verbose=0)
+clf.fit(xtrain, ytrain)
 ```
 
 <p><br><br></p>
