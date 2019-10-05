@@ -1,12 +1,13 @@
 
 ![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00179.png)
 
-RBFClassifier / RBFRegressor is a scikit-learn API implemented with [GaussianKernel layer](https://github.com/darecophoenixx/wordroid.sblo.jp/tree/master/lib/keras_ex/gkernel). Since gamma is learned as a weight, there is no need to consider gamma.  
+RBFClassifier / RBFRegressor is a scikit-learn API implemented with [GaussianKernel layer](https://github.com/darecophoenixx/wordroid.sblo.jp/tree/master/lib/keras_ex/gkernel).  
 
 The features are :
 * High expressive power
 * High generalization performance
 * Fewer hyper-parameters
+  * (ex.) Since gamma is learned as a weight of NN, there is no need to consider.
 
 and very scalable compared to SVM, as it uses fewer landmarks ([Landmarks Animation](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/%5BGaussianKernel-layer%5D-Landmarks-Animation)).
 
