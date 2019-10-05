@@ -91,7 +91,7 @@ clf.fit(xtrain, ytrain)
 - ``reg_l2`` : float, optional (default=0.0)
   - regularization parameter for Dense layer
 - ``tol`` : float, optional (default=float(np.sqrt(np.finfo(np.float32).eps)/2))
-  - tolerance for stopping criterion.
+  - tolerance for stopping criterion
 - ``activation`` : str, optional (default='softmax')
   - activation for output
   -  [keras activations](https://keras.io/activations/)
