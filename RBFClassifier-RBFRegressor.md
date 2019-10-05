@@ -130,4 +130,7 @@ clf.fit(xtrain, ytrain)
 execute K.clear_session() or not  
 [iris session clear example](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-session_clear_example/iris-session_clear_example.md)
 
+### batch_size
+batch_size doubles at each stage of learning  
+for this reason, batch_size=x.shape[0]/10 is good, if it can be set
 
