@@ -2,7 +2,7 @@
 ![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00180.png)
 
 RBFClassifier / RBFRegressor is a scikit-learn API implemented with [GaussianKernel layer](https://github.com/darecophoenixx/wordroid.sblo.jp/tree/master/lib/keras_ex/gkernel).  
-It can be seen that the linear classifier is running while reducing the dimensions with an RBF kernel that has n landmarks.  
+It can be seen that the linear classifier / regressor is running while reducing the dimensions with an RBF kernel that has n landmarks.  
 
 The features are :
 * High expressive power
