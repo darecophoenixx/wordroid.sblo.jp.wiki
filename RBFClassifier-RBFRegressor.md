@@ -132,5 +132,5 @@ execute K.clear_session() or not
 
 ### batch_size
 batch_size doubles at each stage of learning  
-for this reason, batch_size=x.shape[0]/10 is good, if it can be set
+for this reason, batch_size=x.shape[0]/10 is good if it can be set
 
