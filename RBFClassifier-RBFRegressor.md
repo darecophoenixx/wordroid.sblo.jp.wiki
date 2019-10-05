@@ -111,7 +111,7 @@ clf.fit(xtrain, ytrain)
 - ``epochs_warmup``
   - epochs for warm-up start
   - set to 0, no warm-up
-  - warm-up : fix gkernel, just train dense layer
+  - warm-up means that set model_gkernel.trainable=False, just train dense layer
 - ``batch_size`` : int, optional (default=32)
   - param for keras
   - doubles every stage
