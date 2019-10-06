@@ -62,7 +62,7 @@ clf.fit(xtrain, ytrain)
 
 <p><br><br></p>
 
-## Hyperparameters
+## Parameters
 - ``num_lm`` : int, optional (default=2)
   - number of landmarks
 - ``lm`` : array shape (num_lm, num_features), optional (default=None)
