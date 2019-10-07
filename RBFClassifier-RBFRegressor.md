@@ -116,6 +116,7 @@ clf.fit(xtrain, ytrain)
   - warm-up means that set model_gkernel.trainable=False, just train dense layer
 - ``batch_size`` : int, optional (default=32)
   - param for keras
+  - batch_size at initial stage
   - doubles every stage. In the end, batch_size will be 64 times.
 
 ### landmarks
