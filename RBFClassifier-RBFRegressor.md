@@ -1,5 +1,8 @@
 
-![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00180.png)
+![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00180.png)  
+(see [moon demo 2](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/dev_004-moon2.ipynb))
+
+<p><br><br></p>
 
 RBFClassifier / RBFRegressor is a scikit-learn API implemented with [GaussianKernel layer](https://github.com/darecophoenixx/wordroid.sblo.jp/tree/master/lib/keras_ex/gkernel).  
 
