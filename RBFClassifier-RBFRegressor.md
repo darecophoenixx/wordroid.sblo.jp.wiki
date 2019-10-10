@@ -70,14 +70,13 @@ clf.fit(xtrain, ytrain)
   - number of landmarks
 - ``lm`` : array shape (num_lm, num_features), optional (default=None)
   - initial landmarks
-  - if set make_model_gkernel = make_model_gkernel2, ``lm`` is not learned, so it is not learned by default
+  - if set make_model_gkernel = make_model_gkernel2, ``lm`` is not trained
   - [lm example](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-landmark_example/iris-landmark_example.md)
 - ``lm_select_from_x`` : bool, optional (default=False)
-  - if True, lm are selected from input x
-  - if ``lm`` is given, it is ignored
+  - if True, lm are selected from input x (if ``lm`` is given, it is ignored)
 - ``make_model_gkernel`` : function, optional (default=make_model_gkernel2)
   - function to configure RBF kernel
-  - make_model_gkernel2 : use fixed landmarks, gamma is learned
+  - make_model_gkernel2 : use fixed landmarks, gamma is trained
   - make_model_gkernel3 : train landmarks and gamma
   - make_model_gkernel1 : use fixed landmarks and gamma, just activation
 - ``make_model_out`` : function, optional (default=make_model_out)
