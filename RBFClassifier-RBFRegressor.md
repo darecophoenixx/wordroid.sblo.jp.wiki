@@ -122,6 +122,8 @@ clf.fit(xtrain, ytrain)
   - doubles every stage. In the end of the stages, batch_size will be 64 times.
 
 ### landmarks
+It is also a good idea to select initial landmarks with kmeans or gaussian mixture model.
+
 [iris landmark example](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-landmark_example/iris-landmark_example.md)
 
 *  [no parameters](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-landmark_example/iris-landmark_example.md#no-parameters)
