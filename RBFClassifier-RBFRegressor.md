@@ -31,10 +31,10 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 
 ## Demo
 * [iris demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_iris_001/demo_iris_001.md)
-* [digit8 demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_digits8_001/demo_digits8_001.md)
 * [moon demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_moon_001/demo_moon_001.md)
 * [moon demo 2](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_moon_002/demo_moon_002.md)
 * [digit28 demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_digits28_001/demo_digits28_001.md)
+* [digit8 demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_digits8_001/demo_digits8_001.md)
 
 <p><br><br></p>
 
