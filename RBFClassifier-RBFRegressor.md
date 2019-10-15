@@ -86,7 +86,7 @@ clf.fit(xtrain, ytrain)
   - if using make_model_gkernel2 or make_model_gkernel3 for ``make_model_gkernel``, gamma is trained
   - gamma='scale', use ``1 / (nn * x.var())``
   - gamma=None, use...
-- ``session_clear`` : bool, optional (default=True)
+- ``session_clear`` : bool, optional (default=False)
   - execute K.clear_session() or not
   - [iris session clear example](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-session_clear_example/iris-session_clear_example.md)
 - ``reg_l1`` : float, optional (default=0.0)
