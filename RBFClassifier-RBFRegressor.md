@@ -112,7 +112,7 @@ clf.fit(xtrain, ytrain)
 - ``epochs`` : int, optional (default=1)
   - param for keras
   - epochs increases with each stage of learning
-- ``epochs_warmup`` : int, optional (default=10)
+- ``epochs_warmup`` : int, optional (default=3)
   - epochs for warm-up start
   - set to 0, no warm-up
   - warm-up means that set model_gkernel.trainable=False, just train dense layer
