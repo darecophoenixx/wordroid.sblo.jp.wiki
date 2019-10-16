@@ -122,7 +122,6 @@ clf.fit(xtrain, ytrain)
   - doubles every stage. In the end of the stages, batch_size will be 64 times.
 
 ### landmarks
-It is also a good idea to select initial landmarks with kmeans or gaussian mixture model.
 
 [iris landmark example](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-landmark_example/iris-landmark_example.md)
 
@@ -132,6 +131,8 @@ It is also a good idea to select initial landmarks with kmeans or gaussian mixtu
 *  [set landmarks automatically on input x](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-landmark_example/iris-landmark_example.md#set-landmarks-automatically-on-input-x)
 *  [by default, landmarks are not trained](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-landmark_example/iris-landmark_example.md#by-default-landmarks-are-not-trained)
 *  [use 'make_model_gkernel3' to train lm](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-landmark_example/iris-landmark_example.md#use-make_model_gkernel3-to-train-lm)
+
+It is also a good idea to select initial landmarks with kmeans or gaussian mixture model.  
 
 ### session_clear
 execute K.clear_session() or not  
