@@ -119,7 +119,7 @@ clf.fit(xtrain, ytrain)
 - ``batch_size`` : int, optional (default=32)
   - param for keras
   - batch_size at initial stage
-  - doubles every stage. In the end of the stages, batch_size will be 64 times.
+  - doubles every stage. In the end of the stages, batch_size will be 8 times.
 
 ### landmarks
 
