@@ -4,6 +4,10 @@
 
 <p><br><br></p>
 
+see also [SimpleRBFClassifier](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/SimpleRBFClassifier)
+
+<p><br><br></p>
+
 RBFClassifier / RBFRegressor is a scikit-learn API implemented with [GaussianKernel layer](https://github.com/darecophoenixx/wordroid.sblo.jp/tree/master/lib/keras_ex/gkernel).  
 
 The features are :
