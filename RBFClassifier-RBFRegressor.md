@@ -35,6 +35,11 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 * [moon demo 2](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_moon_002/demo_moon_002.md)
   * [moon2 data](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_moon_003/demo_moon_003.md)
     * Compare different classifier with moon2 data
+      * LogisticRegression
+      * lightGBM
+      * Bagging + SimpleRBFClassifier + logit
+      * Bagging + SimpleRBFClassifier + DecisionTree
+      * RandomForest
 * [digit28 demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_digits28_001/demo_digits28_001.md)
 * [digit8 demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_digits8_001/demo_digits8_001.md)
 
