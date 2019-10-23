@@ -1,3 +1,4 @@
+## Overview
 * Just Gauss with the given LM and logit
 * Use kmeans if LM is not given
   * Also implements a method to randomly select from input X
