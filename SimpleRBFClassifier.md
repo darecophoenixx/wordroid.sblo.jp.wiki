@@ -6,3 +6,10 @@
   * scale1 / scale2 / scale3
 
 [demo_SimpleRBFClassifier](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/demo_SimpleRBFClassifier.md)
+
+<p><br><br></p>
+
+## Just gaussian transfer with the given landmarks
+![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_5_1.png)
+
+![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_12_1.png)
