@@ -66,11 +66,29 @@ rbf_clf = SimpleRBFClassifier(
 <p><br><br></p>
 
 ## Also implements a method to randomly select from input X
+```python
+rbf_clf = SimpleRBFClassifier(
+    num_lm=num_lm,
+    init_lm='select_from_x'
+)
+```
+
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_38_1.png)
 
 <p><br><br></p>
 
 ## Bagging
+```python
+ens_clf = BaggingClassifier(
+    SimpleRBFClassifier(
+        num_lm=num_lm,
+        init_lm='select_from_x'
+    ),
+    n_estimators=30,
+    verbose=2
+)
+```
+
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_53_2.png)
 
 | ens_clf.estimators_[0] | ens_clf.estimators_[1] | ens_clf.estimators_[2] |
@@ -80,6 +98,17 @@ rbf_clf = SimpleRBFClassifier(
 <p><br><br></p>
 
 ## Bagging (DecisionTree)
+```python
+ens_clf = BaggingClassifier(
+    SimpleRBFClassifier(
+        num_lm=num_lm,
+        init_lm='select_from_x',
+        logit=DecisionTreeClassifier()
+    ),
+    n_estimators=30,
+    verbose=2
+)
+```
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_66_2.png)
 
 | ens_clf.estimators_[0] | ens_clf.estimators_[1] | ens_clf.estimators_[2] |
