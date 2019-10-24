@@ -119,7 +119,7 @@ ens_clf = BaggingClassifier(
 
 <p><br><br></p>
 
-## Bagging (DecisionTree)
+## Bagging (logit=DecisionTree)
 ```python
 ens_clf = BaggingClassifier(
     SimpleRBFClassifier(
