@@ -4,6 +4,7 @@
   * Also implements a method to randomly select from input X
 * If gamma is not given, calculate from LM
   * scale1 / scale2 / scale3
+* no keras
 
 [demo_SimpleRBFClassifier](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/demo_SimpleRBFClassifier.md)
 
