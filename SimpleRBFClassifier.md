@@ -10,6 +10,8 @@
 <p><br><br></p>
 
 ## Just gaussian transfer with the given landmarks
+### moon data
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_5_1.png)
 
+### landmarks
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_12_1.png)
