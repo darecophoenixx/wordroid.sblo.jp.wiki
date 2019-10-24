@@ -1,6 +1,6 @@
 
 ![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00180.png)  
-(see [moon demo 2](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_moon_002/demo_moon_002.md))
+([moon demo 2](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_moon_002/demo_moon_002.md))
 
 <p><br><br></p>
 
