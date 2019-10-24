@@ -17,6 +17,7 @@
 
 ## Just gaussian transfer with the given landmarks
 show first 5 columns  
+
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/raw/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_15_0.png)
 
 ## and Logit
