@@ -12,13 +12,19 @@
 ## moon data
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_5_1.png)
 
+<p><br><br></p>
+
 ## landmarks
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_12_1.png)
+
+<p><br><br></p>
 
 ## Just gaussian transfer with the given landmarks
 show first 5 columns  
 
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/raw/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_15_0.png)
+
+<p><br><br></p>
 
 ## and Logit
 ```python
@@ -27,6 +33,8 @@ logit.fit(xtrain_gausses, ytrain)
 ```
 
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/raw/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_20_1.png)
+
+<p><br><br></p>
 
 ## SimpleRBFClassifier (the same)
 ```python
@@ -43,11 +51,24 @@ rbf_clf.fit(xtrain, ytrain)
 |:-------------:|:-------------:|:-----:|
 | ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_25_0.png) | ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_26_0.png) | ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_28_0.png) |
 
+<p><br><br></p>
+
 ## Use kmeans if ``init_lm`` is not given
+```python
+num_lm = 30
+rbf_clf = SimpleRBFClassifier(
+    num_lm=num_lm
+)
+```
+
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_34_1.png)
+
+<p><br><br></p>
 
 ## Also implements a method to randomly select from input X
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_38_1.png)
+
+<p><br><br></p>
 
 ## Bagging
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_53_2.png)
@@ -55,6 +76,8 @@ rbf_clf.fit(xtrain, ytrain)
 | ens_clf.estimators_[0] | ens_clf.estimators_[1] | ens_clf.estimators_[2] |
 |:-------------:|:-------------:|:-----:|
 | ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_54_1.png) | ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_55_1.png) | ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_56_1.png) |
+
+<p><br><br></p>
 
 ## Bagging (DecisionTree)
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_66_2.png)
