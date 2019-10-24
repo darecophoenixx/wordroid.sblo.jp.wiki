@@ -15,6 +15,16 @@
 <p><br><br></p>
 
 ## landmarks
+```python
+'''
+get landmarks
+n_clusters=num_lm
+'''
+kmeans = KMeans(n_clusters=num_lm)
+kmeans.fit(xtrain)
+landmarks = kmeans.cluster_centers_
+```
+
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_12_1.png)
 
 <p><br><br></p>
