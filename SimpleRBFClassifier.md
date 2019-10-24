@@ -30,6 +30,17 @@ landmarks = kmeans.cluster_centers_
 <p><br><br></p>
 
 ## Just gaussian transfer with the given landmarks
+```python
+'''
+gaussian transfer
+need
+  input x   : xtrain
+  landmarks : landmarks
+  gamma     : gamma
+'''
+xtrain_gausses = SimpleRBFClassifier.calc_gauss(None, xtrain, landmarks, gamma)
+```
+
 show first 5 columns  
 
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/raw/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_15_0.png)
