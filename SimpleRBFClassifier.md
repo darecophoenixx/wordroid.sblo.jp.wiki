@@ -42,7 +42,7 @@ need
 xtrain_gausses = SimpleRBFClassifier.calc_gauss(None, xtrain, landmarks, gamma)
 ```
 
-show first 5 columns  
+show first 5 landmarks  
 
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/raw/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_15_0.png)
 
