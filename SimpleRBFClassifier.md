@@ -39,7 +39,7 @@ rbf_clf.fit(xtrain, ytrain)
 
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_24_1.png)
 
-| landmarks[0] | landmarks[1] | landmarks[1] gamma=1.5 |
+| landmarks[0] | landmarks[1] | landmarks[1] gamma=3 |
 |:-------------:|:-------------:|:-----:|
 | ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_25_0.png) | ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_26_0.png) | ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_SimpleRBFClassifier/output_28_0.png) |
 
