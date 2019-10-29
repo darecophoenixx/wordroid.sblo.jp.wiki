@@ -1,14 +1,14 @@
 ## Landmarks Animation (10 sec)
-<p><img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/LM003_150.gif"></p>
+![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/LM003_150.gif)
 
 ### final
 ![final](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00089.png)
 
 ## Landmarks Animation (3 sec)
-<p><img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/LM.gif"></p>
+![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/LM.gif)
 
 ### 10 sec
 [Landmarks Animation (10 sec)](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/LM001.gif)  
 
 ## Landmarks Animation another example (5 sec)
-<p><img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/LM002_050.gif"></p>
+![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/LM002_050.gif)
