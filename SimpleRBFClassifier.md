@@ -2,7 +2,7 @@
 * Just gaussian transfer with the given landmarks and logit
 * Use kmeans if landmarks is not given
   * Also implements a method to randomly select from input X
-* If gamma is not given, calculate from LM
+* If gamma is not given, calculate from landmarks
   * scale1 / scale2 / scale3
 * no keras
 
