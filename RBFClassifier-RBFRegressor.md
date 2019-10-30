@@ -41,6 +41,10 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
   * LGBMClassifier
   * looking for valid num_lm (validation_curve)
 * [moon demo 2](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_moon_002/demo_moon_002.md)
+  * select landmarks on input x
+  * select landmarks on input x and train landmarks
+  * Select initial LM with Gaussian Mixture Model
+  * looking for valid num_lm (validation_curve)
 * [Compare different classifier with moon2 data](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_moon_003/demo_moon_003.md)
   * LogisticRegression
   * lightGBM
