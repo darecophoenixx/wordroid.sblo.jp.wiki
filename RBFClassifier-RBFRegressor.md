@@ -35,6 +35,13 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 
 ## Demo
 * [iris demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_iris_001/demo_iris_001.md)
+  * set landmarks on input x randomly (num_lm = 25)
+  * set landmarks automatically on input x
+  * set initial landmarks manually and train
+  * select landmarks and gamma with Gaussian Mixture Model
+  * sigmoid + binary_crossentropy
+  * Regressor
+  * confirm if it can be used with adaboost
 * [moon demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_moon_001/demo_moon_001.md)
   * Select initial LM with GaussianMixture
   * LogisticRegression
