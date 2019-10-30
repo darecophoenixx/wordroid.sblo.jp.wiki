@@ -36,6 +36,10 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 ## Demo
 * [iris demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_iris_001/demo_iris_001.md)
 * [moon demo](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_moon_001/demo_moon_001.md)
+  * Select initial LM with GaussianMixture
+  * LogisticRegression
+  * LGBMClassifier
+  * looking for valid num_lm (validation_curve)
 * [moon demo 2](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_moon_002/demo_moon_002.md)
 * [Compare different classifier with moon2 data](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_moon_003/demo_moon_003.md)
   * LogisticRegression
