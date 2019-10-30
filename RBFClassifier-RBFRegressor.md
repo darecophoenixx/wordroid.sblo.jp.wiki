@@ -53,8 +53,14 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
   * Select initial LM with Gaussian Mixture Model
   * looking for valid num_lm (validation_curve)
 * [Compare different classifier with moon2 data](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_moon_003/demo_moon_003.md)
+  * Prepare moon data
+  * Getting Started with RBFClassifier
+  * Select landmarks on input x
+  * Select landmarks on input x and train landmarks
+  * Select initial LM with Gaussian Mixture Model
+  * Validation curve + RBFClassifier
   * LogisticRegression
-  * lightGBM
+  * LGBMClassifier
   * Bagging + SimpleRBFClassifier + logit
   * Bagging + SimpleRBFClassifier + DecisionTree
   * RandomForest
