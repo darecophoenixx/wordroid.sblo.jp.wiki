@@ -175,3 +175,7 @@ for this reason, batch_size=x.shape[0]/10 is good if it can be set
 
 ### make_model_gkernel / make_model_out
 [iris-make_model_example](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/iris-make_model_example.ipynb)
+
+### dump and load
+* [model_save](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_iris_002-model_save/demo_iris_002-model_save.md)
+* [model_load](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/gkernel/RBFClassifier/demo_iris_002-model_load/demo_iris_002-model_load.md)
