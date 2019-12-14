@@ -23,9 +23,9 @@ use dataset Reuters newswire topics
   * num features = 3
 
 # no negative sampling
-You can use this class when number of column is low.  
+You can use this class **when number of column is low**.  
 
-## [demo_sample_data_003_lowcol200](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol200.ipynb)
+## [demo_sample_data_003_lowcol200](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol200/demo_sample_data_003_lowcol200.md)
 * low col length (col length 200)
 * num_features=3
 * WD2vec
