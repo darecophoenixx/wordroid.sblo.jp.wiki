@@ -16,7 +16,7 @@ dimensions of feature vector is 2
 ## [demo_Reuters_newswire_topics_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_Reuters_newswire_topics_001.ipynb)
 use dataset Reuters newswire topics
 
-## kaggle kernel
+## kaggle notebook
 * [usage of WordAndDoc2vec](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec)
   * num features = 2
 * [usage of WordAndDoc2vec (num_features=3)](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec-num-features-3)
@@ -30,16 +30,20 @@ You can use this class **when number of column is low**.
 * num_features=3
 * WD2vec
 
+Kaggle notebook : [WordAndDoc2vec lowcol 200](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-200)
+
 ## [demo_sample_data_003_lowcol200-num_features=2](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol200-num_features%3D2/demo_sample_data_003_lowcol200-num_features%3D2.md)
 * low col length (col length 200)
 * num_features=2
 * WD2vec
 
+Kaggle notebook : [WordAndDoc2vec lowcol 200 (2 features)](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-200-2-features)
+
 ## [demo_sample_data_004_lowcol2000](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol2000.ipynb)
 * low col length (col length 2000)
 
-## kaggle kernel
-* [WordAndDoc2vec lowcol 200](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-200)
-* [WordAndDoc2vec lowcol 200 (2 features)](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-200-2-features)
+Kaggle notebook : []()
+
+
 
 # matrix factorization
