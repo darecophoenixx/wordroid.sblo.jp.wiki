@@ -30,7 +30,7 @@ You can use this class when number of column is low.
 * num_features=3
 * WD2vec
 
-## [demo_sample_data_003_lowcol200-num_features=2](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol200-num_features%3D2.ipynb)
+## [demo_sample_data_003_lowcol200-num_features=2](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol200-num_features%3D2/demo_sample_data_003_lowcol200-num_features%3D2.md)
 * low col length (col length 200)
 * num_features=2
 * WD2vec
