@@ -127,3 +127,17 @@ get documents that are highly correlated with this document ('d1').
  >>> ' '.join([word_dic[ee] for ee in doc[sim.row_dic.token2id['d9302']]])
  'cardinal industries inc said it restated earnings for the first nine months of 1986 to 235 000 dlrs or nine cts per share from 485 000 dlrs or 18 cts reported previously due to the failure of an automated accounting system installed in mid year and replaced in the fourth quarter the company said its reliance segment sustained a significant operating loss for the full year 1986 due to the accounting problems and increased promotional and advertising expenses for the full year it said it earned 284 000 dlrs or 10 cts a share up from 271 000 dlrs or 10 cts in 1985 cardinal industries said revenues for the year were 30 7 mln dlrs up from 23 0 mln dlrs in 1985 the company said for the first quarter of 1987 earnings were about 48 000 dlrs up from 13 000 dlrs or nil per share in the year ago period the year ago first quarter earnings however have been restated from 101 000 dlrs or four cts per share it said sales for the first quarter were about 8 363 000 dlrs up from 6 636 000 dlrs for the first half of 1986 the company said it restated earnings to 141 000 dlrs or five cts per share from 340 000 dlrs or 12 cts per share reported previously reuter 3'
 ```
+
+# when number of column is low
+You can use ``lowcol``.
+
+```python
+from feature_eng import lowcols
+
+wd2v = lowcols.WD2vec(X_df)
+num_features = 2
+wd2v.make_model(num_user=X_df.shape[0], num_product=NN_word, num_features=num_features)
+wd2v.train(epochs=50, batch_size=32, verbose=2)
+```
+
+show [demo_sample_data_003_lowcol200](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol200-num_features%3D2/demo_sample_data_003_lowcol200-num_features%3D2.md)
