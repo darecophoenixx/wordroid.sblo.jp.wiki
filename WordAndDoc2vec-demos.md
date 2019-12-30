@@ -16,6 +16,7 @@
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/output_13_1.png)
 
 * [demo3_sample_data_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/demo3_sample_data_002.md)
+* [usage of WordAndDoc2vec](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec)
 
 ### pairplot of row side
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/output_29_1.png)
@@ -26,9 +27,6 @@
 ## [demo_Reuters_newswire_topics_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_Reuters_newswire_topics_001.ipynb)
 use dataset Reuters newswire topics
 
-## kaggle notebook
-* [usage of WordAndDoc2vec](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec)
-  * num features = 2
 
 # No Negative Sampling
 You can use this class **when number of column is low**.  
