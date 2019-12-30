@@ -50,8 +50,7 @@ Kaggle notebook : [WordAndDoc2vec lowcol 200 (2 features)](https://www.kaggle.co
 ## [demo_sample_data_004_lowcol2000](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol2000.ipynb)
 * low col length (col length 2000)
 
-Kaggle notebook : [WordAndDoc2vec lowcol 2000](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-2000)
+* Kaggle notebook : [WordAndDoc2vec lowcol 2000](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-2000)
 
 
 
-# matrix factorization
