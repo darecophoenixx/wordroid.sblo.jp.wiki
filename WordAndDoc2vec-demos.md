@@ -16,7 +16,7 @@
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/output_13_1.png)
 
 * [demo3_sample_data_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/demo3_sample_data_002.md)
-* [usage of WordAndDoc2vec](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec)
+* [kaggle notebook](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec)
 
 ### pairplot of row side
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/output_29_1.png)
