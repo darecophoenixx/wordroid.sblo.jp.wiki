@@ -1,4 +1,4 @@
-# negative sampling
+# Negative Sampling
 
 ## demo sample data (dimensions of feature vector is 3)
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/output_13_1.png)
@@ -30,7 +30,7 @@ use dataset Reuters newswire topics
 * [usage of WordAndDoc2vec](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec)
   * num features = 2
 
-# no negative sampling
+# No Negative Sampling
 You can use this class **when number of column is low**.  
 
 ## [demo_sample_data_003_lowcol200](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol200/demo_sample_data_003_lowcol200.md)
