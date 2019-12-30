@@ -1,9 +1,10 @@
 # negative sampling
 
 ## demo sample data (dimensions of feature vector is 3)
-[demo3_sample_data_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/demo3_sample_data_001.md)
-
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/output_13_1.png)
+
+* [demo3_sample_data_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/demo3_sample_data_001.md)
+* [kaggle notebook](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec-sample-data)
 
 ### pairplot of row side
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/output_29_1.png)
@@ -28,8 +29,6 @@ use dataset Reuters newswire topics
 ## kaggle notebook
 * [usage of WordAndDoc2vec](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec)
   * num features = 2
-* [usage of WordAndDoc2vec (num_features=3)](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec-num-features-3)
-  * num features = 3
 
 # no negative sampling
 You can use this class **when number of column is low**.  
