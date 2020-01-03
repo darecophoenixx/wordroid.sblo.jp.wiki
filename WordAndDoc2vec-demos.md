@@ -50,5 +50,14 @@ Kaggle notebook : [WordAndDoc2vec lowcol 200 (2 features)](https://www.kaggle.co
 
 * Kaggle notebook : [WordAndDoc2vec lowcol 2000](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-2000)
 
-
+# TF-IDF (SMART)
+* demo using [Anime Recommendations Database](https://www.kaggle.com/CooperUnion/anime-recommendations-database) (Kaggle dataset)
+  * [Recommendations using topic modeling](https://www.kaggle.com/wordroid/recommendations-using-topic-modeling)
+  * [Love Live!, Bungou Stray Dogs, Evangelion, Saenai](https://www.kaggle.com/wordroid/love-live-bungou-stray-dogs-evangelion-saenai)
+  * Pre-Processing Data
+    * [create tfidf of anime side](https://www.kaggle.com/wordroid/create-tfidf-of-anime-side)
+    * [create tfidf of user side](https://www.kaggle.com/wordroid/create-tfidf-of-user-side-another-way)
+  * Related Notebooks
+    * [Load and Confirm tfidf of anime side](https://www.kaggle.com/wordroid/load-and-confirm-tfidf-of-anime-side)
+    * [Load and Confirm tfidf of user side](https://www.kaggle.com/wordroid/load-and-confirm-tfidf-of-user-side)
 
