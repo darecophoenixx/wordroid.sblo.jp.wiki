@@ -5,6 +5,7 @@
 
 * [demo3_sample_data_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/demo3_sample_data_001.md)
 * [kaggle notebook](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec-sample-data)
+  * [WordAndDoc2vec sample data](https://www.kaggle.com/wordroid/wordanddoc2vec-sample-data)
 
 ### pairplot of row side
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/output_29_1.png)
@@ -17,6 +18,7 @@
 
 * [demo3_sample_data_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/demo3_sample_data_002.md)
 * [kaggle notebook](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec)
+  * [WordAndDoc2vec sample data](https://www.kaggle.com/wordroid/wordanddoc2vec-sample-data)
 
 ### pairplot of row side
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/output_29_1.png)
