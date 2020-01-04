@@ -3,6 +3,8 @@ You need to create the following objects in advance.
 * word_dic (instance of gensim.corpora.dictionary.Dictionary)
 * doc_dic (instance of gensim.corpora.dictionary.Dictionary)
 
+preraration sample : [wd2v preparation](https://www.kaggle.com/wordroid/wd2v-preparation-omit-no-rated-no-genre/notebook) (Kaggle notebook)
+
 ## corpus_csr
 Corpus_csr is just a matrix of the input of user-item.
 
