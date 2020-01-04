@@ -32,8 +32,8 @@ use dataset Reuters newswire topics
 ## demo : Anime Recommendations Database
 * Kaggle dataset [Anime Recommendations Database](https://www.kaggle.com/CooperUnion/anime-recommendations-database)
 * Kaggle notebook
-  * [wd2v preparation](https://www.kaggle.com/wordroid/wd2v-preparation-omit-no-rated-no-genre/notebook)
-  * [wd2v-2 train](https://www.kaggle.com/wordroid/wd2v-2-train-omit-no-rated-no-genre/notebook#Prepare-data)
+  * [wd2v preparation](https://www.kaggle.com/wordroid/wd2v-preparation-omit-no-rated-no-genre)
+  * [wd2v-2 train](https://www.kaggle.com/wordroid/wd2v-2-train-omit-no-rated-no-genre)
   * [wd2v-2 result](https://www.kaggle.com/wordroid/wd2v-2-result-omit-no-rated-no-genre)
 
 # No Negative Sampling
