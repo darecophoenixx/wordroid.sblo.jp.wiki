@@ -29,6 +29,12 @@
 ## [demo_Reuters_newswire_topics_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_Reuters_newswire_topics_001.ipynb)
 use dataset Reuters newswire topics
 
+## demo : Anime Recommendations Database
+* Kaggle dataset [Anime Recommendations Database](https://www.kaggle.com/CooperUnion/anime-recommendations-database)
+* Kaggle notebook
+  * [wd2v preparation](https://www.kaggle.com/wordroid/wd2v-preparation-omit-no-rated-no-genre/notebook)
+  * [wd2v-2 train](https://www.kaggle.com/wordroid/wd2v-2-train-omit-no-rated-no-genre/notebook#Prepare-data)
+  * [wd2v-2 result](https://www.kaggle.com/wordroid/wd2v-2-result-omit-no-rated-no-genre)
 
 # No Negative Sampling
 You can use this class **when number of column is low**.  
