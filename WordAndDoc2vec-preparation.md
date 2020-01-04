@@ -206,7 +206,7 @@ corpus_csr = gensim.matutils.corpus2csc(
 ).T
 ```
 
-DocSeq create word_dic and doc_dic at the same time.  
+DocSeq creates word_dic and doc_dic at the same time.  
 see [demo_sample_data_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/demo3_sample_data_001.md)
 
 ## word_dic
