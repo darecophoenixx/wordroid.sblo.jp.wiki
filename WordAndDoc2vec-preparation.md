@@ -3,8 +3,6 @@ You need to create the following objects in advance.
 * word_dic (instance of gensim.corpora.dictionary.Dictionary)
 * doc_dic (instance of gensim.corpora.dictionary.Dictionary)
 
-[preparation sample program using Reuters newswire topics](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/lib/feature_eng/demo/preparation_001.ipynb)
-
 ## corpus_csr
 Corpus_csr is just a matrix of the input of user-item.
 
