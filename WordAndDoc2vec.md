@@ -18,7 +18,7 @@ This methodology is based on the idea of word2vec. It is truly a wonderful idea.
 
 ## preparation
 You need to create the following objects in advance.
-* doc_seq (sequence : sentences like gensim)
+* corpus_csr (scipy.sparse.csr_matrix)
 * word_dic (instance of gensim.corpora.dictionary.Dictionary)
 * doc_dic (instance of gensim.corpora.dictionary.Dictionary)
 
@@ -27,7 +27,7 @@ see [WordAndDoc2vec preparation](https://github.com/darecophoenixx/wordroid.sblo
 ## train
 create an instance of WordAndDoc2vec as follows
 ```python
-wd2v = WordAndDoc2vec(doc_seq, word_dic, doc_dic, logging=False)
+wd2v = WordAndDoc2vec(corpus_csr, word_dic, doc_dic)
 ```
 
 create a model  
@@ -54,7 +54,7 @@ wgt_row = wd2v.wgt_row
 ```
 ![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00045.png)
 
-see [demo_sample_data_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/lib/feature_eng/demo/demo_sample_data_002.ipynb) ([nbviewer](https://nbviewer.jupyter.org/github/darecophoenixx/wordroid.sblo.jp/blob/master/lib/feature_eng/demo/demo_sample_data_002.ipynb))
+see [demo_sample_data_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/demo3_sample_data_002.md)
 
 ## similarity
 (see [demo_Reuters_newswire_topics_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/lib/feature_eng/demo/demo_Reuters_newswire_topics_001.ipynb) ([nbviewer](https://nbviewer.jupyter.org/github/darecophoenixx/wordroid.sblo.jp/blob/master/lib/feature_eng/demo/demo_Reuters_newswire_topics_001.ipynb)))
@@ -136,7 +136,7 @@ from feature_eng import lowcols
 
 wd2v = lowcols.WD2vec(X_df)
 num_features = 2
-wd2v.make_model(num_user=X_df.shape[0], num_product=NN_word, num_features=num_features)
+wd2v.make_model(num_user=X_df.shape[0], num_product=X_df.shape[1], num_features=num_features)
 wd2v.train(epochs=50, batch_size=32, verbose=2)
 ```
 
