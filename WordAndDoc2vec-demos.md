@@ -62,6 +62,7 @@ Kaggle notebook : [WordAndDoc2vec lowcol 200 (2 features)](https://www.kaggle.co
 * demo using [Anime Recommendations Database](https://www.kaggle.com/CooperUnion/anime-recommendations-database) (Kaggle dataset)
   * [Recommendations using topic modeling](https://www.kaggle.com/wordroid/recommendations-using-topic-modeling)
   * [Love Live!, Bungou Stray Dogs, Evangelion, Saenai](https://www.kaggle.com/wordroid/love-live-bungou-stray-dogs-evangelion-saenai)
+  * [Anime similar to Spirited Away (千と千尋の神隠し)](https://www.kaggle.com/wordroid/anime-similar-to-spirited-away)
   * Pre-Processing Data
     * [create tfidf of anime side](https://www.kaggle.com/wordroid/create-tfidf-of-anime-side)
     * [create tfidf of user side](https://www.kaggle.com/wordroid/create-tfidf-of-user-side-another-way)
