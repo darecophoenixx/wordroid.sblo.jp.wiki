@@ -5,52 +5,10 @@ You need to create the following objects in advance.
 
 [preparation sample program using Reuters newswire topics](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/lib/feature_eng/demo/preparation_001.ipynb)
 
-## doc_seq
-doc_seq is just a sequence that returns a list of word.
-```python
->>> doc_seq[0]
-['mcgrath',
- 'rentcorp',
- 'said',
- 'as',
- 'a',
- 'result',
- 'of',
- 'its',
- 'december',
- 'acquisition',
- 'of',
- 'space',
- 'co',
- 'it',
- 'expects',
- 'earnings',
-...
-```
-doc_seq is referenced as follows:  
-(we explain 'doc_dic' later)
-```python
->>> doc_seq[doc_dic.token2id['d1']]
-['mcgrath',
- 'rentcorp',
- 'said',
- 'as',
- 'a',
- 'result',
- 'of',
- 'its',
- 'december',
- 'acquisition',
- 'of',
- 'space',
- 'co',
- 'it',
- 'expects',
- 'earnings',
-...
-```
+## corpus_csr
+Corpus_csr is just a matrix of the input of user-item.
 
-Suppose that you have the following pandas DataFrame data, you can define classes.
+Suppose that you have the following pandas DataFrame data, you can create corpus_csr as below.
 <table border="1" class="dataframe">
   <thead>
     <tr>
@@ -241,10 +199,15 @@ class DocSeq(Sequence):
         return self.df.shape[0]
 
 doc_seq = DocSeq(X_df)
-wd2v = WordAndDoc2vec(doc_seq, doc_seq.word_dic, doc_seq.doc_dic, logging=False)
+
+corpus_csr = gensim.matutils.corpus2csc(
+    (doc_seq.word_dic.doc2bow(ee) for ee in doc_seq),
+    num_terms=max(doc_seq.word_dic.keys())+1
+).T
 ```
-In this class, we create word_dic and doc_dic at the same time.  
-see [demo_sample_data_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/lib/feature_eng/demo/demo_sample_data_001.ipynb)
+
+DocSeq create word_dic and doc_dic at the same time.  
+see [demo_sample_data_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/demo3_sample_data_001.md)
 
 ## word_dic
 Word_dic is just an instance of gensim.corpora.dictionary.Dictionary.
@@ -260,7 +223,7 @@ Word_dic is just an instance of gensim.corpora.dictionary.Dictionary.
 >>> word_dic[0]
 '<PH_DUMMY>'
 ```
-Be sure to encode index 0 as a placeholder.
+**Be sure to encode index 0 as a placeholder.**
 
 ## doc_dic
 Doc_dic is just an instance of gensim.corpora.dictionary.Dictionary.
