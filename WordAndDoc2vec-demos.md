@@ -8,10 +8,10 @@
   * [WordAndDoc2vec sample data](https://www.kaggle.com/wordroid/wordanddoc2vec-sample-data)
 
 ### pairplot of row side
-![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/output_29_1.png)
+![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/output_31_1.png)
 
 ### pairplot of col side
-![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/output_27_1.png)
+![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/output_29_1.png)
 
 ## demo sample data (dimensions of feature vector is 2)
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/output_13_1.png)
@@ -21,10 +21,10 @@
   * [WordAndDoc2vec sample data](https://www.kaggle.com/wordroid/wordanddoc2vec-sample-data)
 
 ### pairplot of row side
-![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/output_29_1.png)
+![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/output_31_1.png)
 
 ### pairplot of col side
-![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/output_27_1.png)
+![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/output_29_1.png)
 
 ## [demo_Reuters_newswire_topics_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_Reuters_newswire_topics_001.ipynb)
 use dataset Reuters newswire topics
