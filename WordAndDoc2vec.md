@@ -136,7 +136,7 @@ from feature_eng import lowcols
 
 wd2v = lowcols.WD2vec(X_df)
 num_features = 2
-wd2v.make_model(num_user=X_df.shape[0], num_product=X_df.shape[1], num_features=num_features)
+wd2v.make_model(num_features=num_features)
 wd2v.train(epochs=50, batch_size=32, verbose=2)
 ```
 
