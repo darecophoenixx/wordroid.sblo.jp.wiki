@@ -15,6 +15,8 @@ som.sksom(kshape,
           verbose=0, dtype=<class 'numpy.float64'>)
 ```
 
+[som and scikit-learn api using GPU](https://www.kaggle.com/wordroid/som-and-scikit-learn-api-using-gpu)
+
 # Contents
 * [quick start with iris](#quick-start-with-iris)
 * [train](#train)
