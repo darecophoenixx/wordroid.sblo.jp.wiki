@@ -15,8 +15,6 @@ som.sksom(kshape,
           verbose=0, dtype=<class 'numpy.float64'>)
 ```
 
-[som and scikit-learn api using GPU](https://www.kaggle.com/wordroid/som-and-scikit-learn-api-using-gpu)
-
 # Contents
 * [quick start with iris](#quick-start-with-iris)
 * [train](#train)
@@ -30,6 +28,7 @@ som.sksom(kshape,
 
 # quick start with iris
 Kaggle kernel: [som and scikit-learn api](https://www.kaggle.com/wordroid/som-and-scikit-learn-api)  
+[som and scikit-learn api using GPU](https://www.kaggle.com/wordroid/som-and-scikit-learn-api-using-gpu)  
 github: [demo_iris_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/som/demo_iris_002.ipynb) or [nbviewer](https://nbviewer.jupyter.org/github/darecophoenixx/wordroid.sblo.jp/blob/master/demo/som/demo_iris_002.ipynb)
 
 ```python
