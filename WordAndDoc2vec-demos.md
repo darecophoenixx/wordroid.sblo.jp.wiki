@@ -4,7 +4,8 @@
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/output_13_1.png)
 
 * [demo3_sample_data_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/demo3_sample_data_001.md)
-* [kaggle notebook](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec-sample-data)
+* ~~[kaggle notebook](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec-sample-data)~~
+* kaggle notebook : [usage of WordAndDoc2vec (sample data) v2](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec-sample-data-v2)
   * [WordAndDoc2vec sample data](https://www.kaggle.com/wordroid/wordanddoc2vec-sample-data)
 
 ### pairplot of row side
