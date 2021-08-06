@@ -1,4 +1,4 @@
-
+# Table of Contents
 * [Negative Sampling](#negative-sampling)
   * [sample data (dimensions of feature vector is 3)](#demo-sample-data-dimensions-of-feature-vector-is-3)
   * [sample data (dimensions of feature vector is 2)](#demo-sample-data-dimensions-of-feature-vector-is-2)
@@ -7,14 +7,14 @@
   * [sample_data_003_lowcol200](#demo_sample_data_003_lowcol200)
   * [sample_data_003_lowcol200-num_features=2](#demo_sample_data_003_lowcol200-num_features2)
 * [TF-IDF (SMART)](#tf-idf-smart)
-
+<p><br/><br/></p>
 
 # Negative Sampling
 
 ## demo sample data (dimensions of feature vector is 3)
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/output_13_1.png)
 
-* [demo3_sample_data_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/demo3_sample_data_001.md)
+* ~~[demo3_sample_data_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_001/demo3_sample_data_001.md)~~
 * ~~[kaggle notebook](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec-sample-data)~~
 * kaggle notebook : [usage of WordAndDoc2vec (sample data) v2](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec-sample-data-v2)
   * [WordAndDoc2vec sample data](https://www.kaggle.com/wordroid/wordanddoc2vec-sample-data)
@@ -28,8 +28,8 @@
 ## demo sample data (dimensions of feature vector is 2)
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/output_13_1.png)
 
-* [demo3_sample_data_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/demo3_sample_data_002.md)
-* [kaggle notebook](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec)
+* ~~[demo3_sample_data_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/demo3_sample_data_002.md)~~
+* kaggle notebook : [usage of WordAndDoc2vec](https://www.kaggle.com/wordroid/usage-of-wordanddoc2vec)
   * [WordAndDoc2vec sample data](https://www.kaggle.com/wordroid/wordanddoc2vec-sample-data)
 
 ### pairplot of row side
@@ -40,7 +40,7 @@
 
 ## demo_Reuters_newswire_topics
 * use dataset Reuters newswire topics
-* [demo_Reuters_newswire_topics_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_Reuters_newswire_topics_001.ipynb)
+* ~~[demo_Reuters_newswire_topics_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_Reuters_newswire_topics_001.ipynb)~~
 * Kaggle notebook
   * [Calc vectors of docs and words simultaneously](https://www.kaggle.com/wordroid/calc-vectors-of-docs-and-words-simultaneously)
   * ~~[WordAndDoc2vec](https://www.kaggle.com/wordroid/wordanddoc2vec-with-reuters-newswire-topics)~~
@@ -53,6 +53,7 @@
   * [wd2v preparation](https://www.kaggle.com/wordroid/wd2v-preparation-omit-no-rated-no-genre)
   * [wd2v-2 train](https://www.kaggle.com/wordroid/wd2v-2-train-omit-no-rated-no-genre)
   * [wd2v-2 result](https://www.kaggle.com/wordroid/wd2v-2-result-omit-no-rated-no-genre)
+<p><br/><br/></p>
 
 # No Negative Sampling
 You can use this class **when number of column is low**.  
@@ -73,8 +74,8 @@ Kaggle notebook : [WordAndDoc2vec lowcol 200 (2 features)](https://www.kaggle.co
 
 ## [demo_sample_data_004_lowcol2000](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol2000.ipynb)
 * low col length (col length 2000)
-
 * Kaggle notebook : [WordAndDoc2vec lowcol 2000](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-2000)
+<p><br/><br/></p>
 
 # TF-IDF (SMART)
 * demo using [Anime Recommendations Database](https://www.kaggle.com/CooperUnion/anime-recommendations-database) (Kaggle dataset)
