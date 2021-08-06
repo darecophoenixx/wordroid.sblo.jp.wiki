@@ -3,7 +3,7 @@
   * [sample data (dimensions of feature vector is 3)](#demo-sample-data-dimensions-of-feature-vector-is-3)
   * [sample data (dimensions of feature vector is 2)](#demo-sample-data-dimensions-of-feature-vector-is-2)
   * [Reuters_newswire_topics](#demo_reuters_newswire_topics)
-* [No Negative Sampling](#no-negative-sampling)
+* When number of column is low ([No Negative Sampling](#no-negative-sampling))
   * [sample data](#sample-data)
   * [2020 Kaggle Machine Learning & Data Science Survey](#2020-kaggle-machine-learning--data-science-survey)
   * [Actual Survey Data](#actual-survey-data)
