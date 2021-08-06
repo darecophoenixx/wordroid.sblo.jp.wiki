@@ -24,7 +24,6 @@ You need to create the following objects in advance.
 * word_dic (instance of gensim.corpora.dictionary.Dictionary)
 * doc_dic (instance of gensim.corpora.dictionary.Dictionary)
 
-see [WordAndDoc2vec preparation](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/WordAndDoc2vec-preparation)
 
 ## train
 create an instance of WordAndDoc2vec as follows
@@ -56,11 +55,8 @@ wgt_row = wd2v.wgt_row
 ```
 ![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00045.png)
 
-see [demo_sample_data_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo3_sample_data_002/demo3_sample_data_002.md)
 
 ## similarity
-(see [demo_Reuters_newswire_topics_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/lib/feature_eng/demo/demo_Reuters_newswire_topics_001.ipynb) ([nbviewer](https://nbviewer.jupyter.org/github/darecophoenixx/wordroid.sblo.jp/blob/master/lib/feature_eng/demo/demo_Reuters_newswire_topics_001.ipynb)))
-
 get WordAndDocSimilarity instance
 ```python
 sim = wd2v.sim
@@ -280,10 +276,10 @@ query
           dtype=float32)
 
 
+
 ```python
 df.sort_values(1, ascending=False).head(20)
 ```
-
 
 <div>
 <table border="1" class="dataframe">
@@ -399,13 +395,10 @@ df.sort_values(1, ascending=False).head(20)
 </table>
 </div>
 
+
 ```python
 df.sort_values(1, ascending=False).head(20)
 ```
-
-
-
-
 <div>
 <table border="1" class="dataframe">
   <thead>
@@ -519,9 +512,6 @@ df.sort_values(1, ascending=False).head(20)
   </tbody>
 </table>
 </div>
-
-
-
 <p><br/><br/></p>
 
 
@@ -537,5 +527,3 @@ num_features = 2
 wd2v.make_model(num_features=num_features)
 wd2v.train(epochs=50, batch_size=32, verbose=2)
 ```
-
-show [demo_sample_data_003_lowcol200](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol200-num_features%3D2/demo_sample_data_003_lowcol200-num_features%3D2.md)
