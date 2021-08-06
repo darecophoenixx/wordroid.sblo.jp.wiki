@@ -1,7 +1,12 @@
 
 * [Negative Sampling](#negative-sampling)
   * [sample data (dimensions of feature vector is 3)](#demo-sample-data-dimensions-of-feature-vector-is-3)
-
+  * [sample data (dimensions of feature vector is 2)](#demo-sample-data-dimensions-of-feature-vector-is-2)
+  * [Reuters_newswire_topics](#demo_reuters_newswire_topics)
+* [No Negative Sampling](#no-negative-sampling)
+  * [sample_data_003_lowcol200](#demo_sample_data_003_lowcol200)
+  * [sample_data_003_lowcol200-num_features=2](#demo_sample_data_003_lowcol200-num_features2)
+* [TF-IDF (SMART)](#tf-idf-smart)
 
 
 # Negative Sampling
