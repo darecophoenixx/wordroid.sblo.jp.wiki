@@ -64,12 +64,10 @@ You can use this class **when number of column is low**.
 * ~~[demo_sample_data_003_lowcol200](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol200/demo_sample_data_003_lowcol200.md)~~
   * low col length (col length 200)
   * num_features=3
-  * WD2vec
   * kaggle notebook : ~~[WordAndDoc2vec lowcol 200](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-200)~~
 * ~~[demo_sample_data_003_lowcol200-num_features=2](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol200-num_features%3D2/demo_sample_data_003_lowcol200-num_features%3D2.md)~~
   * low col length (col length 200)
   * num_features=2
-  * WD2vec
   * kaggle notebook : ~~[WordAndDoc2vec lowcol 200 (2 features)](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-200-2-features)~~
 * ~~[demo_sample_data_004_lowcol2000](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol2000.ipynb)~~
   * low col length (col length 2000)
