@@ -58,23 +58,27 @@
 # No Negative Sampling
 You can use this class **when number of column is low**.  
 
-## [demo_sample_data_003_lowcol200](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol200/demo_sample_data_003_lowcol200.md)
-* low col length (col length 200)
-* num_features=3
-* WD2vec
+## sample data
+* kaggle notebook : [memo WordAndDoc2vec_lowcol](https://www.kaggle.com/wordroid/memo-wordanddoc2vec-lowcol)
+* ~~[demo_sample_data_003_lowcol200](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol200/demo_sample_data_003_lowcol200.md)~~
+  * low col length (col length 200)
+  * num_features=3
+  * WD2vec
+  * kaggle notebook : [WordAndDoc2vec lowcol 200](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-200)
+* ~~[demo_sample_data_003_lowcol200-num_features=2](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol200-num_features%3D2/demo_sample_data_003_lowcol200-num_features%3D2.md)~~
+  * low col length (col length 200)
+  * num_features=2
+  * WD2vec
+  * kaggle notebook : [WordAndDoc2vec lowcol 200 (2 features)](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-200-2-features)
+* ~~[demo_sample_data_004_lowcol2000](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol2000.ipynb)~~
+  * low col length (col length 2000)
+  * kaggle notebook : [WordAndDoc2vec lowcol 2000](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-2000)
 
-Kaggle notebook : [WordAndDoc2vec lowcol 200](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-200)
+## 2020 Kaggle Machine Learning & Data Science Survey
+* kaggle notebook : [memo WordAndDoc2vec_lowcol 2020 Kaggle MLDS Survey](https://www.kaggle.com/wordroid/memo-wordanddoc2vec-lowcol-2020-kaggle-mlds-survey)
 
-## [demo_sample_data_003_lowcol200-num_features=2](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol200-num_features%3D2/demo_sample_data_003_lowcol200-num_features%3D2.md)
-* low col length (col length 200)
-* num_features=2
-* WD2vec
-
-Kaggle notebook : [WordAndDoc2vec lowcol 200 (2 features)](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-200-2-features)
-
-## [demo_sample_data_004_lowcol2000](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_sample_data_003_lowcol2000.ipynb)
-* low col length (col length 2000)
-* Kaggle notebook : [WordAndDoc2vec lowcol 2000](https://www.kaggle.com/wordroid/wordanddoc2vec-lowcol-2000)
+## Actual Survey Data
+* kaggle notebook : [memo WordAndDoc2vec_lowcol Actual Survey Data](https://www.kaggle.com/wordroid/memo-wordanddoc2vec-lowcol-actual-survey-data)(private)
 <p><br/><br/></p>
 
 # TF-IDF (SMART)
