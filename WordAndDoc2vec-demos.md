@@ -32,7 +32,7 @@
 * [demo_Reuters_newswire_topics_001](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/wordanddoc2vec/demo_Reuters_newswire_topics_001.ipynb)
 * Kaggle notebook
   * [Calc vectors of docs and words simultaneously](https://www.kaggle.com/wordroid/calc-vectors-of-docs-and-words-simultaneously)
-  * [WordAndDoc2vec](https://www.kaggle.com/wordroid/wordanddoc2vec-with-reuters-newswire-topics)
+  * ~~[WordAndDoc2vec](https://www.kaggle.com/wordroid/wordanddoc2vec-with-reuters-newswire-topics)~~
   * [How to use "Dataset Reuters newswire topics"](https://www.kaggle.com/wordroid/how-to-use-dataset-reuters-newswire-topics)
   * [How to use "Dataset Reuters newswire topics" (2)](https://www.kaggle.com/wordroid/how-to-use-dataset-reuters-newswire-topics-2)
 
