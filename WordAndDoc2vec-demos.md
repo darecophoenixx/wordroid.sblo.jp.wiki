@@ -1,3 +1,9 @@
+
+* [Negative Sampling](#negative-sampling)
+  * [sample data (dimensions of feature vector is 3)](#demo-sample-data-dimensions-of-feature-vector-is-3)
+
+
+
 # Negative Sampling
 
 ## demo sample data (dimensions of feature vector is 3)
