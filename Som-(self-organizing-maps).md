@@ -36,7 +36,7 @@ sobj_init = som.SimpleSOM((20, 30), initialization_func='linear') # prepare init
 sobj = som.sksom((20, 30), init_K=sobj_init.K.copy(), r=1.5, it=1500, verbose=2)
 sobj.fit(X_sc)
 ```
-![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00128.png)
+![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00128.png)
 
 <p>
 <a href="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00127.png"><img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00127.png" width="250"></a>
