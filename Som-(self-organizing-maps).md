@@ -237,49 +237,49 @@ https://www.kaggle.com/wordroid/som-and-scikit-learn-api#Moon-Data
 
 |img|src|
 |:- |:-:|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00146.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00146.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00147.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00147.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00148.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00148.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00149.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00149.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00150.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00150.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00151.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00151.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00152.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00152.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00153.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00153.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00154.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00154.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00146.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00146.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00147.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00147.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00148.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00148.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00149.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00149.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00150.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00150.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00151.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00151.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00152.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00152.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00153.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00153.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00154.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00154.png)|
 
 ## train from linear init
 https://www.kaggle.com/wordroid/som-and-scikit-learn-api#train-from-linear-init
 
 |img|src|
 |:- |:-:|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00155.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00155.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00156.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00156.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00157.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00157.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00158.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00158.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00159.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00159.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00160.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00160.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00155.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00155.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00156.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00156.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00157.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00157.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00158.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00158.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00159.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00159.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00160.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00160.png)|
 
 ## sphere
 https://www.kaggle.com/wordroid/som-and-scikit-learn-api#sphere
 
 |img|src|
 |:- |:-:|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00161.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00161.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00162.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00162.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00163.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00163.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00164.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00164.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00165.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00165.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00166.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00166.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00167.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00167.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00161.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00161.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00162.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00162.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00163.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00163.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00164.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00164.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00165.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00165.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00166.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00166.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00167.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00167.png)|
 
 ## Digit 8x8
 https://www.kaggle.com/wordroid/som-and-scikit-learn-api#Digit-8x8
 
 |img|src|
 |:- |:-:|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00168.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00168.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00169.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00169.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00170.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00170.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00171.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00171.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00172.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00172.png)|
-|<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00173.png" width="350">|[img](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00173.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00168.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00168.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00169.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00169.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00170.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00170.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00171.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00171.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00172.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00172.png)|
+|<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00173.png" width="350">|[img](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00173.png)|
