@@ -39,7 +39,7 @@ sobj.fit(X_sc)
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00128.png)
 
 <p>
-<a href="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00127.png"><img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00127.png" width="250"></a>
+<a href="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00127.png"><img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00127.png" width="250"></a>
 </p>
 
 # train
