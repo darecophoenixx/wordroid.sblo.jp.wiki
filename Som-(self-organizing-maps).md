@@ -174,9 +174,9 @@ By default, som is mapped to cells arranged in a two-dimensional plane. Therefor
 
 When form is set to 'sphere', each cell is arranged to sphere surface.  
 Please see [kaggle kernel](https://www.kaggle.com/wordroid/som-and-scikit-learn-api?scriptVersionId=13552170#sphere).  
-<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00131.png" width="250">  
-<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00132.png" width="250">  
-<img src="http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/ttt00133.png" width="250">
+<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00131.png" width="250">  
+<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00132.png" width="250">  
+<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00133.png" width="250">
 
 # early_stopping
 This stops learning when 'mean distance to closest landmark' does not decrease.  
