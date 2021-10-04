@@ -1,4 +1,5 @@
-sksom is scikit-learn api for SimpleSOM. This class has method below  
+som is python implementation of self-organizing maps.  
+It has
 * fit
 * predict
 * predict_proba
@@ -6,7 +7,7 @@ sksom is scikit-learn api for SimpleSOM. This class has method below
 and attributes labels\_ too.
 
 ```python
-som.sksom(kshape,
+      som(kshape,
           form=None,
           init_K=None,
           r=None, gamma=None,
