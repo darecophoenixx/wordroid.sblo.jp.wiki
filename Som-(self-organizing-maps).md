@@ -2,7 +2,6 @@ Som is python implementation of self-organizing maps.
 It has
 * fit
 * predict
-* predict_proba
 
 and attributes labels\_ too.
 
