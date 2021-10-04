@@ -1,4 +1,4 @@
-som is python implementation of self-organizing maps.  
+Som is python implementation of self-organizing maps.  
 It has
 * fit
 * predict
