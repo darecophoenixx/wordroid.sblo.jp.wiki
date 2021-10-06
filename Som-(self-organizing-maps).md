@@ -30,9 +30,8 @@ sksom(kshape=(20, 30), init_K=None,
 * [som gallery](#som-gallery)
 
 # quick start with iris
-Kaggle kernel: [som and scikit-learn api](https://www.kaggle.com/wordroid/som-and-scikit-learn-api)  
-[som and scikit-learn api using GPU](https://www.kaggle.com/wordroid/som-and-scikit-learn-api-using-gpu)  
-github: [demo_iris_002](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/som/demo_iris_002.ipynb) or [nbviewer](https://nbviewer.jupyter.org/github/darecophoenixx/wordroid.sblo.jp/blob/master/demo/som/demo_iris_002.ipynb)
+* Kaggle kernel: [som and scikit-learn api](https://www.kaggle.com/wordroid/som-and-scikit-learn-api)  
+* [som and scikit-learn api using GPU](https://www.kaggle.com/wordroid/som-and-scikit-learn-api-using-gpu)  
 
 ```python
 sobj_init = som.SimpleSOM((20, 30), initialization_func='linear') # prepare initial landmarks
