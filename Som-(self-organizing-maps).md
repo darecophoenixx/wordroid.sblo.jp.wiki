@@ -6,13 +6,16 @@ It has
 and attributes labels\_ too.
 
 ```python
-      som(kshape,
-          form=None,
-          init_K=None,
-          r=None, gamma=None,
-          alpha=1.0,
-          it=5, early_stopping=(5, 1e-07),
-          verbose=0, dtype=<class 'numpy.float64'>)
+sksom(kshape=(20, 30), init_K=None,
+      initialization='linear',
+      form=None,
+      rand_stat=None,
+      r1=None, r2=None,
+      epochs=500,
+      early_stopping=(5, 1.0e-7),
+      batch_size=1024,
+      loss='mae', optimizer=Adam(learning_rate=0.001),
+      verbose=0)
 ```
 
 # Contents
