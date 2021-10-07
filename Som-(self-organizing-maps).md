@@ -23,9 +23,6 @@ sksom(kshape=(20, 30), init_K=None,
 * [train](#train)
 * [predict](#predict)
 * [predict_proba](#predict_proba)
-* ['r' and 'gamma'](#r-and-gamma)
-* [form='sphere'](#formsphere)
-* [early_stopping](#early_stopping)
 * [prepare initial landmarks](#prepare-initial-landmarks)
 * [som gallery](#som-gallery)
 
@@ -109,89 +106,6 @@ array([393,  94, 211,  90, 391, 512, 270, 303,   0, 153, 515, 301,  62,
        599, 509,  21, 535,  29, 509, 176, 595, 537, 205, 410, 268, 417,
        449, 599, 269, 202, 113, 539, 592, 442, 409, 474, 534, 504,  28,
        565, 594, 359, 116, 356, 591, 409], dtype=int32)
-```
-
-# predict_proba
-'predict_proba()' returns probability array of shape = [n_query, n_landmarks].
-
-```python
->>> sobj.predict_proba(sobj.landmarks_[:10])[:,:5]
-array([[1.        , 0.99921379, 0.98628817, 0.90871321, 0.6815818 ],
-       [0.99921379, 1.        , 0.99178157, 0.91701096, 0.68526367],
-       [0.98628817, 0.99178157, 1.        , 0.94782986, 0.7160675 ],
-       [0.90871321, 0.91701096, 0.94782986, 1.        , 0.87739153],
-       [0.6815818 , 0.68526367, 0.7160675 , 0.87739153, 1.        ],
-       [0.51360963, 0.51536968, 0.54229671, 0.72412903, 0.95716887],
-       [0.3958732 , 0.39958255, 0.431381  , 0.60951957, 0.84453022],
-       [0.22508666, 0.22952648, 0.25748486, 0.38557361, 0.54499996],
-       [0.15806833, 0.16178331, 0.18443561, 0.28675535, 0.41946043],
-       [0.11838124, 0.12136567, 0.13994971, 0.22847696, 0.35775143],
-```
-
-```python
->>> sobj.predict_proba(X_sc[:10])[:,:5]
-array([[0.45093259, 0.46547644, 0.48713291, 0.35994236, 0.15531378],
-       [0.86690558, 0.88471722, 0.93094867, 0.8971162 , 0.6365937 ],
-       [0.85674135, 0.86845607, 0.88012229, 0.73752317, 0.43476081],
-       [0.9374392 , 0.94636803, 0.95471177, 0.83931101, 0.54802451],
-       [0.38865379, 0.39989049, 0.4108819 , 0.28323941, 0.11139015],
-       [0.11020801, 0.11554061, 0.12324804, 0.07606215, 0.02217243],
-       [0.67888379, 0.68662357, 0.68089542, 0.50625934, 0.24826553],
-       [0.57561783, 0.59158943, 0.61575622, 0.47689153, 0.22794387],
-       [0.98893786, 0.98884889, 0.98420177, 0.94799794, 0.75968544],
-       [0.8357362 , 0.85372314, 0.89211477, 0.80674964, 0.5159384 ]])
-```
-
-# 'r' and 'gamma'
-You don't have to take care about gamma. 'r' is a radius of the training area in som-algorithm.
-```python
-gamma = 1.0 / (2.0 * r**2)
-```
-
-If r is set to None, decreases from min(kshape) to one during training.  
-(e.g.) kshape = (20, 30): r decreases from 20 to 1
-```python
-sobj = som.sksom((20, 30), init_K=sobj_init.K.copy(), r=None)
-```
-
-If r is set to a atomic number, r does not change during training.
-```python
-sobj = som.sksom((20, 30), init_K=sobj_init.K.copy(), r=1.5)
-```
-
-If r is set to a sequence, r decreases from r[0] to r[1] during training.  
-```python
-sobj = som.sksom((20, 30), init_K=sobj_init.K.copy(), r=(1.5, 1.0))
-```
-
-# form='sphere'
-By default, som is mapped to cells arranged in a two-dimensional plane. Therefore, the distance of each cell from A0 is as follows.
-
-|-|A|B|C|D|E|...|
-|:- |:- |:- |:- |:- |:- |:- |
-|0|**A0**(0,0)|(0,1)->1|(0,2)->2|(0,3)->3|(0,4)->4|...|
-|1|(1,0)->1|(1,1)->sqrt(2)|(1,2)->sqrt(5)|(1,3)|(1,4)|...|
-|2|(2,0)->2|(2,1)->sqrt(5)|(2,2)->sqrt(8)|(2,3)|(2,4)|...|
-|3|(3,0)->3|(3,1)->sqrt(10)|(3,2)|(3,3)|(3,4)->5|...|
-
-When form is set to 'sphere', each cell is arranged to sphere surface.  
-Please see [kaggle kernel](https://www.kaggle.com/wordroid/som-and-scikit-learn-api?scriptVersionId=13552170#sphere).  
-<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00131.png" width="250">  
-<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00132.png" width="250">  
-<img src="https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00133.png" width="250">
-
-# early_stopping
-This stops learning when 'mean distance to closest landmark' does not decrease.  
-By default, learning is interrupted when the decrease width being less than tol (=1.0e-7) counts 5 times.
-```python
-som.sksom(kshape,
-          form=None,
-          init_K=None,
-          rand_stat=0,
-          r=None, gamma=None,
-          alpha=1.0,
-          it=5, early_stopping=(5, 1e-07),
-          verbose=0, dtype=<class 'numpy.float64'>)
 ```
 
 # prepare initial landmarks
