@@ -3,6 +3,8 @@ It has
 * fit
 * predict
 
+Kaggle notebook: [[som] scikit-learn api](https://www.kaggle.com/wordroid/som-scikit-learn-api)
+
 and attributes labels\_ too.
 
 ```python
