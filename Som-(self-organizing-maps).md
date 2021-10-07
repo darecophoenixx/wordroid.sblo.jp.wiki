@@ -29,7 +29,6 @@ sksom(kshape=(20, 30), init_K=None,
 
 # quick start with iris
 * Kaggle Notebook: [som and scikit-learn api](https://www.kaggle.com/wordroid/som-and-scikit-learn-api)  
-* Kaggle Notebook: [som and scikit-learn api using GPU](https://www.kaggle.com/wordroid/som-and-scikit-learn-api-using-gpu)  
 
 ```python
 sobj_init = som.SimpleSOM((20, 30), initialization_func='linear') # prepare initial landmarks
