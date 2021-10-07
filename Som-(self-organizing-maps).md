@@ -5,6 +5,8 @@ It has
 
 and attributes labels\_ too.
 
+Since it is implemented in tf.kears, it can be calculated very quickly if you have a GPU.
+
 ```python
 sksom(kshape=(20, 30), init_K=None,
       initialization='linear',
