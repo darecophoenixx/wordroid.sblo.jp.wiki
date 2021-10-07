@@ -3,8 +3,6 @@ It has
 * fit
 * predict
 
-Kaggle notebook: [[som] scikit-learn api](https://www.kaggle.com/wordroid/som-scikit-learn-api)
-
 and attributes labels\_ too.
 
 ```python
@@ -19,6 +17,9 @@ sksom(kshape=(20, 30), init_K=None,
       loss='mae', optimizer=Adam(learning_rate=0.001),
       verbose=0)
 ```
+
+Kaggle notebook: [[som] scikit-learn api](https://www.kaggle.com/wordroid/som-scikit-learn-api)
+
 
 # Contents
 * [quick start with iris](#quick-start-with-iris)
