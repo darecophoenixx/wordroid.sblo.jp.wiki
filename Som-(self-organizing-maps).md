@@ -5,8 +5,6 @@ It has
 
 and attributes labels\_ too.
 
-Since it is implemented in tf.kears, it can be calculated very quickly if you have a GPU.
-
 ```python
 sksom(kshape=(20, 30), init_K=None,
       initialization='linear',
@@ -22,6 +20,13 @@ sksom(kshape=(20, 30), init_K=None,
 
 Kaggle notebook: [[som] scikit-learn api](https://www.kaggle.com/wordroid/som-scikit-learn-api)
 
+Since it is implemented in tf.kears, it can be calculated very quickly if you have a GPU.  
+[[som] moon data 10000 with GPU](https://www.kaggle.com/wordroid/som-moon-data-10000-with-gpu)
+```
+No GPU: 6min 20s
+↓
+GPU: 1min 11s
+```
 
 # Contents
 * [quick start with iris](#quick-start-with-iris)
