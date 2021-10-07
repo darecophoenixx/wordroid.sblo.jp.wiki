@@ -29,11 +29,18 @@ Kaggle notebook: [[som] scikit-learn api](https://www.kaggle.com/wordroid/som-sc
 * [som gallery](#som-gallery)
 
 # quick start with iris
-* Kaggle Notebook: [som and scikit-learn api](https://www.kaggle.com/wordroid/som-and-scikit-learn-api)  
+* Kaggle notebook: [[som] quick start with iris](https://www.kaggle.com/wordroid/som-quick-start-with-iris)
 
 ```python
-sobj_init = som.SimpleSOM((20, 30), initialization_func='linear') # prepare initial landmarks
-sobj = som.sksom((20, 30), init_K=sobj_init.K.copy(), r=1.5, it=1500, verbose=2)
+data = datasets.load_iris()
+X = data.data
+
+ss = preprocessing.StandardScaler()
+ss.fit(X)
+X_sc = ss.transform(X)
+
+K_shape = (20, 30)
+sobj = sksom(kshape=K_shape, initialization='linear')
 sobj.fit(X_sc)
 ```
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00128.png)
