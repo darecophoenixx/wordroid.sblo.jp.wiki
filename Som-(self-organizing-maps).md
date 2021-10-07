@@ -22,7 +22,6 @@ sksom(kshape=(20, 30), init_K=None,
 * [quick start with iris](#quick-start-with-iris)
 * [train](#train)
 * [predict](#predict)
-* [predict_proba](#predict_proba)
 * [prepare initial landmarks](#prepare-initial-landmarks)
 * [som gallery](#som-gallery)
 
