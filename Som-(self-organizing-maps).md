@@ -21,7 +21,7 @@ sksom(kshape=(20, 30), init_K=None,
 Kaggle notebook: [[som] scikit-learn api](https://www.kaggle.com/wordroid/som-scikit-learn-api)
 
 Since it is implemented in tf.keras, it can be calculated very quickly if you have a GPU.  
-[[som] moon data 10000 with GPU](https://www.kaggle.com/wordroid/som-moon-data-10000-with-gpu)
+Kaggle notebook: [[som] moon data 10000 with GPU](https://www.kaggle.com/wordroid/som-moon-data-10000-with-gpu)
 ```
 No GPU: 6min 20s
 ↓
