@@ -34,7 +34,6 @@ Kaggle notebook: [[som] scikit-learn api](https://www.kaggle.com/wordroid/som-sc
 ```python
 data = datasets.load_iris()
 X = data.data
-
 ss = preprocessing.StandardScaler()
 ss.fit(X)
 X_sc = ss.transform(X)
@@ -52,16 +51,6 @@ sobj.fit(X_sc)
 # train
 train som map
 ```python
-sobj.fit(X_sc)
-```
-
-If you want to change the parameter and fit it, please do as follows.
-```python
-sobj.verbose = 2
-sobj.r = (1.0, 0.5)
-sobj.it = 1500
-sobj.early_stopping = (5, 1.0e-5)
-
 sobj.fit(X_sc)
 ```
 
