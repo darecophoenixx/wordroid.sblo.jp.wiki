@@ -39,7 +39,7 @@ and very scalable compared to SVM, as it uses fewer landmarks ([Landmarks Animat
 <p><br><br><br></p>
 
 # SOM (Self-organizing maps)
-SOM scikit-learn api. Since it is implemented in tf.keras, if you have a GPU, you can calculate very fast.
+SOM scikit-learn api. Since it is implemented in tf.keras, you can calculate very fast if you have a GPU.
 
 [SOM](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/Som-(self-organizing-maps))
 
