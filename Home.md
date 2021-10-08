@@ -38,6 +38,15 @@ and very scalable compared to SVM, as it uses fewer landmarks ([Landmarks Animat
 
 <p><br><br><br></p>
 
+# SOM (Self-organizing map)
+SOM scikit-learn api. Since it is implemented in tf.keras, if you have a GPU, you can calculate very fast.
+
+[SOM](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/Som-(self-organizing-maps))
+
+![](https://github.com/darecophoenixx/wordroid.sblo.jp/raw/master/demo/img/ttt00128.png)
+
+<p><br><br><br></p>
+
 # 'Humanistic' Machine Learning
 ['Humanistic' Machine Learning](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/'Humanistic'-Machine-Learning)  
 ['Humanistic' Machine Learning : Detail](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/'Humanistic'-Machine-Learning-:-Detail)
