@@ -1,5 +1,3 @@
-Welcome to GaussianKernel layer page (keras RBF layer)
-====
 
 # Getting started
 ```
