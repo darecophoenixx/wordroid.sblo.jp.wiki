@@ -7,8 +7,8 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 ```python
 from keras_ex.gkernel import GaussianKernel, GaussianKernel2, GaussianKernel3
 
-from keras.layers import Input, Dense
-from keras.models import Model
+from tensorflow.keras.layers import Input, Dense
+from tensorflow.keras.models import Model
 
 inp = Input(shape=(64,), name='inp')
 oup = GaussianKernel(num_lm, 64, kernel_gamma=1./(2.*64*0.1), weights=[init_wgt], name='gkernel1')(inp)
