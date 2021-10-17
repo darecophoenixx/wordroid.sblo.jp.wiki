@@ -50,7 +50,7 @@ see also [Does RBF kernel (GaussianKernel) with two fixed Landmarks work well in
 ![](http://yunopon.sakura.ne.jp/sblo_files/wordroid/image/demo03_02.png)
 
 # Requirement
-Keras
+tensorflow.keras
 
 # Demo
 ### [demo01](demo/demo01.ipynb)
