@@ -35,7 +35,7 @@ Non-trainable params: 0
 _________________________________________________________________
 ```
 
-[keras RBF layer quick start](https://www.kaggle.com/wordroid/keras-rbf-layer-quick-start) (Kaggle kernel)
+[keras RBF layer quick start](https://www.kaggle.com/wordroid/keras-rbf-layer-quick-start) (Kaggle notebook)
 
 
 # Summary
