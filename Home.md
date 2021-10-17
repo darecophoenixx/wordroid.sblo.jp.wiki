@@ -3,7 +3,7 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 ```
 
 # GaussianKernel layer (keras RBF layer)
-[GaussianKernel layer (keras RBF layer)](https://github.com/darecophoenixx/wordroid.sblo.jp/tree/master/lib/keras_ex/gkernel)  
+[GaussianKernel layer (keras RBF layer)](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/GaussianKernel-layer-(keras-RBF-layer))  
 [Dense vs. GaussianKernel in moon data](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/%5BGaussianKernel-layer%5D-Dense-vs.-GaussianKernel-in-moon-data)  
 [Does RBF kernel (GaussianKernel) with two fixed Landmarks work well in ensemble?](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/Does-RBF-kernel-(GaussianKernel)-with-two-fixed-Landmarks-work-well-in-ensemble%3F)  
 
