@@ -53,46 +53,6 @@ see also [Does RBF kernel (GaussianKernel) with two fixed Landmarks work well in
 # Requirement
 tensorflow.keras
 
-
-# Usage
-### GaussianKernel
-```python
-GaussianKernel(num_landmark=20, num_feature=5, kernel_gamma='auto')
-```
-
-* num_landmark:  
-number of landmark
-* num_feature:  
-depth of landmark  
-equal to inputs.shape\[1]  
-* kernel_gamma:  
-kernel parameter  
-exp(-kernel_gamma * (x-landmark)\**2)  
-if 'auto', use 1/(2 * d_mean\**2)  
-d is distance between samples and landmark  
-d_mean is mean of d  
-
-### GaussianKernel2
-this layer uses fixed landmarks  
-train kernel_gamma  
-see demo03
-```python
-GaussianKernel2(landmarks)
-```
-
-### GaussianKernel3
-this layer train both landmarks and kernel_gamma  
-see demo05
-```python
-GaussianKernel3(num_landmark, num_feature)
-```
-* num_landmark:  
-number of landmark
-* num_feature:  
-depth of landmark  
-equal to inputs.shape\[1]  
-
-
 # Licence
 Copyright (c) 2018 Norio Tamada  
 Released under the MIT license  
