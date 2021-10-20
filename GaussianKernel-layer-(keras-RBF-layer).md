@@ -35,7 +35,8 @@ Non-trainable params: 0
 _________________________________________________________________
 ```
 
-[keras RBF layer quick start](https://www.kaggle.com/wordroid/keras-rbf-layer-quick-start) (Kaggle notebook)
+* [API Reference](https://darecophoenixx.github.io/wordroid.sblo.jp/keras_ex.gkernel.html#module-keras_ex.gkernel)
+* [keras RBF layer quick start](https://www.kaggle.com/wordroid/keras-rbf-layer-quick-start) (Kaggle notebook)
 
 
 # Summary
