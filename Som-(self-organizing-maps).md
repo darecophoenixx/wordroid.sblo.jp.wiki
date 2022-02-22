@@ -48,9 +48,13 @@ ss = preprocessing.StandardScaler()
 ss.fit(X)
 X_sc = ss.transform(X)
 
+# Get Initial Landmarks
 K_shape = (20, 30)
-sobj = sksom(kshape=K_shape, initialization='linear')
-sobj.fit(X_sc)
+k_init0 = m01f.linear_init(X_sc, shape=K_shape)
+
+# Fit
+sobj = som(kshape=K_shape, init_K=k_init0)
+sobj.fit(X_sc, verbose=0)
 ```
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/ttt00128.png)
 
