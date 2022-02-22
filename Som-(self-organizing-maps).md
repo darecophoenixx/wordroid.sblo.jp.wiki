@@ -6,11 +6,9 @@ It has
 and attributes labels\_ too.
 
 ```python
-sksom(kshape=(20, 30), init_K=None,
-      initialization='linear',
+sksom(kshape, init_K,
       form=None,
-      rand_stat=None,
-      r1=None, r2=None,
+      r=None,
       epochs=500,
       early_stopping=(5, 1.0e-7),
       batch_size=1024,
