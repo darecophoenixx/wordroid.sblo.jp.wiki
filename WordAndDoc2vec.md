@@ -92,4 +92,4 @@ word_vectors = wd2v.wgt_col # 列（アイテム）のベクトル
 
 ## 🆚 他の手法との比較 (Comparison)
 
-WordAndDoc2vecは、特に **計算コスト、解釈性、クラスタリング親和性** の観点で、従来のSVDや複雑な深層学習モデルに対して優位性があります。詳細な比較は[こちら](COMPARISON.md)をご覧ください。
+WordAndDoc2vecは、特に **計算コスト、解釈性、クラスタリング親和性** の観点で、従来のSVDや複雑な深層学習モデルに対して優位性があります。詳細な比較は[こちら kaggle notebook](https://www.kaggle.com/code/wordroid/wordanddoc2vec-comparison-with-other-methods)をご覧ください。
