@@ -79,15 +79,15 @@ wd2v.train(epochs=64, verbose=1,
            workers=8)
 
 # 5. 学習済みの特徴ベクトルを取得します
-doc_vectors = wd2v.wgt_row  # 行（ユーザー）のベクトル
-word_vectors = wd2v.wgt_col # 列（アイテム）のベクトル
+row_vectors = wd2v.wgt_row  # 行（ユーザー）のベクトル
+col_vectors = wd2v.wgt_col # 列（アイテム）のベクトル
 ```
 
 ## 📚 詳細な例とチュートリアル (Examples & Tutorials)
 
 より実践的な使い方は、以下のJupyter Notebookをご覧ください。
 
-- **[人工データでのクラスタ形成過程の可視化](examples/01_synthetic_data_visualization.ipynb)**: 学習によってベクトルがどのようにクラスタを形成していくかを視覚的に解説します。
+- **[WordAndDoc2vec：マーケティングのための効率的で理解可能な大規模データ分析](https://www.kaggle.com/code/wordroid/wordanddoc2vec-e9v3lz)**: 
 - **[Reutersニュースデータでのトピック分析とクラスタリング](examples/02_reuters_topic_modeling.ipynb)**: 実際のテキストデータを用いて、文書のトピック構造を抽出し、解釈するプロセスを紹介します。
 
 ## 🆚 他の手法との比較 (Comparison)
