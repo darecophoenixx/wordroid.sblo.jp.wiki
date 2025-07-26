@@ -34,21 +34,17 @@ WordAndDoc2vecは、これらの課題を解決するために設計されまし
 
 ## 仕組み (How It Works)
 
-この手法の核心は、**「引力」**と**「斥力」**のバランスを取る学習メカニズムにあります。
+この手法の核心は、**「引力」** と **「斥力」** のバランスを取る学習メカニズムにあります。
 
-1.  **引力 (Positive Sampling)**: 実際のデータ（例：顧客Aが商品Xを購入）に基づき、関連する行（顧客A）と列（商品X）のベクトルをベクトル空間上で**引き寄せます**。
-2.  **斥力 (Negative Sampling)**: 独自のアプローチとして、ランダムに選んだ行ベクトル同士（例：顧客Aと顧客B）、および列ベクトル同士（例：商品Xと商品Y）を互いに**引き離します**。
+1.  **引力 (Positive Sampling)**: 実際のデータ（例：顧客Aが商品Xを購入）に基づき、関連する行（顧客A）と列（商品X）のベクトルをベクトル空間上で **引き寄せます** 。
+2.  **斥力 (Negative Sampling)**: 独自のアプローチとして、ランダムに選んだ行ベクトル同士（例：顧客Aと顧客B）、および列ベクトル同士（例：商品Xと商品Y）を互いに **引き離します** 。
 
-このシンプルな力学により、ベクトルは過学習することなく、意味のある構造（クラスタ）を自律的に形成していきます。類似度の計算には、内積ではなくユークリッド距離に基づく**RBFカーネル**を採用しており、これがクラスタリングとの高い親和性を生み出しています。
+このシンプルな力学により、ベクトルは過学習することなく、意味のある構造（クラスタ）を自律的に形成していきます。類似度の計算には、内積ではなくユークリッド距離に基づく **RBFカーネル** を採用しており、これがクラスタリングとの高い親和性を生み出しています。
 
 ## 🛠️ インストール (Installation)
 
 ```bash
-pip install wordanddoc2vec
-```
-*(注: PyPIに登録されていない場合は、リポジトリからのインストール方法を記載)*
-```bash
-pip install git+https://github.com/your-username/WordAndDoc2vec.git
+pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 ```
 
 ## 🚀 クイックスタート (Quick Start)
@@ -56,31 +52,32 @@ pip install git+https://github.com/your-username/WordAndDoc2vec.git
 わずか数行のコードで、疎な行列から特徴ベクトルを学習できます。
 
 ```python
-from wordanddoc2vec import WordAndDoc2vec
+from feature_eng.neg_smpl25 import WordAndDoc2vec, calc_gsim
 from scipy.sparse import csr_matrix
-import numpy as np
 
 # 1. 疎な行列データを用意します (例: ユーザー×アイテム行列)
-data = np.array([[1, 1, 0, 0, 0],
-                   [1, 1, 0, 0, 0],
-                   [0, 0, 1, 1, 1],
-                   [0, 0, 1, 1, 1],
-                   [1, 0, 1, 0, 0]])
+data = ...
 sparse_matrix = csr_matrix(data)
 
-# 2. モデルを初期化し、学習させます
-model = WordAndDoc2vec(n_components=2, n_epochs=100)
-model.fit(sparse_matrix)
+# 2. WordAndDoc2vecインスタンスを作成します
+wd2v = WordAndDoc2vec(wtsmart_csr_prob=wtsmart_col_csc_T_csr_prob, word_dic=word_dic, doc_dic=doc_dic)
 
-# 3. 学習済みの特徴ベクトルを取得します
-doc_vectors = model.doc_embedding_  # 行（ユーザー）のベクトル
-word_vectors = model.word_embedding_ # 列（アイテム）のベクトル
+# 3. モデルを初期化します
+wd2v.make_model(num_features=12,
+                num_neg=3, stack_size=100,
+                loss_wgt_neg=0.05)
+# model = wd2v.models['model']
+# model.summary()
 
-print("Document (Row) Vectors:\n", doc_vectors)
-print("\nWord (Column) Vectors:\n", word_vectors)
+# 4. モデルを学習させます
+wd2v.train(epochs=4, verbose=1,
+           batch_size=128,
+           use_multiprocessing=True,
+           workers=8)
 
-# これで得られたベクトルをPCAやt-SNEで可視化したり、
-# K-meansでクラスタリングしたりできます。
+# 5. 学習済みの特徴ベクトルを取得します
+doc_vectors = wd2v.wgt_row  # 行（ユーザー）のベクトル
+word_vectors = wd2v.wgt_col # 列（アイテム）のベクトル
 ```
 
 ## 📚 詳細な例とチュートリアル (Examples & Tutorials)
@@ -92,12 +89,4 @@ print("\nWord (Column) Vectors:\n", word_vectors)
 
 ## 🆚 他の手法との比較 (Comparison)
 
-WordAndDoc2vecは、特に**計算コスト、解釈性、クラスタリング親和性**の観点で、従来のSVDや複雑な深層学習モデルに対して優位性があります。詳細な比較は[こちら](COMPARISON.md)をご覧ください。
-
-## 🤝 貢献 (Contributing)
-
-バグ報告、機能改善の提案、プルリクエストを歓迎します。詳細は `CONTRIBUTING.md` をご覧ください。
-
-## 📜 ライセンス (License)
-
-このプロジェクトは [MIT License](LICENSE) の下で公開されています。
+WordAndDoc2vecは、特に **計算コスト、解釈性、クラスタリング親和性** の観点で、従来のSVDや複雑な深層学習モデルに対して優位性があります。詳細な比較は[こちら](COMPARISON.md)をご覧ください。
