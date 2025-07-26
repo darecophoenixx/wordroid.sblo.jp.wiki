@@ -49,26 +49,31 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 
 ## 🚀 クイックスタート (Quick Start)
 
+上記gif画像を作成した[kaggle notebook](https://www.kaggle.com/code/wordroid/sample023-k-2-gif)
+
 ```python
 from feature_eng.neg_smpl25 import WordAndDoc2vec, calc_gsim
 from scipy.sparse import csr_matrix
 
 # 1. 疎な行列データを用意します (例: ユーザー×アイテム行列)
 data = ...
-sparse_matrix = csr_matrix(data)
 
 # 2. WordAndDoc2vecインスタンスを作成します
-wd2v = WordAndDoc2vec(wtsmart_csr_prob=wtsmart_col_csc_T_csr_prob, word_dic=word_dic, doc_dic=doc_dic)
+wd2v = WordAndDoc2vec(wtsmart_csr_prob=wtsmart_col_csc_T_csr_prob, word_dic=word_dic, doc_dic=doc_dic,
+                      idfs=None)
 
 # 3. モデルを初期化します
-wd2v.make_model(num_features=12,
-                num_neg=3, stack_size=100,
-                loss_wgt_neg=0.05)
-# model = wd2v.models['model']
+num_features = 2
+loss_wgt_neg = 0.05
+models = wd2v.make_model(num_features=num_features,
+                         num_neg=3, stack_size=100,
+                         embeddings_val=0.1,
+                         loss_wgt_neg=loss_wgt_neg)
+# model = models['model']
 # model.summary()
 
 # 4. モデルを学習させます
-wd2v.train(epochs=4, verbose=1,
+wd2v.train(epochs=64, verbose=1,
            batch_size=128,
            use_multiprocessing=True,
            workers=8)
