@@ -6,6 +6,7 @@
 ---
 
 ![学習過程のGIF](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/images/weights_evolution005.gif?raw=true)
+
 *ランダムな状態から、データが意味のある塊へと「知的に」まとまっていく様子*
 
 ## 概要 (Overview)
