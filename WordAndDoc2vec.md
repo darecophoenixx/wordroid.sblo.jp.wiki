@@ -49,8 +49,6 @@ pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 
 ## 🚀 クイックスタート (Quick Start)
 
-わずか数行のコードで、疎な行列から特徴ベクトルを学習できます。
-
 ```python
 from feature_eng.neg_smpl25 import WordAndDoc2vec, calc_gsim
 from scipy.sparse import csr_matrix
