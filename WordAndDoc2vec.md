@@ -88,7 +88,7 @@ col_vectors = wd2v.wgt_col # 列（アイテム）のベクトル
 より実践的な使い方は、以下のJupyter Notebookをご覧ください。
 
 - **[WordAndDoc2vec：マーケティングのための効率的で理解可能な大規模データ分析](https://www.kaggle.com/code/wordroid/wordanddoc2vec-e9v3lz)**: 
-- **[Reutersニュースデータでのトピック分析とクラスタリング](examples/02_reuters_topic_modeling.ipynb)**: 実際のテキストデータを用いて、文書のトピック構造を抽出し、解釈するプロセスを紹介します。
+- **[Reutersニュースデータでのトピック分析とクラスタリング（工事中）](examples/02_reuters_topic_modeling.ipynb)**: 実際のテキストデータを用いて、文書のトピック構造を抽出し、解釈するプロセスを紹介します。
 
 ## 🆚 他の手法との比較 (Comparison)
 
