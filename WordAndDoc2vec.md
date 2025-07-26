@@ -85,10 +85,9 @@ col_vectors = wd2v.wgt_col # 列（アイテム）のベクトル
 
 ## 📚 詳細な例とチュートリアル (Examples & Tutorials)
 
-より実践的な使い方は、以下のJupyter Notebookをご覧ください。
-
-- **[WordAndDoc2vec：マーケティングのための効率的で理解可能な大規模データ分析](https://www.kaggle.com/code/wordroid/wordanddoc2vec-e9v3lz)**: 
-- **[Reutersニュースデータでのトピック分析とクラスタリング（工事中）](examples/02_reuters_topic_modeling.ipynb)**: 実際のテキストデータを用いて、文書のトピック構造を抽出し、解釈するプロセスを紹介します。
+*   **手法の全体像と解説:** [WordAndDoc2vec：マーケティングのための効率的で理解可能な大規模データ分析](https://www.kaggle.com/code/wordroid/wordanddoc2vec-e9v3lz)
+*   **Geminiとの対話による手法の深掘り:** [WordAndDoc2vec：Geminiからの質問01](https://www.kaggle.com/code/wordroid/wordanddoc2vec-gemini-01)
+*   **クラスタリング結果の言語化詳細:** [WordAndDoc2vec：クラスタ Geminiによる言語化](https://www.kaggle.com/code/wordroid/wordanddoc2vec-gemini)
 
 ## 🆚 他の手法との比較 (Comparison)
 
