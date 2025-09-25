@@ -9,3 +9,5 @@
 [E-Greedy GMM Finds 63 Styles in MNIST Digits](https://www.kaggle.com/code/wordroid/e-greedy-gmm-finds-63-styles-in-mnist-digits)
 
 [fet24 EG-GMM Selector](https://www.kaggle.com/code/wordroid/fet24-eg-gmm-selector)
+
+![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/images/__results___36_1.png?raw=true)
