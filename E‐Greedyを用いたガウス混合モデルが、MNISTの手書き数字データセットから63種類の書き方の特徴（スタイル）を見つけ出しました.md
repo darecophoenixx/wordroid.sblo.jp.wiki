@@ -6,8 +6,6 @@
 
 計算が速く、結果が安定するこのアプローチは、顧客セグメンテーションなど実務での応用も期待できます。ぜひご覧ください！
 
-E-Greedy GMM Finds 63 Styles in MNIST Digits
-[https://lnkd.in/gQemiY2C]
+[E-Greedy GMM Finds 63 Styles in MNIST Digits](https://www.kaggle.com/code/wordroid/e-greedy-gmm-finds-63-styles-in-mnist-digits)
 
-fet24 EG-GMM Selector
-[https://lnkd.in/gPdnGQMW]
+[fet24 EG-GMM Selector](https://www.kaggle.com/code/wordroid/fet24-eg-gmm-selector)
