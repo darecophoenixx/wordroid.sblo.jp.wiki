@@ -1,11 +1,38 @@
-### 🌟 Project Summary: Bridging the Power of SVM Expressiveness with Deep Learning Efficiency
+## 🌟 Project Summary: Bridging the Power of SVM Expressiveness with Deep Learning Efficiency
 
 The **GaussianKernel** is a custom Keras layer designed to provide the superior **non-linear expressive power of Support Vector Machines (SVMs)** and the **Radial Basis Function (RBF) kernel**, while overcoming the inherent **computational limitations** of traditional kernel methods.
 
 Developed in **2018** (before the rise of many modern custom solutions), this layer offers a **computationally efficient alternative** to deep, over-parameterized networks for complex, non-linear classification tasks.
 
+-----
 
-# Getting started
+## 🚀 Key Technical Advantages (The "Why")
+
+This layer was engineered to solve three major challenges faced by conventional modeling approaches:
+
+### 1\. Solving the $O(N^2)$ Problem of Traditional SVMs
+
+| Traditional RBF-SVM | Custom GaussianKernel Layer |
+| :--- | :--- |
+| **Computational Cost:** Requires calculating the kernel matrix for all $N$ data points, leading to $O(N^2)$ complexity. **Unsustainable for Big Data.** | **Solution: Learnable Landmarks ($M$):** Calculates distance only against a small, trainable set of **Landmarks ($\mu$)**, reducing complexity to **$O(N \times M)$**. |
+
+### 2\. Strategic Flexibility: Three Unique Learning Modes
+
+Unlike basic RBF implementations where $\gamma$ (gamma) is fixed, the `GaussianKernel` provides three specialized modes to optimize performance and enable advanced strategies:
+
+| Layer Version (e.g.) | Trainable Parameters | Primary Strategic Purpose |
+| :--- | :--- | :--- |
+| **`GaussianKernel`** | **Landmarks ($\mu$)** | **Standard Use / Flexible Tuning.** Replaces the traditional SVM's dependence on Support Vectors with a fixed number of trainable centers. |
+| **`GaussianKernel2`** | **Landmarks ($\mu$) and $\gamma$** | **Automatic Tuning.** Allows the model to automatically learn the optimal **scale** (width) of the kernel, avoiding manual $\gamma$ tuning. |
+| **`GaussianKernel3`** | **$\gamma$ only** (**Landmarks Fixed**) | **Ensemble Strategy.** Enables the creation of multiple, low-correlation learners by simply changing the random seed for fixed Landmarks. |
+
+
+
+
+
+
+
+## Getting started
 ```
 pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 ```
