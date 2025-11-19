@@ -25,8 +25,8 @@ Unlike basic RBF implementations where $\gamma$ (gamma) is fixed, the `GaussianK
 | Layer Version (e.g.) | Trainable Parameters | Primary Strategic Purpose |
 | :--- | :--- | :--- |
 | **`GaussianKernel`** | **Landmarks ($\mu$)** | **Standard Use / Flexible Tuning.** Replaces the traditional SVM's dependence on Support Vectors with a fixed number of trainable centers. |
-| **`GaussianKernel2`** | **Landmarks ($\mu$) and $\gamma$** | **Automatic Tuning.** Allows the model to automatically learn the optimal **scale** (width) of the kernel, avoiding manual $\gamma$ tuning. |
-| **`GaussianKernel3`** | **$\gamma$ only** (**Landmarks Fixed**) | **Ensemble Strategy.** Enables the creation of multiple, low-correlation learners by simply changing the random seed for fixed Landmarks. |
+| **`GaussianKernel2`** | **$\gamma$ only** (**Landmarks Fixed**) | **Ensemble Strategy.** Enables the creation of multiple, low-correlation learners by simply changing the random seed for fixed Landmarks. |
+| **`GaussianKernel3`** | **Landmarks ($\mu$) and $\gamma$** | **Automatic Tuning.** Allows the model to automatically learn the optimal **scale** (width) of the kernel, avoiding manual $\gamma$ tuning. |
 
 -----
 
