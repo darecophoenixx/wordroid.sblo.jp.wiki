@@ -1,3 +1,9 @@
+### 🌟 Project Summary: Bridging the Power of SVM Expressiveness with Deep Learning Efficiency
+
+The **GaussianKernel** is a custom Keras layer designed to provide the superior **non-linear expressive power of Support Vector Machines (SVMs)** and the **Radial Basis Function (RBF) kernel**, while overcoming the inherent **computational limitations** of traditional kernel methods.
+
+Developed in **2018** (before the rise of many modern custom solutions), this layer offers a **computationally efficient alternative** to deep, over-parameterized networks for complex, non-linear classification tasks.
+
 
 # Getting started
 ```
