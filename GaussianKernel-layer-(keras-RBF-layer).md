@@ -26,6 +26,18 @@ Unlike basic RBF implementations where $\gamma$ (gamma) is fixed, the `GaussianK
 | **`GaussianKernel2`** | **Landmarks ($\mu$) and $\gamma$** | **Automatic Tuning.** Allows the model to automatically learn the optimal **scale** (width) of the kernel, avoiding manual $\gamma$ tuning. |
 | **`GaussianKernel3`** | **$\gamma$ only** (**Landmarks Fixed**) | **Ensemble Strategy.** Enables the creation of multiple, low-correlation learners by simply changing the random seed for fixed Landmarks. |
 
+-----
+
+## 🥇 Performance & Real-World Validation
+
+The layer’s strategic design has delivered verified, top-tier results in challenging environments:
+
+  * **Non-Linear Classification:** Achieves near-perfect separation on complex, **non-linear "Moon Data"** where shallow Dense layers fail.
+    \*
+  * **Ensemble Power:** Served as the classification head in a shallow network that achieved a **Kaggle Digit Recognizer score of 0.99657** using only 2 features, proving its effectiveness in creating **highly independent learners**.
+  * **Feature Visualization:** The learning process is intuitive, as the **Landmarks** actively move to define the optimal classification boundary.
+
+![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/LM.gif)
 
 
 
