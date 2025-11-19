@@ -30,9 +30,9 @@ Unlike basic RBF implementations where $\gamma$ (gamma) is fixed, the `GaussianK
 
 | Layer Version | LandMark | $\gamma$ | Development History and Strategic Intent |
 | :--- | :--- | :--- | :--- |
-| **`GaussianKernel` (V1)** | **Trainable** | **Fixed** | **初期バージョン。** $\gamma$の値を固定する必要があり、使いにくさを感じた（**課題**）。 |
-| **`GaussianKernel2` (V2)** | **Fixed** | **Trainable** | **アンサンブル戦略特化。** $\gamma$固定の課題を解決する中で、Landmarkを**固定**して初期値（シード）だけを変える手法が、**低相関な学習器生成**に極めて有効だと判明（**予期せぬ発見**）。 |
-| **`GaussianKernel3` (V3)** | **Trainable** | **Trainable** | **最も柔軟（自動チューニング）。** $\gamma$もLandmarkもデータから自動で最適化。**$\gamma$チューニングの専門知識が不要**で、ほとんどのユースケースで推奨されます。 |
+| **`GaussianKernel` (V1)** | **Trainable** | **Fixed** | **Initial version.** Requires fixing the value of $\gamma$, which proved inconvenient. Used when you want to learn only the Landmarks with a fixed $\gamma$. |
+| **`GaussianKernel2` (V2)** | **Fixed** | **Trainable** | **A method emerged that proved highly effective for generating low-correlation learners**: While attempting to solve the issue of fixed $\gamma$, it was unexpectedly discovered that **fixing the Landmarks** and only changing the initial value (seed) was extremely effective for **generating low-correlation learners**. |
+| **`GaussianKernel3` (V3)** | **Trainable** | **Trainable** | **Most Flexible (Auto-Tuning).** Both $\gamma$ and Landmarks are automatically optimized from the data. **No expert knowledge of $\gamma$ tuning is required**, and it is recommended for most use cases. |
 
 -----
 
