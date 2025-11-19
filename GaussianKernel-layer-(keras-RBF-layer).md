@@ -44,8 +44,11 @@ The layer’s strategic design has delivered verified, top-tier results in chall
 
 
 
-## Getting started
-```
+## 💻 Getting Started (Quick Start)
+
+Install and integrate the layer into your Keras model instantly.
+
+```bash
 pip install git+https://github.com/darecophoenixx/wordroid.sblo.jp
 ```
 
@@ -55,13 +58,12 @@ from keras_ex.gkernel import GaussianKernel, GaussianKernel2, GaussianKernel3
 from tensorflow.keras.layers import Input, Dense
 from tensorflow.keras.models import Model
 
+# Example: Using the layer with a fixed gamma
 inp = Input(shape=(64,), name='inp')
 oup = GaussianKernel(num_lm, 64, kernel_gamma=1./(2.*64*0.1), weights=[init_wgt], name='gkernel1')(inp)
 oup = Dense(10, activation='softmax')(oup)
 model = Model(inp, oup)
-model.compile(loss='categorical_crossentropy', optimizer='adam', metrics=['accuracy'])
-
-model.summary()
+# ... compile and fit
 ```
 
 ```
