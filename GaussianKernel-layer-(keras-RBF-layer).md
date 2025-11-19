@@ -29,6 +29,8 @@ Unlike basic RBF implementations where $\gamma$ (gamma) is fixed, the `GaussianK
 | **`GaussianKernel2` (V2)** | **Fixed** | **Trainable** | **A method emerged that proved highly effective for generating low-correlation learners**: While attempting to solve the issue of fixed $\gamma$, it was unexpectedly discovered that **fixing the Landmarks** and only changing the initial value (seed) was extremely effective for **generating low-correlation learners**. |
 | **`GaussianKernel3` (V3)** | **Trainable** | **Trainable** | **Most Flexible (Auto-Tuning).** Both $\gamma$ and Landmarks are automatically optimized from the data. **No expert knowledge of $\gamma$ tuning is required**, and it is recommended for most use cases. |
 
+kaggle notebook [Keras RBF Layer (GaussianKernel) Quick Start](https://www.kaggle.com/code/wordroid/keras-rbf-layer-gaussiankernel-quick-start)
+
 -----
 
 ## 🥇 Performance & Real-World Validation
