@@ -35,7 +35,7 @@ Unlike basic RBF implementations where $\gamma$ (gamma) is fixed, the `GaussianK
 The layer’s strategic design has delivered verified, top-tier results in challenging environments:
 
   * **Non-Linear Classification:** Achieves near-perfect separation on complex, **non-linear "Moon Data"** where shallow Dense layers fail.
-    \*
+    * [[GaussianKernel layer] Dense vs. GaussianKernel in moon data](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/%5BGaussianKernel-layer%5D-Dense-vs.-GaussianKernel-in-moon-data)
   * **Ensemble Power:** Served as the classification head in a shallow network that achieved a **Kaggle Digit Recognizer score of 0.99657** using only 2 features, proving its effectiveness in creating **highly independent learners**.
   * **Feature Visualization:** The learning process is intuitive, as the **Landmarks** actively move to define the optimal classification boundary.
 
