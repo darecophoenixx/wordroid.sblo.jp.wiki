@@ -39,6 +39,8 @@ The layer’s strategic design has delivered verified, top-tier results in chall
 
   * **Non-Linear Classification:** Achieves near-perfect separation on complex, **non-linear "Moon Data"** where shallow Dense layers fail.
     * kaggle notebook [Usage of keras GaussianKernel layer](https://www.kaggle.com/code/wordroid/usage-of-keras-gaussiankernel-layer) (with Landmarks Animation)
+    * kaggle notebook [Usage of keras GaussianKernel (moon)](https://www.kaggle.com/code/wordroid/usage-of-keras-gaussiankernel-moon) (with Landmarks Animation. Using GaussianKernel not GaussianKernel3)
+    * kaggle notebook [Usage of keras GaussianKernel (blobs samples)](https://www.kaggle.com/code/wordroid/usage-of-keras-gaussiankernel-blobs-samples) (with Landmarks Animation. Using GaussianKernel3)
     * [[GaussianKernel layer] Dense vs. GaussianKernel in moon data](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/%5BGaussianKernel-layer%5D-Dense-vs.-GaussianKernel-in-moon-data)
   * **Ensemble Power:** Served as the classification head in a shallow network that achieved a **Kaggle Digit Recognizer score of 0.99657** using only 2 features, proving its effectiveness in creating **highly independent learners**.
     * kaggle notebook [Digit Recognizer RBF 2 features ensemble [0.99657]](https://www.kaggle.com/code/wordroid/digit-recognizer-rbf-2-features-ensemble-0-99657)
