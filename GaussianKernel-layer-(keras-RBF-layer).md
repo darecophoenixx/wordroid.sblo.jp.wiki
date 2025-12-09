@@ -44,6 +44,7 @@ The layer’s strategic design has delivered verified, top-tier results in chall
     * [[GaussianKernel layer] Dense vs. GaussianKernel in moon data](https://github.com/darecophoenixx/wordroid.sblo.jp/wiki/%5BGaussianKernel-layer%5D-Dense-vs.-GaussianKernel-in-moon-data)
   * **Ensemble Power:** Served as the classification head in a shallow network that achieved a **Kaggle Digit Recognizer score of 0.99657** using only 2 features, proving its effectiveness in creating **highly independent learners**.
     * kaggle notebook [Digit Recognizer RBF 2 features ensemble [0.99657]](https://www.kaggle.com/code/wordroid/digit-recognizer-rbf-2-features-ensemble-0-99657)
+    * kaggle notebook [Cifar-10 RBF 2 features ensemble \[LB 0.9304\]](https://www.kaggle.com/code/wordroid/cifar-10-rbf-2-features-ensemble-lb-0-9304)
   * **Feature Visualization:** The learning process is intuitive, as the **Landmarks** actively move to define the optimal classification boundary.
 
 ![](https://github.com/darecophoenixx/wordroid.sblo.jp/blob/master/demo/img/LM.gif)
