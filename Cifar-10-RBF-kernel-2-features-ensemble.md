@@ -2,7 +2,7 @@ In Cifar-10 we tried the ensemble method with Digit Recognizer. Please see also 
 
 (Submitting the output submit.csv of [this kernel](https://www.kaggle.com/wordroid/cifar-10-rbf-2-features-ensemble-lb-0-9304?scriptVersionId=11395283) with '[CIFAR-10 - Object Recognition in Images](https://www.kaggle.com/c/cifar-10)' gives 0.9304.)
 
-kaggle notebook （2018）[Cifar10 gkernel 2 features ensemble [LB 0.93210]](https://www.kaggle.com/code/wordroid/cifar10-gkernel-2-features-gkgk7-da-ensemble)
+kaggle notebook （2018）[Cifar10 gkernel 2 features gkgk7 da ensemble05](https://www.kaggle.com/code/wordroid/cifar10-gkernel-2-features-gkgk7-da-ensemble05) → [Cifar10 gkernel 2 features ensemble [LB 0.93210]](https://www.kaggle.com/code/wordroid/cifar10-gkernel-2-features-gkgk7-da-ensemble)
 
 ## Whole model
 The input of network is 32x32x3, since the image data of Cifar-10 is an ordinary RGB image.
